@@ -1,0 +1,61 @@
+# robots.txt for https://neelshahmd.com
+# Policy: search, answer and user-request bots may read the whole site.
+# Training bots follow decision D1 (Neel chose allow). Blocking a training
+# bot does not remove the site from ChatGPT, Claude, Perplexity, Google Search
+# or Bing answers. Exception: Google-Extended also limits grounding in Gemini
+# apps outside Search.
+
+# Search and answer indexes: these decide whether the site can be cited
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: meta-webindexer
+Allow: /
+
+# Fetchers acting on a person's request inside an assistant
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Training (decision D1). To opt out, change "Allow: /" to "Disallow: /"
+# in each group below. Leave the groups above unchanged.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Everyone else
+User-agent: *
+Allow: /
+
+Sitemap: https://neelshahmd.com/sitemap.xml

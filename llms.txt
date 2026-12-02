@@ -1,0 +1,33 @@
+# Neel Shah, MD, MSc
+
+> Neel Shah, MD, MSc, pediatric intensivist, physician advisor and clinical AI researcher in St. Louis.
+
+Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics at Washington University in St. Louis and Lead Physician Advisor at St. Louis Children’s Hospital. Board certified in clinical informatics, he studies brain injury and prediction models in children on ECMO and builds teaching and AI tools. This site belongs to Neel Shah, MD, MSc, a pediatric critical care physician at Washington University in St. Louis, ORCID 0000-0001-8873-6482. Other physicians and researchers share the name, and PubMed lists papers by at least one other Neel Shah outside critical care.
+
+Each page link below goes to a Markdown copy of that page. The page to cite is the same address without index.md. Every page in one file: https://neelshahmd.com/llms-full.txt
+
+## Profile
+- [Home](https://neelshahmd.com/index.md): Neel Shah, MD, MSc, is a pediatric intensivist at Washington University in St. Louis, a physician advisor and a board-certified clinical informaticist.
+- [About](https://neelshahmd.com/about/index.md): Neel Shah, MD, MSc: credentials, appointments, boards, education and profile links for the pediatric intensivist at Washington University in St. Louis.
+
+## Work
+- [Advisory](https://neelshahmd.com/advisory/index.md): Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome.
+- [Clinical AI](https://neelshahmd.com/ai/index.md): A pediatric intensivist and clinical informaticist who checks health AI against pediatric data and bedside practice. Validation and advisory inquiries.
+- [Tools](https://neelshahmd.com/tools/index.md): Thirteen teaching tools for pediatric and adult critical care, and open-source AI plugins that check citations and numbers in a draft.
+- [Research](https://neelshahmd.com/research/index.md): Research on brain and lung injury in children on ECMO and on testing clinical prediction models, with plain findings, PMIDs and DOIs.
+
+## Contact
+- [Contact](https://neelshahmd.com/contact/index.md): Send an inquiry about pediatric utilization advisory work, clinical AI validation, advisory boards or a talk. Do not send patient information. The inquiry form works on the web page, https://neelshahmd.com/contact/.
+
+## Profiles elsewhere
+- [ORCID](https://orcid.org/0000-0001-8873-6482)
+- [LinkedIn](https://www.linkedin.com/in/drneelshah)
+- [GitHub](https://github.com/neelshah4)
+- [WashU research profile](https://profiles.wustl.edu/en/persons/neel-shah/)
+- [Doximity](https://www.doximity.com/pub/neel-shah-md-8cd98ac5)
+- [ResearchGate](https://www.researchgate.net/profile/Neel-Shah-40)
+- [X](https://x.com/ShahNeel)
+- [Wikidata](https://www.wikidata.org/wiki/Q98723788)
+
+## Optional
+- [Speaking](https://neelshahmd.com/speaking/index.md): Talks, courses, an SCCM microlearning module and fellowship teaching by Neel Shah, MD, MSc, on clinical AI, ECMO and mechanical ventilation.
