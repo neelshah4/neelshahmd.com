@@ -72,27 +72,14 @@
   })();
 
   /* ------------------------------------------------------------ motion
-     Nothing is hidden at load. The first time the reader scrolls (wheel, touch or a scroll key), blocks that are still
-     wholly below the screen are set pending; each rises into place once as it enters. The utilization sequence and the
-     cohort chart play at load when they are already on the first screen. Reduced motion: none of this runs. */
+     Nothing is hidden or moved at load, so any capture shows every block and every cohort dot at its true position.
+     The first time the reader scrolls (wheel, touch or a scroll key), blocks that are still wholly below the screen are
+     set pending; each rises into place once as it enters. The utilization sequence draws itself and the cohort dots
+     travel to their values the same way. Reduced motion: none of this runs. */
   var REVEAL = 'main .section-head, main .block-head, main .path-row, main .rows > li, main .faq-item, main .table tbody tr, main .split, main .inquiry-head, main .seq-steps--list > .step';
   var DEVICES = 'main .seq-steps:not(.seq-steps--list), main .scale';
   var canMove = !reduce.matches && 'IntersectionObserver' in window;
   var armed = false, io = null;
-
-  function play(el) {
-    el.classList.add('is-pending');
-    void getComputedStyle(el.querySelector('.step, .scale-dot') || el).transform;   // commit the start state
-    el.getBoundingClientRect();
-    el.classList.remove('is-pending');
-    el.classList.add('is-in');
-  }
-  if (canMove) {
-    [].forEach.call(document.querySelectorAll(DEVICES), function (el) {
-      var r = el.getBoundingClientRect();
-      if (r.top < window.innerHeight * 0.9 && r.bottom > 0) play(el);
-    });
-  }
 
   function arm() {
     if (armed) return;
@@ -135,6 +122,16 @@
   var form = document.getElementById('inquiry-form');
   // Chrome sets no :focus on a cross-origin iframe in the parent page, so the widget's focus ring is drawn from here
   var cap = form && form.querySelector('.h-captcha');
+  // The captcha row stays collapsed until the reader starts on the form (or 4 s after the widget's frame appears):
+  // hCaptcha paints its checkbox a second or more after its frame loads, and an unpainted frame is an empty band.
+  if (cap) {
+    var ready = function () { cap.classList.add('is-ready'); };
+    form.addEventListener('focusin', ready);
+    var timed = false;
+    var scan = function () { if (!timed && cap.querySelector('iframe')) { timed = true; setTimeout(ready, 4000); } };
+    scan();
+    if ('MutationObserver' in window) new MutationObserver(scan).observe(cap, { childList: true, subtree: true });
+  }
   if (cap) {
     var mark = function () { cap.classList.toggle('is-focused', !!(document.activeElement && cap.contains(document.activeElement))); };
     window.addEventListener('blur', function () { mark(); setTimeout(mark, 0); });
@@ -146,6 +143,7 @@
     var msg = document.getElementById('f-captcha-msg');
     if (field && !field.value) {
       e.preventDefault();
+      if (cap) cap.classList.add('is-ready');
       if (msg) msg.textContent = 'Complete the captcha check, then send.';
       var frame = form.querySelector('.h-captcha iframe');
       if (frame) frame.focus();

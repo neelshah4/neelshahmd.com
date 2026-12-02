@@ -115,7 +115,7 @@
       <h1 class="page-title" id="adv-h" data-copy="advisory.h1">Pediatric utilization management, status and denials, with AI in view</h1>
       <div class="hero-split">
         <div>
-          <p class="intro" data-copy="advisory.intro">I am a pediatric intensivist and Lead Physician Advisor at St. Louis Children’s Hospital. The role covers utilization management, observation versus inpatient status, <span class="nw">peer-to-peer</span> reviews with health plans, denials, and coding and clinical documentation integrity (CDI). I am also board certified in clinical informatics, so I ask of each step where software can help and where a physician has to decide. I am open to advising children’s hospital leaders on pediatric utilization questions and on AI tools for this work. This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.</p>
+          <p class="intro" data-copy="advisory.intro">I am a pediatric intensivist and Lead Physician Advisor at St. Louis Children’s Hospital. The role covers utilization management, observation versus inpatient status, <span class="nw">peer-to-peer</span> reviews with health plans, denials, and coding and clinical documentation integrity (CDI).</p>
           <a class="go" href="/contact/" data-copy="advisory.cta">Send an inquiry</a>
         </div>
         <ul class="roles-strip" data-copy="home.hero.roles">
@@ -123,6 +123,14 @@
           <li>Lead Physician Advisor, St. Louis Children’s Hospital</li>
           <li>Board certified in Clinical Informatics, American Board of Preventive Medicine</li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section hero-after" aria-label="About this advisory work">
+    <div class="wrap">
+      <div class="hero-after-row">
+        <p data-copy="advisory.intro">I am also board certified in clinical informatics, so I ask of each step where software can help and where a physician has to decide. I am open to advising children’s hospital leaders on pediatric utilization questions and on AI tools for this work. This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.</p>
       </div>
     </div>
   </section>
@@ -149,25 +157,25 @@
       <article class="path-row" id="utilization-management">
         <h2 data-copy="advisory.topic.um.heading">Utilization management</h2>
         <div class="path-body">
-          <p data-copy="advisory.topic.um.body">Utilization management asks whether each hospital stay, and each day of it, is medically necessary at its level of care. Health plans check that against criteria sets such as InterQual and MCG, and both publish pediatric versions. Software can check a record against those criteria; I look at what it misses in children and where a physician must decide.</p>
+          <p data-copy="advisory.topic.um.body">Utilization management asks whether each hospital stay, and each day of it, is medically necessary at its level of care.<sup class="cite"><a href="#src-1">1</a>,<a href="#src-2">2</a></sup> Health plans check that against criteria sets such as InterQual and MCG, and both publish pediatric versions.<sup class="cite"><a href="#src-1">1</a>,<a href="#src-2">2</a>,<a href="#src-3">3</a></sup> Software can check a record against those criteria;<sup class="cite"><a href="#src-4">4</a></sup> I look at what it misses in children and where a physician must decide.</p>
         </div>
       </article>
       <article class="path-row" id="status">
         <h2 data-copy="advisory.topic.status.heading">Observation versus inpatient status</h2>
         <div class="path-body">
-          <p data-copy="advisory.topic.status.body">Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission. Medicare’s <span class="nw">two-midnight</span> rule sets the benchmark for Medicare stays, but Medicaid covers nearly 4 in 10 US children. For Medicare Advantage plans, CMS has said algorithms or AI alone cannot deny an admission or downgrade it to observation.</p>
+          <p data-copy="advisory.topic.status.body">Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.<sup class="cite"><a href="#src-5">5</a></sup> Medicare’s <span class="nw">two-midnight</span> rule sets the benchmark for Medicare stays,<sup class="cite"><a href="#src-5">5</a></sup> but Medicaid covers nearly 4 in 10 US children.<sup class="cite"><a href="#src-6">6</a></sup> For Medicare Advantage plans, CMS has said algorithms or AI alone cannot deny an admission or downgrade it to observation.<sup class="cite"><a href="#src-4">4</a></sup></p>
         </div>
       </article>
       <article class="path-row" id="peer-to-peer">
         <h2 data-copy="advisory.topic.p2p.heading"><span class="nw">Peer-to-peer</span> reviews</h2>
         <div class="path-body">
-          <p data-copy="advisory.topic.p2p.body">When a health plan disputes medical necessity, it often offers a <span class="nw">peer-to-peer</span>: a call between the hospital’s physician and the plan’s medical director. A pediatric physician-advisor program writing in 2024 called it arguably the highest-value step in the denials and appeals process. If AI drafts the case summary for that call, a physician should check it against the chart first.</p>
+          <p data-copy="advisory.topic.p2p.body">When a health plan disputes medical necessity, it often offers a <span class="nw">peer-to-peer</span>: a call between the hospital’s physician and the plan’s medical director.<sup class="cite"><a href="#src-1">1</a></sup> A pediatric physician-advisor program writing in 2024 called it arguably the highest-value step in the denials and appeals process.<sup class="cite"><a href="#src-1">1</a></sup> If AI drafts the case summary for that call, a physician should check it against the chart first.</p>
         </div>
       </article>
       <article class="path-row" id="denials">
         <h2 data-copy="advisory.topic.denials.heading">Denials and appeals</h2>
         <div class="path-body">
-          <p data-copy="advisory.topic.denials.body">Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary. When AI drafts an appeal letter, each clinical fact and number in it needs a check against the record. I publish an <span class="nw">open-source</span> plugin, <a href="https://github.com/neelshah4/claude-fabrication-audit">fabrication-audit</a>, that checks the numbers in a draft before it is shared.</p>
+          <p data-copy="advisory.topic.denials.body">Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.<sup class="cite"><a href="#src-1">1</a></sup> When AI drafts an appeal letter, each clinical fact and number in it needs a check against the record. I publish an <span class="nw">open-source</span> plugin, <a href="https://github.com/neelshah4/claude-fabrication-audit">fabrication-audit</a>, that checks the numbers in a draft before it is shared.</p>
         </div>
       </article>
       <article class="path-row" id="cdi">
@@ -187,25 +195,39 @@
       <div class="faq">
         <div class="faq-item">
           <h3 data-copy="advisory.faq.1">What does a pediatric physician advisor do?</h3>
-          <p data-copy="advisory.faq.1" data-review>A physician advisor works between the hospital, its physicians and the health plans. The work includes reviewing patient status and medical necessity, holding <span class="nw">peer-to-peer</span> calls with plan medical directors, helping write appeals, and teaching clinical teams about documentation and denial trends.</p>
+          <p data-copy="advisory.faq.1" data-review>A physician advisor works between the hospital, its physicians and the health plans. The work includes reviewing patient status and medical necessity, holding <span class="nw">peer-to-peer</span> calls with plan medical directors, helping write appeals, and teaching clinical teams about documentation and denial trends.<sup class="cite"><a href="#src-1">1</a></sup></p>
         </div>
         <div class="faq-item">
           <h3 data-copy="advisory.faq.2">How is observation versus inpatient status decided for a child?</h3>
-          <p data-copy="advisory.faq.2" data-review>The admitting physician decides, and the medical record has to support that decision. For Medicare, the <span class="nw">two-midnight</span> rule is the benchmark: an admission is generally payable when the physician expects a medically necessary stay that crosses two midnights.</p>
+          <p data-copy="advisory.faq.2" data-review>The admitting physician decides, and the medical record has to support that decision. For Medicare, the <span class="nw">two-midnight</span> rule is the benchmark: an admission is generally payable when the physician expects a medically necessary stay that crosses two midnights.<sup class="cite"><a href="#src-5">5</a></sup></p>
         </div>
         <div class="faq-item">
           <h3 data-copy="advisory.faq.3">What is a <span class="nw">peer-to-peer</span> review?</h3>
-          <p data-copy="advisory.faq.3" data-review>When a health plan disputes the medical necessity of a stay, it often offers a <span class="nw">peer-to-peer</span>: a call between a hospital physician, often a physician advisor, and the plan’s medical director. The hospital physician walks through the child’s course against the plan’s criteria.</p>
+          <p data-copy="advisory.faq.3" data-review>When a health plan disputes the medical necessity of a stay, it often offers a <span class="nw">peer-to-peer</span>: a call between a hospital physician, often a physician advisor, and the plan’s medical director. The hospital physician walks through the child’s course against the plan’s criteria.<sup class="cite"><a href="#src-1">1</a></sup></p>
         </div>
         <div class="faq-item">
           <h3 data-copy="advisory.faq.4">How does pediatric utilization management differ from adult utilization management?</h3>
-          <p data-copy="advisory.faq.4" data-review>The criteria, the payers and the available expertise differ. InterQual’s pediatric criteria span nine levels of care, including newborn nursery and neonatal intensive care, and MCG publishes pediatric inpatient guidelines. A pediatric program writing in <cite>The Hospitalist</cite> in 2024 reported a significant gap in pediatric-specific expertise among outside utilization vendors.</p>
+          <p data-copy="advisory.faq.4" data-review>The criteria, the payers and the available expertise differ. InterQual’s pediatric criteria span nine levels of care, including newborn nursery and neonatal intensive care,<sup class="cite"><a href="#src-2">2</a></sup> and MCG publishes pediatric inpatient guidelines.<sup class="cite"><a href="#src-3">3</a></sup> A pediatric program writing in <cite>The Hospitalist</cite> in 2024 reported a significant gap in pediatric-specific expertise among outside utilization vendors.<sup class="cite"><a href="#src-1">1</a></sup></p>
         </div>
         <div class="faq-item">
           <h3 data-copy="advisory.faq.5">Can AI help with utilization review and denial appeals, and where does physician judgment stay?</h3>
-          <p data-copy="advisory.faq.5" data-review>Software can assist, for example by checking a record against posted coverage criteria. For Medicare Advantage plans, CMS said in February 2024 that each decision must rest on the individual patient’s circumstances, and that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation. I hold AI for children’s hospitals to the same standard.</p>
+          <p data-copy="advisory.faq.5" data-review>Software can assist, for example by checking a record against posted coverage criteria.<sup class="cite"><a href="#src-4">4</a></sup> For Medicare Advantage plans, CMS said in February 2024 that each decision must rest on the individual patient’s circumstances, and that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.<sup class="cite"><a href="#src-4">4</a></sup> I hold AI for children’s hospitals to the same standard.</p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section" id="sources" aria-labelledby="sources-h">
+    <div class="wrap split">
+      <h2 id="sources-h">Sources</h2>
+      <ol class="sources" data-copy="advisory.sources">
+        <li id="src-1">Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. <cite>The Hospitalist</cite>; April 1, 2024. <a href="https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/"><span class="nw">the-hospitalist</span>.org</a></li>
+        <li id="src-2">InterQual Acute Pediatric Criteria (product sheet). Optum. <a href="https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf">optum.com</a></li>
+        <li id="src-3">Fundamentals of the MCG Care Guidelines Pediatric Inpatient &amp; Surgical Care (course page; course provider MCG). The Commission. <a href="https://yourcommission.org//courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0">yourcommission.org</a></li>
+        <li id="src-4">HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (<span class="nw">CMS-4201-F</span>), question 2. Centers for Medicare &amp; Medicaid Services; February 6, 2024. <a href="https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf">cms.gov</a></li>
+        <li id="src-5">Fact Sheet: <span class="nw">Two-Midnight</span> Rule (updated March 12, 2026). Centers for Medicare &amp; Medicaid Services; 2026. <a href="https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf">cms.gov</a></li>
+        <li id="src-6">Medicaid and Children’s Health: 5 Issues to Watch Amid Recent Federal Changes. KFF; October 15, 2025. <a href="https://www.kff.org/medicaid/medicaid-and-childrens-health-5-issues-to-watch-amid-recent-federal-changes/">kff.org</a></li>
+      </ol>
     </div>
   </section>
 

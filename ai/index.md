@@ -3,16 +3,20 @@ title: "Clinical AI Advisor and Validator for Pediatrics | Neel Shah"
 description: "A pediatric intensivist and clinical informaticist who checks health AI against pediatric data and bedside practice. Validation and advisory inquiries."
 canonical: "https://neelshahmd.com/ai/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T01:38:59-06:00"
+date_modified: "2026-12-02T02:31:30-06:00"
 ---
 
 # Clinical validation of health AI for children’s care
 
-I am a practicing pediatric intensivist, board certified in clinical informatics, with an MSc in biomedical informatics. My research builds and tests prediction models for children on ECMO, the machine that takes over for failing lungs or heart, and reports where those models fall short. As Lead Physician Advisor at St. Louis Children’s Hospital, I also work on hospital stays, denials and documentation, the steps that utilization and documentation AI aims to assist. I am open to clinical validation, advisory-board and product-advice work for companies whose AI reaches children’s care.
+I am a practicing pediatric intensivist, board certified in clinical informatics, with an MSc in biomedical informatics. My research builds and tests prediction models for children on ECMO, the machine that takes over for failing lungs or heart, and reports where those models fall short.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+As Lead Physician Advisor at St. Louis Children’s Hospital, I also work on hospital stays, denials and documentation, the steps that utilization and documentation AI aims to assist. I am open to clinical validation, advisory-board and product-advice work for companies whose AI reaches children’s care.
 
 ## Clinical validation of AI for children
 
-A model that works in adults, or at one hospital, can fail in children or at the next hospital. The American Academy of Pediatrics’ [October 2026 policy statement](https://www.aap.org/en/news-room/news-releases/aap/2026/american-academy-of-pediatrics-provides-guidance-on-safe-equitable-and-effective-use-of-generative-artificial-intelligence-for-clinicians/) notes that few generative AI tools have been rigorously evaluated in pediatrics, and it asks hospitals to check for validation on pediatric data before adopting one. I check who was in the training data, how the model performs in a new pediatric population, and whether its labels match what happened at the bedside. I also serve as an endpoint adjudicator for TITRE, a 22-site randomized trial in children on ECMO, scoring organ dysfunction from blinded records (NCT05405426).
+A model that works in adults, or at one hospital, can fail in children or at the next hospital. The American Academy of Pediatrics’ October 2026 policy statement notes that few generative AI tools have been rigorously evaluated in pediatrics, and it asks hospitals to check for validation on pediatric data before adopting one.[1,5] I check who was in the training data, how the model performs in a new pediatric population, and whether its labels match what happened at the bedside. I also serve as an endpoint adjudicator for TITRE, a 22-site randomized trial in children on ECMO, scoring organ dysfunction from blinded records (NCT05405426).
 
 ## Documentation and ambient AI
 
@@ -20,7 +24,7 @@ In a children’s hospital, the clinical note feeds coding, clinical documentati
 
 ## AI for utilization review and prior authorization
 
-As a physician advisor, I work on the hospital side of utilization review for children: status, peer-to-peer calls and denials. For Medicare Advantage plans, CMS has said software may assist with coverage decisions but cannot alone deny an admission or downgrade it to observation. Products for children’s care also have to handle pediatric criteria sets, which include levels such as neonatal intensive care.
+As a physician advisor, I work on the hospital side of utilization review for children: status, peer-to-peer calls and denials. For Medicare Advantage plans, CMS has said software may assist with coverage decisions but cannot alone deny an admission or downgrade it to observation.[2] Products for children’s care also have to handle pediatric criteria sets, which include levels such as neonatal intensive care.[3,4]
 
 ## Advisory boards
 
@@ -28,7 +32,7 @@ I am open to serving on clinical advisory boards for companies whose products re
 
 ## How I evaluate a tool
 
-Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 policy statement.
+Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 policy statement.[1]
 
 1. Check the labels against the bedside.
    In 78 children on ECMO, the chart held 3,471 low blood pressure events where continuous monitoring found 13,936 (PMID 42039933). That gap may limit the accuracy of models trained on chart data.
@@ -39,7 +43,7 @@ Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 pol
 4. Compare it with clinicians and simpler models.
    In 174 children on ECMO, a neural network predicted brain injury on imaging with 73% sensitivity and 80% specificity. Logistic regression reached 62% and 61%, and clinician judgment 39% and 69% (PMID 32842683).
 5. Keep a physician at the decision.
-   My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside (PMID 36376506). The lead author of the AAP’s 2026 policy statement on generative AI said its use will need rigorous human oversight and accountability.
+   My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside (PMID 36376506). The lead author of the AAP’s 2026 policy statement on generative AI said its use will need rigorous human oversight and accountability.[1]
 
 ## AI and prediction-model papers
 
@@ -65,7 +69,7 @@ Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 pol
    Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international COVID-19 cohort. *Artificial Organs*, 2023. First author.
    [PMID 37032544](https://pubmed.ncbi.nlm.nih.gov/37032544/); [DOI 10.1111/aor.14542](https://doi.org/10.1111/aor.14542)
 8. ForecastECMO predicted which ICU patients with COVID-19 would receive ECMO up to 48 hours ahead.
-   Multi-horizon predictive models for guiding extracorporeal resource allocation in critically ill COVID-19 patients. *Journal of the American Medical Informatics Association*, 2023. Second author.
+   Multi-horizon predictive models for guiding extracorporeal resource allocation in critically ill COVID-19 patients. *Journal of the American Medical Informatics Association*, 2023. Co-author.
    [PMID 36575995](https://pubmed.ncbi.nlm.nih.gov/36575995/); [DOI 10.1093/jamia/ocac256](https://doi.org/10.1093/jamia/ocac256)
 9. A review of machine learning and AI methods in pediatric critical care, their uses and their limits at the bedside.
    The use of machine learning and artificial intelligence within pediatric critical care. *Pediatric Research*, 2023. First author.
@@ -93,11 +97,11 @@ Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 pol
 
 ### How should a children’s hospital check an AI tool before using it?
 
-The AAP’s October 2026 policy statement asks hospitals to vet AI tools for HIPAA compliance, financial conflicts and validation on pediatric data before using them.
+The AAP’s October 2026 policy statement asks hospitals to vet AI tools for HIPAA compliance, financial conflicts and validation on pediatric data before using them.[5]
 
 ### Why can an AI model that works in adults fail in children?
 
-The AAP’s 2026 policy statement notes that adult patient data may not apply to children. The answer is testing in children, at more than one site, before use.
+The AAP’s 2026 policy statement notes that adult patient data may not apply to children.[5] The answer is testing in children, at more than one site, before use.
 
 ### What does a clinical advisor to a health-AI company do?
 
@@ -110,6 +114,14 @@ I am open to both, and to shorter product reviews. This work is my own and indep
 ### How do I ask about advisory, speaking or AI-validation work?
 
 Use the [inquiry form](https://neelshahmd.com/contact/). Tell me who you are, what you are building or running, what you need checked and by when. Do not send patient information. The site lists no prices or packages; scope comes after a first conversation.
+
+## Sources
+
+1. American Academy of Pediatrics Provides Guidance on Safe, Equitable and Effective Use of Generative Artificial Intelligence for Clinicians (news release on the policy statement “Recommendations for the Development and Implementation of Generative Artificial Intelligence Tools in Pediatric Clinical Care”). American Academy of Pediatrics; 2026. [aap.org](https://www.aap.org/en/news-room/news-releases/aap/2026/american-academy-of-pediatrics-provides-guidance-on-safe-equitable-and-effective-use-of-generative-artificial-intelligence-for-clinicians/)
+2. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), question 2. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
+3. InterQual Acute Pediatric Criteria (product sheet). Optum. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf)
+4. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org//courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
+5. AAP publishes guidance for AI use in pediatrics. Healio; October 5, 2026. [healio.com](https://www.healio.com/news/pediatrics/20261005/aap-publishes-guidance-for-ai-use-in-pediatrics)
 
 ## Inquiries
 

@@ -3,7 +3,7 @@ title: "Neel Shah, MD, MSc | Pediatric Critical Care and Clinical AI"
 description: "Neel Shah, MD, MSc, is a pediatric intensivist at Washington University in St. Louis, a physician advisor and a board-certified clinical informaticist."
 canonical: "https://neelshahmd.com/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T02:09:11-06:00"
+date_modified: "2026-12-02T02:31:48-06:00"
 ---
 
 # Neel Shah, MD, MSc
@@ -72,20 +72,16 @@ A generic sequence for one hospital stay; it describes no specific hospital, hea
 
 Much of my research applies machine learning and large datasets to children on ECMO (machine support for failing lungs or heart).
 
-1. A neural network read brain-injury risk better than clinicians.
-   In 174 children on ECMO, a neural network predicted brain injury on imaging with 73% sensitivity and 80% specificity; clinician judgment reached 39% and 69%.
+1. A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.
    Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author.
    [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/); [DOI 10.3390/jcm9092718](https://doi.org/10.3390/jcm9092718)
-2. Charted blood pressure misses brief drops.
-   In 78 children on ECMO, the chart held 3,471 low blood pressure events where continuous monitoring found 13,936, a gap that may limit the accuracy of decision-support tools and machine-learning models.
+2. Chart-interval blood pressure under-counts brief low-pressure events in children on ECMO, which may limit the accuracy of decision-support tools and machine-learning models.
    EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO. *Information*, 2026. First author.
    [PMID 42039933](https://pubmed.ncbi.nlm.nih.gov/42039933/); [DOI 10.3390/info17020135](https://doi.org/10.3390/info17020135)
-3. Published ECMO mortality scores held up poorly.
-   In an international cohort of 1,147 patients with COVID-19 on ECMO, these scores, each calculated in the patients with enough data, separated survivors from non-survivors poorly (AUROC 0.58 to 0.62, where 0.5 is chance).
+3. Published ECMO mortality scores discriminated poorly in 1,147 patients with COVID-19.
    Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international COVID-19 cohort. *Artificial Organs*, 2023. First author.
    [PMID 37032544](https://pubmed.ncbi.nlm.nih.gov/37032544/); [DOI 10.1111/aor.14542](https://doi.org/10.1111/aor.14542)
-4. Registry data on 7,270 children: early carbon dioxide drops and the brain.
-   A fall in blood carbon dioxide of more than 30% soon after starting ECMO was independently associated with neurologic complications (odds ratio 1.25; 95% CI, 1.07 to 1.46).
+4. In 7,270 children on ECMO, a PaCO2 drop of more than 30% soon after starting was independently linked to neurologic complications (OR 1.25).
    Early Changes in Arterial Partial Pressure of Carbon Dioxide and Blood Pressure After Starting Extracorporeal Membrane Oxygenation in Children: Extracorporeal Life Support Organization Database Study of Neurologic Complications. *Pediatric Critical Care Medicine*, 2023. First author.
    [PMID 36877009](https://pubmed.ncbi.nlm.nih.gov/36877009/); [DOI 10.1097/PCC.0000000000003216](https://doi.org/10.1097/PCC.0000000000003216)
 

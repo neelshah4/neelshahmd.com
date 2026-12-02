@@ -3,7 +3,7 @@ title: "Advisory and Speaking Inquiries | Neel Shah, MD"
 description: "Send an inquiry about pediatric utilization advisory work, clinical AI validation, advisory boards or a talk. Do not send patient information."
 canonical: "https://neelshahmd.com/contact/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T01:38:34-06:00"
+date_modified: "2026-12-02T02:31:48-06:00"
 ---
 
 # Advisory, speaking and AI-validation inquiries

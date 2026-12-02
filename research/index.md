@@ -3,7 +3,7 @@ title: "Pediatric Critical Care and AI Research | Neel Shah, MD"
 description: "Research on brain and lung injury in children on ECMO and on testing clinical prediction models, with plain findings, PMIDs and DOIs."
 canonical: "https://neelshahmd.com/research/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T02:09:16-06:00"
+date_modified: "2026-12-02T02:31:37-06:00"
 ---
 
 # Research and publications
@@ -29,31 +29,31 @@ With colleagues in computer science and informatics, I have built and tested mac
 
 ### Clinical AI and prediction models
 
-1. In 174 children on ECMO, a neural network predicted brain injury on imaging (AUC 0.76, 73% sensitivity) better than logistic regression or clinician judgment.
+1. A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.
    **Shah N**, Farhat A, Tweed J, et al. Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author.
    [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/); [DOI 10.3390/jcm9092718](https://doi.org/10.3390/jcm9092718)
-2. In an international cohort of 1,147 patients with COVID-19 on ECMO, these scores, each calculated in the patients with enough data, separated survivors from non-survivors poorly (AUROC 0.58 to 0.62, where 0.5 is chance).
+2. Published ECMO mortality scores discriminated poorly in 1,147 patients with COVID-19.
    **Shah N**, Xue B, Xu Z, et al. Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international COVID-19 cohort. *Artificial Organs*, 2023. First author.
    [PMID 37032544](https://pubmed.ncbi.nlm.nih.gov/37032544/); [DOI 10.1111/aor.14542](https://doi.org/10.1111/aor.14542)
-3. Neuro-SPARK is a first risk score for neurologic injury in children on ECMO built from the ELSO registry; accuracy was moderate (AUROC 0.63 V-V, 0.64 V-A) with good calibration.
+3. Neuro-SPARK, a registry-based risk score for neurologic injury on ECMO, had moderate discrimination and good calibration.
    **Shah N**, Mathur S, Shanmugham P, et al. Neurologic Statistical Prognostication and Risk Assessment for Kids on Extracorporeal Membrane Oxygenation-Neuro SPARK. *ASAIO Journal*, 2024. First author.
    [PMID 38557687](https://pubmed.ncbi.nlm.nih.gov/38557687/); [DOI 10.1097/MAT.0000000000002106](https://doi.org/10.1097/MAT.0000000000002106)
-4. The ForecastECMO model predicted which COVID-19 ICU patients would receive ECMO up to 48 hours ahead (AUROC 0.94-0.95 at 18 hours).
+4. ForecastECMO predicted which ICU patients with COVID-19 would receive ECMO up to 48 hours ahead.
    Xue B, **Shah N**, Yang H, et al. Multi-horizon predictive models for guiding extracorporeal resource allocation in critically ill COVID-19 patients. *Journal of the American Medical Informatics Association*, 2023. Co-author.
    [PMID 36575995](https://pubmed.ncbi.nlm.nih.gov/36575995/); [DOI 10.1093/jamia/ocac256](https://doi.org/10.1093/jamia/ocac256)
-5. A deep-learning model (PreEMPT-ECMO) trained on 101,400 COVID-19 patients predicted who would need ECMO up to 96 hours ahead and beat standard machine-learning models.
+5. PreEMPT-ECMO, a deep-learning model, predicted ECMO use up to 96 hours ahead in 101,400 patients with COVID-19 and beat standard machine-learning models.
    Zhu D, Xue B, **Shah N**, et al. Multi-modal prediction of extracorporeal support-a resource intensive therapy, utilizing a large national database. *JAMIA Open*, 2025. Co-author.
    [PMID 39764170](https://pubmed.ncbi.nlm.nih.gov/39764170/); [DOI 10.1093/jamiaopen/ooae158](https://doi.org/10.1093/jamiaopen/ooae158)
-6. A kidney-injury risk model built at one hospital worked poorly at first on data from many children’s hospitals; after adding features available at 12 hours, discrimination improved (AUROC 0.80-0.88 across 186,540 ICU admissions).
+6. Across 186,540 admissions of critically ill children, a kidney-injury risk model discriminated poorly after recalibration (AUROC 0.65 to 0.78) and better once new features were added (AUROC 0.80 to 0.88).
    Dziorny AC, Drury S, Clark A, …, **Shah N**, et al. External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data. *Critical Care Explorations*, 2026. Co-author.
    [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/); [DOI 10.1097/CCE.0000000000001425](https://doi.org/10.1097/CCE.0000000000001425)
-7. A review of machine learning methods for pediatric ICU data, how each works, and where they help or fail at the bedside.
+7. A review of machine learning and AI methods in pediatric critical care, their uses and their limits at the bedside.
    **Shah N**, Arshad A, Mazer MB, et al. The use of machine learning and artificial intelligence within pediatric critical care. *Pediatric Research*, 2023. First author.
    [PMID 36376506](https://pubmed.ncbi.nlm.nih.gov/36376506/); [DOI 10.1038/s41390-022-02380-6](https://doi.org/10.1038/s41390-022-02380-6)
 
 ### Big data: registries and high-frequency monitoring
 
-1. In 78 children on ECMO, the electronic health record captured 3,471 brief low blood pressure events where 5-second monitoring found 13,936, an under-count that may limit the accuracy of decision-support tools and machine-learning models.
+1. Chart-interval blood pressure under-counts brief low-pressure events in children on ECMO, which may limit the accuracy of decision-support tools and machine-learning models.
    **Shah N**, Sanford E, Busch DR, et al. EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO. *Information (Basel)*, 2026. First author.
    [PMID 42039933](https://pubmed.ncbi.nlm.nih.gov/42039933/); [DOI 10.3390/info17020135](https://doi.org/10.3390/info17020135)
 2. In 7,270 children on ECMO, a PaCO2 drop of more than 30% soon after starting was independently linked to neurologic complications (OR 1.25).
@@ -65,7 +65,7 @@ With colleagues in computer science and informatics, I have built and tested mac
 4. In 72 children on ECMO, total time with impaired cerebral autoregulation was not linked to brain injury, but impaired autoregulation was most common before ECMO and low blood pressure during those periods was associated with injury.
    Sanford EL, Busch DR, **Shah N**, et al. Impaired Cerebral Autoregulation in Pediatric Patients with ECMO: A Retrospective Analysis of ECMO Time Periods and Association with Neurologic Injury. *Neurocritical Care*, 2026. Co-author.
    [PMID 42151721](https://pubmed.ncbi.nlm.nih.gov/42151721/); [DOI 10.1007/s12028-026-02531-1](https://doi.org/10.1007/s12028-026-02531-1)
-5. A systematic review of 257 studies and a modified Delphi process produced 24 guiding principles for sharing and harmonizing critical care data.
+5. A systematic review of 257 studies and a modified Delphi process produced 24 principles for sharing and harmonizing critical care data.
    Armaignac DL, Heavner SF, Rausen M, …, **Shah N**, et al. Guiding Principles for Data Sharing and Harmonization: Results of a Systematic Review and Modified Delphi From the Society of Critical Care Medicine Data Science Campaign. *Critical Care Medicine*, 2025. Co-author.
    [PMID 39982146](https://pubmed.ncbi.nlm.nih.gov/39982146/); [DOI 10.1097/CCM.0000000000006578](https://doi.org/10.1097/CCM.0000000000006578)
 
@@ -95,10 +95,11 @@ With colleagues in computer science and informatics, I have built and tested mac
 
 ## Conference papers
 
-1. A conference paper that uses a large language model to help build a causal network of factors in pediatric ECMO.
+1. A large language model helped build a causal network of factors in pediatric ECMO.
    Mathur S, Singh R, Skinner M, …, **Shah N**, et al. LLM-Guided Causal Bayesian Network Construction for Pediatric Patients on ECMO. *AIME 2025, Lecture Notes in Computer Science*, 2025. Co-author.
    [DOI 10.1007/978-3-031-95841-0_48](https://doi.org/10.1007/978-3-031-95841-0_48)
-2. Xue B, Said AS, Xu Z, …, **Shah N**, et al. Assisting clinical decisions for scarcely available treatment via disentangled latent representation. *ACM SIGKDD 2023 Proceedings*, 2023. Co-author.
+2. Assisting clinical decisions for scarcely available treatment via disentangled latent representation.
+   Xue B, Said AS, Xu Z, …, **Shah N**, et al. Assisting clinical decisions for scarcely available treatment via disentangled latent representation. *ACM SIGKDD 2023 Proceedings*, 2023. Co-author.
    [DOI 10.1145/3580305.3599774](https://doi.org/10.1145/3580305.3599774)
 
 ## Grants and registry roles

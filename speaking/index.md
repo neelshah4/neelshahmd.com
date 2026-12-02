@@ -3,7 +3,7 @@ title: "Speaking and Teaching on Clinical AI and ECMO | Neel Shah"
 description: "Talks, courses, an SCCM microlearning module and fellowship teaching by Neel Shah, MD, MSc, on clinical AI, ECMO and mechanical ventilation."
 canonical: "https://neelshahmd.com/speaking/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T02:09:16-06:00"
+date_modified: "2026-12-02T02:31:44-06:00"
 ---
 
 # Speaking and teaching
@@ -31,7 +31,7 @@ I speak on clinical AI in children’s care, on ECMO and mechanical ventilation,
    Electrical Impedance Tomography in the Critically Ill Child, a hands-on clinical workshop (course co-director), St. Louis, September 2026.
    Speaker. ECMO and ventilation.
 4. **“Medical AI: Answers Are Not Outcomes”**
-   Department of Pediatrics Grand Rounds, Washington University in St. Louis, St. Louis, August 2026.
+   Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.
    Invited speaker. Clinical AI.
 5. **“The First Hours Matter: Impact of Hyperoxia and Rapid CO2 Removal”**
    Keystone Symposia, Keystone, Colorado, February 2026.
@@ -112,4 +112,4 @@ First author.
 
 To ask about a talk, use the inquiry form and name the meeting, the audience and the date.
 
-[Contact](https://neelshahmd.com/contact/)
+[Send an inquiry](https://neelshahmd.com/contact/)
