@@ -3,7 +3,7 @@ title: "About Neel Shah, MD, MSc | Pediatric Intensivist"
 description: "Neel Shah, MD, MSc: credentials, appointments, boards, education and profile links for the pediatric intensivist at Washington University in St. Louis."
 canonical: "https://neelshahmd.com/about/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T02:09:11-06:00"
+date_modified: "2026-12-02T03:25:37-06:00"
 ---
 
 # About Neel Shah

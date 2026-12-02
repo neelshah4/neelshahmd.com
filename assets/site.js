@@ -76,8 +76,8 @@
      The first time the reader scrolls (wheel, touch or a scroll key), blocks that are still wholly below the screen are
      set pending; each rises into place once as it enters. The utilization sequence draws itself and the cohort dots
      travel to their values the same way. Reduced motion: none of this runs. */
-  var REVEAL = 'main .section-head, main .block-head, main .path-row, main .rows > li, main .faq-item, main .table tbody tr, main .split, main .inquiry-head, main .seq-steps--list > .step';
-  var DEVICES = 'main .seq-steps:not(.seq-steps--list), main .scale';
+  var REVEAL = 'main .section-head, main .block-head, main .path-row, main .rows > li, main .faq-item, main .table tbody tr, main .split, main .inquiry-head';
+  var DEVICES = 'main .seq-steps, main .scale';
   var canMove = !reduce.matches && 'IntersectionObserver' in window;
   var armed = false, io = null;
 

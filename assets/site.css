@@ -77,6 +77,7 @@ h1, h2, h3, h4 { margin: 0; font-family: var(--font); color: var(--ink); text-wr
 h2 { font-size: var(--h2); font-weight: 700; font-stretch: var(--narrow); line-height: 1.04; letter-spacing: -0.015em; }
 h3 { font-size: var(--fs-lead); font-weight: 600; line-height: 1.22; letter-spacing: -0.005em; }
 cite { font-style: italic; }
+sub { font-size: max(var(--fs-small), 0.72em); line-height: 0; vertical-align: -0.22em; }   /* never under the 14.4 px small size */
 a { color: inherit; text-decoration-thickness: 1.5px; text-underline-offset: 0.22em; }
 a:hover { text-decoration-thickness: 2.5px; }
 ::selection { background: var(--ink); color: var(--ground); }
@@ -234,16 +235,6 @@ html.menu-open { overflow: hidden; }
 .panel .step-text { color: var(--panel-text); }
 .panel .step.is-decision::after { color: var(--panel-ink); }
 .panel .decision .step-label, .panel .decision .step-text { color: var(--on-accent); }
-/* list form (/ai/ method): the same trace, ticks and numbers turned vertical, label left and text right */
-.seq-steps--list { display: block; margin-top: 0; }
-.seq-steps--list .step { display: grid; grid-template-columns: 5fr 7fr; column-gap: var(--gap); padding: 0 0 44px; }
-.seq-steps--list .step::before { left: 0; right: auto; top: 14px; bottom: -14px; width: 2px; height: auto; }
-.seq-steps--list .step:last-child { padding-bottom: 0; }
-.seq-steps--list .step:last-child::before { display: none; }
-.seq-steps--list .step::after { left: 20px; top: 3px; }
-.seq-steps--list .step-tick { left: -7px; top: 13px; width: 16px; height: 2px; }
-.seq-steps--list .step-label { padding-left: 56px; margin-bottom: 0; max-width: calc(20ch + 56px); }
-.seq-steps--list .step-text { max-width: 33em; }
 
 /* ---------------------------------------------------------------- rows (papers, tools, talks, profiles) */
 .block + .block { margin-top: clamp(64px, 7vw, 104px); }
@@ -261,9 +252,8 @@ html.menu-open { overflow: hidden; }
 .rows h4 { margin: 0; text-wrap: balance; }
 .group-head { font-size: var(--fs-sub); font-weight: 700; font-stretch: var(--narrow); line-height: 1.08; letter-spacing: -0.01em; color: var(--ink); max-width: 16em; text-wrap: balance; }
 .panel .group-head { color: var(--panel-ink); }
-/* /speaking/: titles take the wide column so long titles wrap to two or three lines */
-.rows--wide > li { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
-.rows--wide .row-lead { max-width: 30em; }
+/* /speaking/: the site's 5/7 split; long titles use the whole left column */
+.rows--wide .row-lead { max-width: none; }
 .block-head--stack { display: block; }
 .rows--cite .row-lead { max-width: 32ch; }
 .rows--tools .row-lead a { display: block; width: fit-content; }   /* first line of a two-line tool name sits on the row baseline */
@@ -279,7 +269,7 @@ html.menu-open { overflow: hidden; }
 .paper-ids a { display: inline-block; white-space: nowrap; padding-block: 12px; margin-block: -8px; }   /* 44 px targets */
 /* ruled list beside a split heading (/speaking/ fellowship teaching) */
 .split-lede { margin-top: 16px; }
-.ruled-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule-strong); max-width: 36em; }
+.ruled-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule-strong); }
 .ruled-list li { padding-block: 14px; border-bottom: 1px solid var(--rule); font-size: var(--fs-body); line-height: 1.45; color: var(--ink); text-wrap: pretty; }
 .ruled-list .note { color: var(--meta); }
 
@@ -326,9 +316,8 @@ html.menu-open { overflow: hidden; }
 .hero-split { display: grid; grid-template-columns: 7fr 5fr; gap: var(--gap); margin-top: clamp(24px, 3vw, 36px); align-items: start; }
 .hero-split .intro { margin-top: 0; }
 .hero-split .go, .hero-cta { margin-top: 28px; }
-.page-hero:has(+ .hero-after) { padding-bottom: clamp(32px, 4vw, 56px); }
-.hero-after .hero-after-row { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap); padding-top: 28px; border-top: 1px solid var(--rule-strong); }
-.hero-after p { font-size: var(--fs-body); line-height: 1.6; max-width: 33em; color: var(--text); }
+.hero-more { font-size: var(--fs-body); line-height: 1.6; color: var(--text); max-width: 33em; padding-top: 6px; }
+.hero-more + .roles-strip { margin-top: 28px; }
 .roles-strip { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule-strong); }
 .roles-strip li { font-size: var(--fs-body); line-height: 1.4; padding-block: 14px; border-bottom: 1px solid var(--rule); }
 .bullets { margin: 0; padding-left: 1.2em; display: grid; gap: 12px; max-width: 34em; }
@@ -375,7 +364,6 @@ sup.cite a { text-decoration: none; font-weight: 600; }
 .scale-track { position: relative; height: 32px; container-type: inline-size; }
 .scale-track::before { content: ""; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: var(--rule-strong); }
 .scale-dot { position: absolute; top: 50%; left: calc(var(--v) * 1%); width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--ink); }
-.scale-dot.is-max { width: 18px; height: 18px; margin: -9px 0 0 -9px; background: var(--accent); }
 .scale-axis { display: grid; grid-template-columns: var(--label-col) minmax(0, 1fr); column-gap: 24px; border-top: 1px solid var(--rule-strong); }
 .scale-ticks { position: relative; height: 28px; }
 .scale-ticks span { position: absolute; top: 4px; left: var(--x); transform: translateX(-50%); font-size: var(--fs-small); color: var(--meta); white-space: nowrap; }
@@ -399,7 +387,7 @@ sup.cite a { text-decoration: none; font-weight: 600; }
 /* ---------------------------------------------------------------- single column */
 @media (max-width: 899px) {
   :root { --gap: 24px; }
-  .hero-foot, .path-row, .section-head, .block-head, .inquiry-grid, .split, .faq-item, .hero-split, .rows--wide > li, .hero-after .hero-after-row { grid-template-columns: minmax(0, 1fr); }
+  .hero-foot, .path-row, .section-head, .block-head, .inquiry-grid, .split, .faq-item, .hero-split { grid-template-columns: minmax(0, 1fr); }
   .hero-foot { gap: 24px; }
   .path-row { gap: 20px; }
   .section-head { align-items: start; gap: 16px; }
@@ -424,11 +412,6 @@ sup.cite a { text-decoration: none; font-weight: 600; }
   .step.is-decision { padding: 0 0 36px 44px; display: block; }
   .step.is-decision .step-tick { display: block; left: 0; top: 22px; width: 44px; height: 6px; background: var(--accent); }
   .decision { margin-top: 0; min-height: 0; padding: 22px 20px 24px; }
-  .seq-steps--list .step { grid-template-columns: 1fr; row-gap: 10px; padding: 0 0 36px 44px; }
-  .seq-steps--list .step:last-child { padding-bottom: 0; }
-  .seq-steps--list .step::after { display: none; }
-  .seq-steps--list .step-label { padding-left: 0; max-width: none; }
-  .seq-steps--list .step::before { top: 14px; bottom: -14px; }
   .table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .table tr { display: grid; grid-template-columns: 1fr auto; column-gap: 16px; padding-block: 14px; border-bottom: 1px solid var(--panel-rule); }
   .table td { display: block; padding: 0; border: 0; }

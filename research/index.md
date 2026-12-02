@@ -3,7 +3,7 @@ title: "Pediatric Critical Care and AI Research | Neel Shah, MD"
 description: "Research on brain and lung injury in children on ECMO and on testing clinical prediction models, with plain findings, PMIDs and DOIs."
 canonical: "https://neelshahmd.com/research/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T02:31:37-06:00"
+date_modified: "2026-12-02T03:25:37-06:00"
 ---
 
 # Research and publications
@@ -42,7 +42,7 @@ With colleagues in computer science and informatics, I have built and tested mac
    Xue B, **Shah N**, Yang H, et al. Multi-horizon predictive models for guiding extracorporeal resource allocation in critically ill COVID-19 patients. *Journal of the American Medical Informatics Association*, 2023. Co-author.
    [PMID 36575995](https://pubmed.ncbi.nlm.nih.gov/36575995/); [DOI 10.1093/jamia/ocac256](https://doi.org/10.1093/jamia/ocac256)
 5. PreEMPT-ECMO, a deep-learning model, predicted ECMO use up to 96 hours ahead in 101,400 patients with COVID-19 and beat standard machine-learning models.
-   Zhu D, Xue B, **Shah N**, et al. Multi-modal prediction of extracorporeal support-a resource intensive therapy, utilizing a large national database. *JAMIA Open*, 2025. Co-author.
+   Zhu D, Xue B, **Shah N**, et al. Multi-modal prediction of extracorporeal support—a resource intensive therapy, utilizing a large national database. *JAMIA Open*, 2025. Co-author.
    [PMID 39764170](https://pubmed.ncbi.nlm.nih.gov/39764170/); [DOI 10.1093/jamiaopen/ooae158](https://doi.org/10.1093/jamiaopen/ooae158)
 6. Across 186,540 admissions of critically ill children, a kidney-injury risk model discriminated poorly after recalibration (AUROC 0.65 to 0.78) and better once new features were added (AUROC 0.80 to 0.88).
    Dziorny AC, Drury S, Clark A, …, **Shah N**, et al. External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data. *Critical Care Explorations*, 2026. Co-author.
@@ -72,10 +72,10 @@ With colleagues in computer science and informatics, I have built and tested mac
 ### ECMO and lung physiology
 
 1. A review arguing that swings in pulmonary blood flow and pressure during mechanical ventilation injure the lung’s small vessels, so heart-lung targets may help prevent ventilator-induced injury.
-   **Shah N**, Katira BH. Role of cardiopulmonary interactions in development of ventilator-induced lung injury-Experimental evidence and clinical Implications. *Frontiers in Physiology*, 2023. First author.
+   **Shah N**, Katira BH. Role of cardiopulmonary interactions in development of ventilator-induced lung injury—Experimental evidence and clinical Implications. *Frontiers in Physiology*, 2023. First author.
    [PMID 37534365](https://pubmed.ncbi.nlm.nih.gov/37534365/); [DOI 10.3389/fphys.2023.1228476](https://doi.org/10.3389/fphys.2023.1228476)
 2. A review finding that most ECMO prognostic scores rely on registry data and predict mortality, leaving a gap in tools that guide timing of cannulation.
-   **Shah N**, Said AS. Extracorporeal Support Prognostication-Time to Move the Goal Posts?. *Membranes*, 2021. First author.
+   **Shah N**, Said AS. Extracorporeal Support Prognostication—Time to Move the Goal Posts? *Membranes*, 2021. First author.
    [PMID 34357187](https://pubmed.ncbi.nlm.nih.gov/34357187/); [DOI 10.3390/membranes11070537](https://doi.org/10.3390/membranes11070537)
 
 ## Other peer-reviewed papers

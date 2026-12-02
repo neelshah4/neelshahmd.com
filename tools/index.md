@@ -3,7 +3,7 @@ title: "Open Clinical Teaching and AI Tools | Neel Shah, MD"
 description: "Thirteen teaching tools for pediatric and adult critical care, and open-source AI plugins that check citations and numbers in a draft."
 canonical: "https://neelshahmd.com/tools/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T01:38:59-06:00"
+date_modified: "2026-12-02T03:25:37-06:00"
 ---
 
 # Open tools for bedside teaching and clinical AI

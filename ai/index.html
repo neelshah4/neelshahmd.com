@@ -112,18 +112,16 @@
   <section class="page-hero" aria-labelledby="ai-h">
     <div class="wrap">
       <h1 class="page-title" id="ai-h" data-copy="ai.h1">Clinical validation of health AI for children’s care</h1>
-      <p class="intro" data-copy="ai.intro">I am a practicing pediatric intensivist, board certified in clinical informatics, with an MSc in biomedical informatics. My research builds and tests prediction models for children on ECMO, the machine that takes over for failing lungs or heart, and reports where those models fall short.</p>
-      <a class="go hero-cta" href="/contact/" data-copy="ai.cta">Send an inquiry</a>
-    </div>
-  </section>
-
-  <section class="section hero-after" aria-label="About this work">
-    <div class="wrap">
-      <div class="hero-after-row">
-        <p data-copy="ai.intro">As Lead Physician Advisor at St. Louis Children’s Hospital, I also work on hospital stays, denials and documentation, the steps that utilization and documentation AI aims to assist. I am open to clinical validation, advisory-board and product-advice work for companies whose AI reaches children’s care.</p>
+      <div class="hero-split">
+        <div>
+          <p class="intro" data-copy="ai.intro">I am a practicing pediatric intensivist, board certified in clinical informatics, with an MSc in biomedical informatics. My research builds and tests prediction models for children on ECMO, the machine that takes over for failing lungs or heart, and reports where those models fall short.</p>
+          <a class="go" href="/contact/" data-copy="ai.cta">Send an inquiry</a>
+        </div>
+        <p class="hero-more" data-copy="ai.intro">As Lead Physician Advisor at St. Louis Children’s Hospital, I also work on hospital stays, denials and documentation, the steps that utilization and documentation AI aims to assist. I am open to clinical validation, advisory-board and product-advice work for companies whose AI reaches children’s care.</p>
       </div>
     </div>
   </section>
+
 
   <section class="section panel" id="work" aria-label="Work">
     <div class="wrap">
@@ -160,13 +158,28 @@
         <h2 id="method-h" data-copy="ai.method.heading">How I evaluate a tool</h2>
         <p class="lede" data-copy="ai.method.lede">Five checks, drawn from papers I wrote or <span class="nw">co-wrote</span> and from the AAP’s 2026 policy statement.<sup class="cite"><a href="#src-1">1</a></sup></p>
       </div>
-      <ol class="seq-steps seq-steps--list">
-        <li class="step" data-copy="ai.method.step-1"><span class="step-tick" aria-hidden="true"></span><p class="step-label">Check the labels against the bedside.</p><p class="step-text">In 78 children on ECMO, the chart held 3,471 low blood pressure events where continuous monitoring found 13,936 (PMID 42039933). That gap may limit the accuracy of models trained on chart data.</p></li>
-        <li class="step" data-copy="ai.method.step-2"><span class="step-tick" aria-hidden="true"></span><p class="step-label">Test it in a new population.</p><p class="step-text">Published ECMO mortality scores discriminated poorly in 1,147 patients with <span class="nw">COVID-19</span> (AUROC 0.58 to 0.62; PMID 37032544). A kidney-injury model built at one hospital, then recalibrated on multicenter pediatric data, also discriminated poorly (AUROC 0.65 to 0.78) until new features were added (AUROC 0.80 to 0.88; PMID 42183744).</p></li>
-        <li class="step" data-copy="ai.method.step-3"><span class="step-tick" aria-hidden="true"></span><p class="step-label">Ask for calibration as well as discrimination.</p><p class="step-text">Discrimination is how well a model ranks sicker patients above well ones; calibration is whether its predicted risks match what happens. <span class="nw">Neuro-SPARK</span>, a registry-based score for neurologic injury on ECMO, had moderate discrimination (AUROC 0.63 and 0.64) and good calibration (PMID 38557687).</p></li>
-        <li class="step" data-copy="ai.method.step-4"><span class="step-tick" aria-hidden="true"></span><p class="step-label">Compare it with clinicians and simpler models.</p><p class="step-text">In 174 children on ECMO, a neural network predicted brain injury on imaging with 73% sensitivity and 80% specificity. Logistic regression reached 62% and 61%, and clinician judgment 39% and 69% (PMID 32842683).</p></li>
-        <li class="step" data-copy="ai.method.step-5"><span class="step-tick" aria-hidden="true"></span><p class="step-label">Keep a physician at the decision.</p><p class="step-text">My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside (PMID 36376506). The lead author of the AAP’s 2026 policy statement on generative AI said its use will need rigorous human oversight and accountability.<sup class="cite"><a href="#src-1">1</a></sup></p></li>
-      </ol>
+      <ul class="rows">
+        <li data-copy="ai.method.step-1">
+          <h3 class="row-lead">Check the labels against the bedside.</h3>
+          <p class="row-text">In 78 children on ECMO, the chart held 3,471 low blood pressure events where continuous monitoring found 13,936 (PMID 42039933). That gap may limit the accuracy of models trained on chart data.</p>
+        </li>
+        <li data-copy="ai.method.step-2">
+          <h3 class="row-lead">Test it in a new population.</h3>
+          <p class="row-text">Published ECMO mortality scores discriminated poorly in 1,147 patients with <span class="nw">COVID-19</span> (AUROC 0.58 to 0.62; PMID 37032544). A kidney-injury model built at one hospital, then recalibrated on multicenter pediatric data, also discriminated poorly (AUROC 0.65 to 0.78) until new features were added (AUROC 0.80 to 0.88; PMID 42183744).</p>
+        </li>
+        <li data-copy="ai.method.step-3">
+          <h3 class="row-lead">Ask for calibration as well as discrimination.</h3>
+          <p class="row-text">Discrimination is how well a model ranks sicker patients above well ones; calibration is whether its predicted risks match what happens. <span class="nw">Neuro-SPARK</span>, a registry-based score for neurologic injury on ECMO, had moderate discrimination (AUROC 0.63 and 0.64) and good calibration (PMID 38557687).</p>
+        </li>
+        <li data-copy="ai.method.step-4">
+          <h3 class="row-lead">Compare it with clinicians and simpler models.</h3>
+          <p class="row-text">In 174 children on ECMO, a neural network predicted brain injury on imaging with 73% sensitivity and 80% specificity. Logistic regression reached 62% and 61%, and clinician judgment 39% and 69% (PMID 32842683).</p>
+        </li>
+        <li data-copy="ai.method.step-5">
+          <h3 class="row-lead">Keep a physician at the decision.</h3>
+          <p class="row-text">My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside (PMID 36376506). The lead author of the AAP’s 2026 policy statement on generative AI said its use will need rigorous human oversight and accountability.<sup class="cite"><a href="#src-1">1</a></sup></p>
+        </li>
+      </ul>
     </div>
   </section>
 
@@ -194,7 +207,7 @@
           </li>
           <li class="paper" data-copy="ai.papers.list">
             <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review><span class="nw">PreEMPT-ECMO</span>, a <span class="nw">deep-learning</span> model, predicted ECMO use up to 96 hours ahead in 101,400 patients with <span class="nw">COVID-19</span> and beat standard <span class="nw">machine-learning</span> models.</p>
-            <p class="paper-cite"><span class="paper-title"><span class="nw">Multi-modal</span> prediction of extracorporeal <span class="nw">support-a</span> resource intensive therapy, utilizing a large national database.</span> <cite>JAMIA Open</cite>, 2025. <span class="nw">Co-author</span>.</p>
+            <p class="paper-cite"><span class="paper-title"><span class="nw">Multi-modal</span> prediction of extracorporeal support—a resource intensive therapy, utilizing a large national database.</span> <cite>JAMIA Open</cite>, 2025. <span class="nw">Co-author</span>.</p>
             <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/39764170/">PMID 39764170</a>; <a class="doi" href="https://doi.org/10.1093/jamiaopen/ooae158">DOI 10.1093/jamiaopen/ooae158</a></p>
           </li>
           <li class="paper" data-copy="ai.papers.list">
@@ -236,27 +249,29 @@
         </div>
         <ol class="rows">
           <li data-copy="ai.talks.list">
-            <h3 class="row-lead">“Latest AI Tools.”</h3>
+            <h3 class="row-lead">“Latest AI Tools”</h3>
             <p class="row-text">ELSO 37th Annual Conference, Nashville, September 2026.</p>
           </li>
           <li data-copy="ai.talks.list">
-            <h3 class="row-lead">“Medical AI: Answers Are Not Outcomes.”</h3>
+            <h3 class="row-lead">“Medical AI: Answers Are Not Outcomes”</h3>
             <p class="row-text">Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.</p>
           </li>
           <li data-copy="ai.talks.list">
-            <h3 class="row-lead">Moderator, “AI in Detection of Pulmonary Nodules.”</h3>
+            <h3 class="row-lead">“AI in Detection of Pulmonary Nodules”</h3>
             <p class="row-text">CHEST Annual Meeting, October 2025.</p>
+            <p class="meta">Moderator.</p>
           </li>
           <li data-copy="ai.talks.list">
-            <h3 class="row-lead">Panelist, “AI in ECMO.”</h3>
+            <h3 class="row-lead">“AI in ECMO”</h3>
             <p class="row-text">PALISI PediECMO, St. Louis, June 2025.</p>
+            <p class="meta">Panelist.</p>
           </li>
           <li data-copy="ai.talks.list">
-            <h3 class="row-lead">“AI in Predictive Analytics for Patient Outcomes.”</h3>
+            <h3 class="row-lead">“AI in Predictive Analytics for Patient Outcomes”</h3>
             <p class="row-text">SCCM Midwest Chapter, September 2024.</p>
           </li>
           <li data-copy="ai.talks.list">
-            <h3 class="row-lead">“Advanced Clinical Decision Making: Machine Learning Applications in the Pediatric Intensive Care Unit.”</h3>
+            <h3 class="row-lead">“Advanced Clinical Decision Making: Machine Learning Applications in the Pediatric Intensive Care Unit”</h3>
             <p class="row-text">WFPICCS, Cancun, June 2024.</p>
           </li>
         </ol>

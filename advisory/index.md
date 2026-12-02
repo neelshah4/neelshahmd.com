@@ -3,7 +3,7 @@ title: "Pediatric Physician Advisor: Status and Denials | Neel Shah"
 description: "Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome."
 canonical: "https://neelshahmd.com/advisory/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T02:30:52-06:00"
+date_modified: "2026-12-02T03:25:37-06:00"
 ---
 
 # Pediatric utilization management, status and denials, with AI in view
@@ -12,11 +12,11 @@ I am a pediatric intensivist and Lead Physician Advisor at St. Louis Children’
 
 [Send an inquiry](https://neelshahmd.com/contact/)
 
+I am also board certified in clinical informatics, so I ask of each step where software can help and where a physician has to decide. I am open to advising children’s hospital leaders on pediatric utilization questions and on AI tools for this work. This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.
+
 - Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis
 - Lead Physician Advisor, St. Louis Children’s Hospital
 - Board certified in Clinical Informatics, American Board of Preventive Medicine
-
-I am also board certified in clinical informatics, so I ask of each step where software can help and where a physician has to decide. I am open to advising children’s hospital leaders on pediatric utilization questions and on AI tools for this work. This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.
 
 ## How AI fits a utilization decision
 

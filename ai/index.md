@@ -3,7 +3,7 @@ title: "Clinical AI Advisor and Validator for Pediatrics | Neel Shah"
 description: "A pediatric intensivist and clinical informaticist who checks health AI against pediatric data and bedside practice. Validation and advisory inquiries."
 canonical: "https://neelshahmd.com/ai/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T02:31:30-06:00"
+date_modified: "2026-12-02T03:25:37-06:00"
 ---
 
 # Clinical validation of health AI for children’s care
@@ -34,16 +34,16 @@ I am open to serving on clinical advisory boards for companies whose products re
 
 Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 policy statement.[1]
 
-1. Check the labels against the bedside.
-   In 78 children on ECMO, the chart held 3,471 low blood pressure events where continuous monitoring found 13,936 (PMID 42039933). That gap may limit the accuracy of models trained on chart data.
-2. Test it in a new population.
-   Published ECMO mortality scores discriminated poorly in 1,147 patients with COVID-19 (AUROC 0.58 to 0.62; PMID 37032544). A kidney-injury model built at one hospital, then recalibrated on multicenter pediatric data, also discriminated poorly (AUROC 0.65 to 0.78) until new features were added (AUROC 0.80 to 0.88; PMID 42183744).
-3. Ask for calibration as well as discrimination.
-   Discrimination is how well a model ranks sicker patients above well ones; calibration is whether its predicted risks match what happens. Neuro-SPARK, a registry-based score for neurologic injury on ECMO, had moderate discrimination (AUROC 0.63 and 0.64) and good calibration (PMID 38557687).
-4. Compare it with clinicians and simpler models.
-   In 174 children on ECMO, a neural network predicted brain injury on imaging with 73% sensitivity and 80% specificity. Logistic regression reached 62% and 61%, and clinician judgment 39% and 69% (PMID 32842683).
-5. Keep a physician at the decision.
-   My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside (PMID 36376506). The lead author of the AAP’s 2026 policy statement on generative AI said its use will need rigorous human oversight and accountability.[1]
+- **Check the labels against the bedside.**
+  In 78 children on ECMO, the chart held 3,471 low blood pressure events where continuous monitoring found 13,936 (PMID 42039933). That gap may limit the accuracy of models trained on chart data.
+- **Test it in a new population.**
+  Published ECMO mortality scores discriminated poorly in 1,147 patients with COVID-19 (AUROC 0.58 to 0.62; PMID 37032544). A kidney-injury model built at one hospital, then recalibrated on multicenter pediatric data, also discriminated poorly (AUROC 0.65 to 0.78) until new features were added (AUROC 0.80 to 0.88; PMID 42183744).
+- **Ask for calibration as well as discrimination.**
+  Discrimination is how well a model ranks sicker patients above well ones; calibration is whether its predicted risks match what happens. Neuro-SPARK, a registry-based score for neurologic injury on ECMO, had moderate discrimination (AUROC 0.63 and 0.64) and good calibration (PMID 38557687).
+- **Compare it with clinicians and simpler models.**
+  In 174 children on ECMO, a neural network predicted brain injury on imaging with 73% sensitivity and 80% specificity. Logistic regression reached 62% and 61%, and clinician judgment 39% and 69% (PMID 32842683).
+- **Keep a physician at the decision.**
+  My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside (PMID 36376506). The lead author of the AAP’s 2026 policy statement on generative AI said its use will need rigorous human oversight and accountability.[1]
 
 ## AI and prediction-model papers
 
@@ -57,7 +57,7 @@ Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 pol
    LLM-Guided Causal Bayesian Network Construction for Pediatric Patients on ECMO. *Artificial Intelligence in Medicine (AIME 2025), Lecture Notes in Computer Science*, 2025. Co-author.
    [DOI 10.1007/978-3-031-95841-0_48](https://doi.org/10.1007/978-3-031-95841-0_48)
 4. PreEMPT-ECMO, a deep-learning model, predicted ECMO use up to 96 hours ahead in 101,400 patients with COVID-19 and beat standard machine-learning models.
-   Multi-modal prediction of extracorporeal support-a resource intensive therapy, utilizing a large national database. *JAMIA Open*, 2025. Co-author.
+   Multi-modal prediction of extracorporeal support—a resource intensive therapy, utilizing a large national database. *JAMIA Open*, 2025. Co-author.
    [PMID 39764170](https://pubmed.ncbi.nlm.nih.gov/39764170/); [DOI 10.1093/jamiaopen/ooae158](https://doi.org/10.1093/jamiaopen/ooae158)
 5. A systematic review of 257 studies and a modified Delphi process produced 24 principles for sharing and harmonizing critical care data.
    Guiding Principles for Data Sharing and Harmonization: Results of a Systematic Review and Modified Delphi From the Society of Critical Care Medicine Data Science Campaign. *Critical Care Medicine*, 2025. Co-author.
@@ -80,17 +80,19 @@ Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 pol
 
 ## AI talks
 
-1. **“Latest AI Tools.”**
+1. **“Latest AI Tools”**
    ELSO 37th Annual Conference, Nashville, September 2026.
-2. **“Medical AI: Answers Are Not Outcomes.”**
+2. **“Medical AI: Answers Are Not Outcomes”**
    Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.
-3. **Moderator, “AI in Detection of Pulmonary Nodules.”**
+3. **“AI in Detection of Pulmonary Nodules”**
    CHEST Annual Meeting, October 2025.
-4. **Panelist, “AI in ECMO.”**
+   Moderator.
+4. **“AI in ECMO”**
    PALISI PediECMO, St. Louis, June 2025.
-5. **“AI in Predictive Analytics for Patient Outcomes.”**
+   Panelist.
+5. **“AI in Predictive Analytics for Patient Outcomes”**
    SCCM Midwest Chapter, September 2024.
-6. **“Advanced Clinical Decision Making: Machine Learning Applications in the Pediatric Intensive Care Unit.”**
+6. **“Advanced Clinical Decision Making: Machine Learning Applications in the Pediatric Intensive Care Unit”**
    WFPICCS, Cancun, June 2024.
 
 ## Questions

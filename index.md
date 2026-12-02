@@ -3,7 +3,7 @@ title: "Neel Shah, MD, MSc | Pediatric Critical Care and Clinical AI"
 description: "Neel Shah, MD, MSc, is a pediatric intensivist at Washington University in St. Louis, a physician advisor and a board-certified clinical informaticist."
 canonical: "https://neelshahmd.com/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T02:31:48-06:00"
+date_modified: "2026-12-02T03:25:37-06:00"
 ---
 
 # Neel Shah, MD, MSc
@@ -96,9 +96,9 @@ Much of my research applies machine learning and large datasets to children on E
 
 ## Speaking
 
-1. **“Medical AI: Answers Are Not Outcomes.”**
+1. **“Medical AI: Answers Are Not Outcomes”**
    Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.
-2. **“Latest AI Tools.”**
+2. **“Latest AI Tools”**
    ELSO 37th Annual Conference, Nashville, September 2026.
 
 ## Inquiries
