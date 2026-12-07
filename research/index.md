@@ -3,7 +3,7 @@ title: "Pediatric Critical Care and AI Research | Neel Shah, MD, MSc"
 description: "Research on brain and lung injury in children on ECMO and on testing clinical prediction models, with plain findings, PMIDs and DOIs."
 canonical: "https://neelshahmd.com/research/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-07T12:39:32-06:00"
+date_modified: "2026-12-07T13:05:04-06:00"
 ---
 
 # Research and publications
@@ -23,7 +23,7 @@ Cohort sizes in the selected papers below, on a log scale
 7. **78** children on ECMO
 8. **72** children on ECMO
 
-With colleagues in computer science and informatics, I have built and tested machine-learning models that predict brain injury in children on ECMO and ECMO use in patients with COVID-19, and found that published ECMO mortality scores discriminated poorly in a new population. The data behind this work include the ELSO Registry, multicenter pediatric ICU datasets, the National COVID Cohort Collaborative and 5-second bedside monitoring, which shows what charted data miss. Published physiology studies cover early drops in blood carbon dioxide and high oxygen levels on veno-arterial ECMO; work under way covers driving pressure (the pressure that stretches the lung with each breath) and bedside lung imaging with electrical impedance tomography.
+With colleagues in computer science and informatics, I have built and tested machine-learning models that predict brain injury in children on ECMO and ECMO use in patients with COVID-19, and found that published ECMO mortality scores discriminated poorly in a new population. The data behind this work include the ELSO Registry, multicenter pediatric ICU datasets and 5-second bedside monitoring, which shows what charted data miss. Published physiology studies cover early drops in blood carbon dioxide and high oxygen levels on veno-arterial ECMO; work under way covers driving pressure (the pressure that stretches the lung with each breath) and bedside lung imaging with electrical impedance tomography.
 
 ## Selected papers
 
