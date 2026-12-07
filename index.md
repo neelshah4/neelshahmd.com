@@ -3,7 +3,7 @@ title: "Neel Shah, MD, MSc | Pediatric Critical Care and Clinical AI"
 description: "Neel Shah, MD, MSc, is a pediatric intensivist at Washington University in St. Louis, a physician advisor and a board-certified clinical informaticist."
 canonical: "https://neelshahmd.com/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T03:25:37-06:00"
+date_modified: "2026-12-07T12:40:29-06:00"
 ---
 
 # Neel Shah, MD, MSc
@@ -37,7 +37,7 @@ I am a pediatric intensivist, board certified in clinical informatics, and my pu
 
 ## Open teaching and AI tools
 
-Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account. Five open-source AI plugin repositories include two plugins that check the citations and numbers in a draft before it is shared.
+Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account. Four open-source AI plugins for Claude Code, installed from one marketplace repository, include two that check the citations and numbers in a draft before it is shared.
 
 [See the tools](https://neelshahmd.com/tools/)
 
@@ -96,10 +96,10 @@ Much of my research applies machine learning and large datasets to children on E
 
 ## Speaking
 
-1. **“Medical AI: Answers Are Not Outcomes”**
-   Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.
-2. **“Latest AI Tools”**
+1. **“Latest AI Tools”**
    ELSO 37th Annual Conference, Nashville, September 2026.
+2. **“Medical AI: Answers Are Not Outcomes”**
+   Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.
 
 ## Inquiries
 

@@ -39,7 +39,7 @@ I am a pediatric intensivist, board certified in clinical informatics, and my pu
 
 ## Open teaching and AI tools
 
-Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account. Five open-source AI plugin repositories include two plugins that check the citations and numbers in a draft before it is shared.
+Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account. Four open-source AI plugins for Claude Code, installed from one marketplace repository, include two that check the citations and numbers in a draft before it is shared.
 
 [See the tools](https://neelshahmd.com/tools/)
 
@@ -98,10 +98,10 @@ Much of my research applies machine learning and large datasets to children on E
 
 ## Speaking
 
-1. **“Medical AI: Answers Are Not Outcomes”**
-   Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.
-2. **“Latest AI Tools”**
+1. **“Latest AI Tools”**
    ELSO 37th Annual Conference, Nashville, September 2026.
+2. **“Medical AI: Answers Are Not Outcomes”**
+   Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.
 
 ## Inquiries
 
@@ -186,7 +186,7 @@ Software can assist, for example by checking a record against posted coverage cr
 
 1. Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. *The Hospitalist*; April 1, 2024. [the-hospitalist.org](https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/)
 2. InterQual Acute Pediatric Criteria (product sheet). Optum. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf)
-3. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org//courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
+3. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
 4. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), question 2. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
 5. Fact Sheet: Two-Midnight Rule (updated March 12, 2026). Centers for Medicare & Medicaid Services; 2026. [cms.gov](https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf)
 6. Medicaid and Children’s Health: 5 Issues to Watch Amid Recent Federal Changes. KFF; October 15, 2025. [kff.org](https://www.kff.org/medicaid/medicaid-and-childrens-health-5-issues-to-watch-amid-recent-federal-changes/)
@@ -317,7 +317,7 @@ Use the [inquiry form](https://neelshahmd.com/contact/). Tell me who you are, wh
 1. American Academy of Pediatrics Provides Guidance on Safe, Equitable and Effective Use of Generative Artificial Intelligence for Clinicians (news release on the policy statement “Recommendations for the Development and Implementation of Generative Artificial Intelligence Tools in Pediatric Clinical Care”). American Academy of Pediatrics; 2026. [aap.org](https://www.aap.org/en/news-room/news-releases/aap/2026/american-academy-of-pediatrics-provides-guidance-on-safe-equitable-and-effective-use-of-generative-artificial-intelligence-for-clinicians/)
 2. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), question 2. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
 3. InterQual Acute Pediatric Criteria (product sheet). Optum. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf)
-4. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org//courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
+4. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
 5. AAP publishes guidance for AI use in pediatrics. Healio; October 5, 2026. [healio.com](https://www.healio.com/news/pediatrics/20261005/aap-publishes-guidance-for-ai-use-in-pediatrics)
 
 ## Inquiries
@@ -448,7 +448,7 @@ Source: https://neelshahmd.com/tools/
 
 [GitHub neelshah4](https://github.com/neelshah4)
 
-I build two kinds of public tools. Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account, and nothing typed leaves your browser. Five open-source repositories hold AI plugins for Claude Code. The teaching tools are for education and are not medical devices.
+I build two kinds of public tools. Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account, and nothing typed leaves your browser. Four open-source AI plugins for Claude Code are on GitHub, with a marketplace repository that installs them. The teaching tools are for education and are not medical devices.
 
 ## Teaching tools: breathing and the ventilator
 
@@ -529,54 +529,48 @@ Source: https://neelshahmd.com/speaking/
 
 I speak on clinical AI in children’s care, on ECMO and mechanical ventilation, and on how to judge a prediction model. Recent talks include Grand Rounds at Washington University and sessions at the ELSO, CHEST and Keystone Symposia meetings. I am also open to talks on AI in utilization review and documentation.
 
-## Scheduled
+## Talks
 
-1. **“When the Number Lies: Tests of Anticoagulation in the Cardiac ICU”**
-   Pediatric Cardiac Intensive Care Society (PCICS), New Orleans, December 2026.
-   Speaker. ECMO and ventilation.
-2. **“Gas Exchange and Neurologic Outcomes on ECMO”**
+1. **“Gas Exchange and Neurologic Outcomes on ECMO”**
    Pediatric Grand Rounds, West Virginia University, Morgantown, West Virginia, December 2026.
    Invited speaker. ECMO and ventilation.
-
-## Past
-
-1. **“Latest AI Tools”**
+2. **“Latest AI Tools”**
    ELSO 37th Annual Conference, Nashville, September 2026.
    Invited speaker. Clinical AI.
-2. **Pediatric Respiratory Session, with a panel on assessing lung recovery**
+3. **Pediatric Respiratory Session, with a panel on assessing lung recovery**
    ELSO 37th Annual Conference, Nashville, September 2026.
    Moderator. ECMO and ventilation.
-3. **“EIT on ECMO: Feasibility and Early Clinical Experience”**
+4. **“EIT on ECMO: Feasibility and Early Clinical Experience”**
    Electrical Impedance Tomography in the Critically Ill Child, a hands-on clinical workshop (course co-director), St. Louis, September 2026.
    Speaker. ECMO and ventilation.
-4. **“Medical AI: Answers Are Not Outcomes”**
+5. **“Medical AI: Answers Are Not Outcomes”**
    Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.
    Invited speaker. Clinical AI.
-5. **“The First Hours Matter: Impact of Hyperoxia and Rapid CO2 Removal”**
+6. **“The First Hours Matter: Impact of Hyperoxia and Rapid CO2 Removal”**
    Keystone Symposia, Keystone, Colorado, February 2026.
    Invited speaker. ECMO and ventilation.
-6. **“Advances in Pediatric ECMO”**
+7. **“Advances in Pediatric ECMO”**
    CHEST Annual Meeting, Chicago, October 2025.
    Speaker. ECMO and ventilation.
-7. **“AI in Detection of Pulmonary Nodules”**
+8. **“AI in Detection of Pulmonary Nodules”**
    CHEST Annual Meeting, Chicago, October 2025.
    Moderator. Clinical AI.
-8. **“Mechanical Ventilation Strategies on ECMO: When to Use the Lungs Again”**
+9. **“Mechanical Ventilation Strategies on ECMO: When to Use the Lungs Again”**
    ELSO 36th Annual Conference, Washington, DC, September 2025.
    Speaker. ECMO and ventilation.
-9. **“AI in ECMO”**
-   PALISI PediECMO, St. Louis, June 2025.
-   Panelist. Clinical AI.
-10. **“AI in Predictive Analytics for Patient Outcomes”**
+10. **“AI in ECMO”**
+    PALISI PediECMO, St. Louis, June 2025.
+    Panelist. Clinical AI.
+11. **“AI in Predictive Analytics for Patient Outcomes”**
     Society of Critical Care Medicine, Midwest Chapter, September 2024.
     Speaker. Clinical AI.
-11. **“Advanced Clinical Decision Making: Machine Learning Applications in the Pediatric Intensive Care Unit”**
+12. **“Advanced Clinical Decision Making: Machine Learning Applications in the Pediatric Intensive Care Unit”**
     World Federation of Pediatric Intensive and Critical Care Societies (WFPICCS), Cancun, June 2024.
     Speaker. Clinical AI.
-12. **“A Complicated Intersection: Hemodynamics, Gas Exchange and Cerebral Perfusion”**
+13. **“A Complicated Intersection: Hemodynamics, Gas Exchange and Cerebral Perfusion”**
     ELSO, Seattle, September 2023.
     Speaker. ECMO and ventilation.
-13. **“Research Methodology Roundtable: Model Building Approaches”**
+14. **“Research Methodology Roundtable: Model Building Approaches”**
     Society of Critical Care Medicine, July 2023.
     Moderator. Teaching.
 
@@ -639,7 +633,7 @@ Source: https://neelshahmd.com/about/
 
 # About Neel Shah
 
-Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics in Pediatric Critical Care Medicine at Washington University in St. Louis. He is Lead Physician Advisor at St. Louis Children’s Hospital, where his work covers utilization management, observation versus inpatient status, peer-to-peer reviews, denials, and coding and clinical documentation integrity. He is board certified in general pediatrics, pediatric critical care medicine and clinical informatics, holds an MSc in biomedical informatics, and is faculty in the WashU AI for Health Institute. His research uses registry and bedside data to study brain injury in children on ECMO and to build and test prediction models, including where they fail. He has built 13 public teaching tools for critical care and five open-source AI plugin repositories. He serves on ELSO’s Data Scientific Committee, SCCM’s Data Science Committee and ASAIO’s Publications Committee. He is open to advisory, speaking and AI-validation inquiries.
+Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics in Pediatric Critical Care Medicine at Washington University in St. Louis. He is Lead Physician Advisor at St. Louis Children’s Hospital, where his work covers utilization management, observation versus inpatient status, peer-to-peer reviews, denials, and coding and clinical documentation integrity. He is board certified in general pediatrics, pediatric critical care medicine and clinical informatics, holds an MSc in biomedical informatics, and is faculty in the WashU AI for Health Institute. His research uses registry and bedside data to study brain injury in children on ECMO and to build and test prediction models, including where they fail. He has built 13 public teaching tools for critical care and four open-source AI plugins for Claude Code. He serves on ELSO’s Data Scientific Committee, SCCM’s Data Science Committee and ASAIO’s Publications Committee. He is open to advisory, speaking and AI-validation inquiries.
 
 Short bio
 
@@ -669,7 +663,6 @@ Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediat
 | Society | Pediatric Acute Lung Injury and Sepsis Investigators (PALISI) | PALISI | 2023 to present |
 | Committee | Publications Committee member | ASAIO | 2026 to present |
 | Trial role | Endpoint adjudicator, TITRE trial (NCT05405426) | Multicenter trial, sponsor Boston Children’s Hospital | 2026 |
-| Fellowship | Fellow of the American Academy of Pediatrics (FAAP) | American Academy of Pediatrics | Current |
 | Honor | Presidential Citation (to be presented) | Society of Critical Care Medicine | 2027 |
 
 ## Which Neel Shah is this?

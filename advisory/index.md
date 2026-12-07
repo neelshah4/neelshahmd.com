@@ -1,9 +1,9 @@
 ---
-title: "Pediatric Physician Advisor: Status and Denials | Neel Shah"
+title: "Pediatric Physician Advisor: Status and Denials | Neel Shah, MD, MSc"
 description: "Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome."
 canonical: "https://neelshahmd.com/advisory/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T03:25:37-06:00"
+date_modified: "2026-12-07T12:39:32-06:00"
 ---
 
 # Pediatric utilization management, status and denials, with AI in view
@@ -79,7 +79,7 @@ Software can assist, for example by checking a record against posted coverage cr
 
 1. Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. *The Hospitalist*; April 1, 2024. [the-hospitalist.org](https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/)
 2. InterQual Acute Pediatric Criteria (product sheet). Optum. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf)
-3. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org//courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
+3. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
 4. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), question 2. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
 5. Fact Sheet: Two-Midnight Rule (updated March 12, 2026). Centers for Medicare & Medicaid Services; 2026. [cms.gov](https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf)
 6. Medicaid and Children’s Health: 5 Issues to Watch Amid Recent Federal Changes. KFF; October 15, 2025. [kff.org](https://www.kff.org/medicaid/medicaid-and-childrens-health-5-issues-to-watch-amid-recent-federal-changes/)

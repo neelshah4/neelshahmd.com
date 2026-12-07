@@ -3,12 +3,12 @@ title: "About Neel Shah, MD, MSc | Pediatric Intensivist"
 description: "Neel Shah, MD, MSc: credentials, appointments, boards, education and profile links for the pediatric intensivist at Washington University in St. Louis."
 canonical: "https://neelshahmd.com/about/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T03:25:37-06:00"
+date_modified: "2026-12-07T12:40:42-06:00"
 ---
 
 # About Neel Shah
 
-Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics in Pediatric Critical Care Medicine at Washington University in St. Louis. He is Lead Physician Advisor at St. Louis Children’s Hospital, where his work covers utilization management, observation versus inpatient status, peer-to-peer reviews, denials, and coding and clinical documentation integrity. He is board certified in general pediatrics, pediatric critical care medicine and clinical informatics, holds an MSc in biomedical informatics, and is faculty in the WashU AI for Health Institute. His research uses registry and bedside data to study brain injury in children on ECMO and to build and test prediction models, including where they fail. He has built 13 public teaching tools for critical care and five open-source AI plugin repositories. He serves on ELSO’s Data Scientific Committee, SCCM’s Data Science Committee and ASAIO’s Publications Committee. He is open to advisory, speaking and AI-validation inquiries.
+Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics in Pediatric Critical Care Medicine at Washington University in St. Louis. He is Lead Physician Advisor at St. Louis Children’s Hospital, where his work covers utilization management, observation versus inpatient status, peer-to-peer reviews, denials, and coding and clinical documentation integrity. He is board certified in general pediatrics, pediatric critical care medicine and clinical informatics, holds an MSc in biomedical informatics, and is faculty in the WashU AI for Health Institute. His research uses registry and bedside data to study brain injury in children on ECMO and to build and test prediction models, including where they fail. He has built 13 public teaching tools for critical care and four open-source AI plugins for Claude Code. He serves on ELSO’s Data Scientific Committee, SCCM’s Data Science Committee and ASAIO’s Publications Committee. He is open to advisory, speaking and AI-validation inquiries.
 
 Short bio
 
@@ -38,7 +38,6 @@ Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediat
 | Society | Pediatric Acute Lung Injury and Sepsis Investigators (PALISI) | PALISI | 2023 to present |
 | Committee | Publications Committee member | ASAIO | 2026 to present |
 | Trial role | Endpoint adjudicator, TITRE trial (NCT05405426) | Multicenter trial, sponsor Boston Children’s Hospital | 2026 |
-| Fellowship | Fellow of the American Academy of Pediatrics (FAAP) | American Academy of Pediatrics | Current |
 | Honor | Presidential Citation (to be presented) | Society of Critical Care Medicine | 2027 |
 
 ## Which Neel Shah is this?

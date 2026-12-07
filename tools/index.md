@@ -1,16 +1,16 @@
 ---
-title: "Open Clinical Teaching and AI Tools | Neel Shah, MD"
+title: "Open Clinical Teaching and AI Tools | Neel Shah, MD, MSc"
 description: "Thirteen teaching tools for pediatric and adult critical care, and open-source AI plugins that check citations and numbers in a draft."
 canonical: "https://neelshahmd.com/tools/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T03:25:37-06:00"
+date_modified: "2026-12-07T12:39:32-06:00"
 ---
 
 # Open tools for bedside teaching and clinical AI
 
 [GitHub neelshah4](https://github.com/neelshah4)
 
-I build two kinds of public tools. Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account, and nothing typed leaves your browser. Five open-source repositories hold AI plugins for Claude Code. The teaching tools are for education and are not medical devices.
+I build two kinds of public tools. Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account, and nothing typed leaves your browser. Four open-source AI plugins for Claude Code are on GitHub, with a marketplace repository that installs them. The teaching tools are for education and are not medical devices.
 
 ## Teaching tools: breathing and the ventilator
 

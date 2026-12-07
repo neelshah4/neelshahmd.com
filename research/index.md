@@ -1,9 +1,9 @@
 ---
-title: "Pediatric Critical Care and AI Research | Neel Shah, MD"
+title: "Pediatric Critical Care and AI Research | Neel Shah, MD, MSc"
 description: "Research on brain and lung injury in children on ECMO and on testing clinical prediction models, with plain findings, PMIDs and DOIs."
 canonical: "https://neelshahmd.com/research/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-02T03:25:37-06:00"
+date_modified: "2026-12-07T12:39:32-06:00"
 ---
 
 # Research and publications
