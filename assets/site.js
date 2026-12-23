@@ -1,21 +1,14 @@
-/* neelshahmd.com: progressive enhancement, loaded on every page.
-   Without JavaScript every link and every line stays visible: the Menu pill is a link to the footer's site index,
-   no block is ever hidden for motion, and the form posts with its honeypot alone. */
 (function () {
   var d = document.documentElement;
   d.classList.add('js');
   var reduce = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
-
-  /* ------------------------------------------------------------ menu: the pill stretches into the full menu */
   var morph = document.querySelector('[data-morph]');
   if (morph) (function () {
     var toggle = morph.querySelector('.morph-toggle');
     var panel = morph.querySelector('.morph-panel');
     if (!toggle || !panel) return;
     var open = false, timer = null, inerted = [];
-
     function links() { return [toggle].concat([].slice.call(panel.querySelectorAll('a[href]'))); }
-    // the panel's background starts at the pill's size (pill plus the 6 px inset on each side) and scales to its own
     function pillScale() {
       var p = panel.getBoundingClientRect(), t = toggle.getBoundingClientRect();
       if (!p.width || !p.height) return;
@@ -37,7 +30,7 @@
       clearTimeout(timer);
       panel.hidden = false;
       pillScale();
-      panel.getBoundingClientRect();           // commit the pill-sized start before the class change
+      panel.getBoundingClientRect();
       morph.classList.add('is-open');
       d.classList.add('menu-open');
       toggle.setAttribute('aria-expanded', 'true');
@@ -70,17 +63,11 @@
     panel.addEventListener('click', function (e) { if (e.target.closest && e.target.closest('a[href]')) closeMenu(false); });
     window.addEventListener('pageshow', function (e) { if (e.persisted && open) closeMenu(false); });
   })();
-
-  /* ------------------------------------------------------------ motion
-     Nothing is hidden or moved at load, so any capture shows every block and every cohort dot at its true position.
-     The first time the reader scrolls (wheel, touch or a scroll key), blocks that are still wholly below the screen are
-     set pending; each rises into place once as it enters. The utilization sequence draws itself and the cohort dots
-     travel to their values the same way. Reduced motion: none of this runs. */
   var REVEAL = 'main .section-head, main .block-head, main .path-row, main .rows > li, main .faq-item, main .table tbody tr, main .split, main .inquiry-head';
-  var DEVICES = 'main .seq-steps, main .scale';
+  var DEVICES = 'main .seq-steps, main .scale, main [data-build]';
   var canMove = !reduce.matches && 'IntersectionObserver' in window;
+  var linked = canMove && !!window.CSS && CSS.supports && CSS.supports('animation-timeline: view()');
   var armed = false, io = null;
-
   function arm() {
     if (armed) return;
     armed = true;
@@ -99,6 +86,7 @@
     }, { rootMargin: '0px 0px -10% 0px' });
     [].forEach.call(document.querySelectorAll(REVEAL + ', ' + DEVICES), function (el) {
       if (el.classList.contains('is-in') || el.getBoundingClientRect().top <= vh) return;
+      if (linked && el.matches('.seq-steps') && window.innerWidth < 900) { el.classList.add('is-linked'); return; }
       if (!el.matches(DEVICES)) el.classList.add('rv');
       el.classList.add('is-pending');
       io.observe(el);
@@ -114,26 +102,79 @@
     window.addEventListener('wheel', arm, { passive: true });
     window.addEventListener('touchmove', arm, { passive: true });
     window.addEventListener('keydown', onKey);
+    if (reduce.addEventListener) reduce.addEventListener('change', function () {
+      if (!reduce.matches) return;
+      [].forEach.call(document.querySelectorAll('.is-pending'), function (el) { el.classList.remove('is-pending'); });
+    });
   }
-
-  /* ------------------------------------------------------------ inquiry form: Web3Forms hCaptcha check
-     Web3Forms documents a client-side check that stops a send while the hCaptcha field is empty. It runs only when
-     the widget has rendered; if the widget never loads, the form posts with the honeypot alone. */
+  var strip = document.querySelector('[data-topic-strip]');
+  var topics = [].map.call(strip ? strip.querySelectorAll('a[href^="#"]') : [], function (a) {
+    return { a: a, target: document.getElementById(a.getAttribute('href').slice(1)) };
+  }).filter(function (t) { return t.target; });
+  if (topics.length) (function () {
+    var asked = false;
+    function here() {
+      asked = false;
+      if (!strip.getClientRects().length) return;
+      var line = strip.getBoundingClientRect().bottom + 40, on = null;
+      topics.forEach(function (t) { if (t.target.getBoundingClientRect().top <= line) on = t; });
+      if (topics[topics.length - 1].target.getBoundingClientRect().bottom < line) on = null;
+      topics.forEach(function (t) {
+        if (t === on) t.a.setAttribute('aria-current', 'location'); else t.a.removeAttribute('aria-current');
+      });
+    }
+    function ask() { if (!asked) { asked = true; requestAnimationFrame(here); } }
+    window.addEventListener('scroll', ask, { passive: true });
+    window.addEventListener('resize', ask);
+    window.addEventListener('load', ask);
+    here();
+  })();
+  if (strip && linked) {
+    var names = [];
+    topics.forEach(function (t, i) {
+      var a = t.a, target = t.target, name = '--topic-' + i;
+      target.style.setProperty('view-timeline-name', name);
+      a.style.setProperty('--topic', name);
+      names.push(name);
+    });
+    document.body.style.setProperty('timeline-scope', names.join(', '));
+    strip.classList.add('is-live');
+  }
+  if (linked) [].forEach.call(document.querySelectorAll('main > .section'), function (s) {
+    var line = document.createElement('div'), fill = document.createElement('i');
+    line.className = 'read-line';
+    line.setAttribute('aria-hidden', 'true');
+    fill.setAttribute('data-motion', 'linked');
+    line.appendChild(fill);
+    s.appendChild(line);
+  });
+  var homeRow = document.querySelector('.site-head--home .head-row'), bigName = document.querySelector('.hero .name');
+  if (homeRow && bigName && !homeRow.querySelector('.wordmark') && 'IntersectionObserver' in window) {
+    var small = null;
+    new IntersectionObserver(function (entries) {
+      var gone = !entries[entries.length - 1].isIntersecting;
+      if (gone && !small) {
+        small = document.createElement('a');
+        small.className = 'wordmark wordmark--arrive';
+        small.href = '#main';
+        small.innerHTML = 'Neel Shah<span class="wm-suffix">, MD, MSc</span>';
+        homeRow.insertBefore(small, homeRow.firstChild);
+      } else if (!gone && small && small !== document.activeElement) {
+        small.remove();
+        small = null;
+      }
+    }, { rootMargin: '-72px 0px 0px 0px' }).observe(bigName);
+  }
   var form = document.getElementById('inquiry-form');
-  // Chrome sets no :focus on a cross-origin iframe in the parent page, so the widget's focus ring is drawn from here
   var cap = form && form.querySelector('.h-captcha');
-  // The captcha row stays collapsed until the reader starts on the form (or 4 s after the widget's frame appears):
-  // hCaptcha paints its checkbox a second or more after its frame loads, and an unpainted frame is an empty band.
   if (cap) {
     var ready = function () { cap.classList.add('is-ready'); };
-    form.addEventListener('focusin', ready);
-    var timed = false;
-    var scan = function () { if (!timed && cap.querySelector('iframe')) { timed = true; setTimeout(ready, 4000); } };
-    scan();
-    if ('MutationObserver' in window) new MutationObserver(scan).observe(cap, { childList: true, subtree: true });
-  }
-  if (cap) {
-    var mark = function () { cap.classList.toggle('is-focused', !!(document.activeElement && cap.contains(document.activeElement))); };
+    form.addEventListener('focusin', function (e) { if (!e.target.closest('button')) ready(); });
+    var mark = function () {
+      var inside = !!(document.activeElement && cap.contains(document.activeElement));
+      cap.classList.toggle('is-focused', inside);
+      if (inside) ready();
+    };
     window.addEventListener('blur', function () { mark(); setTimeout(mark, 0); });
     window.addEventListener('focus', function () { cap.classList.remove('is-focused'); });
     document.addEventListener('focusin', function () { cap.classList.remove('is-focused'); });

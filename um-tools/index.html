@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en" data-palette="olive" data-photo="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utilization Management Tools I Built | Neel Shah, MD, MSc</title>
+  <meta name="description" content="Three utilization management tools by a physician advisor: peer-to-peer outcomes, case rate versus daily rate, and call scheduling. All demo data is invented.">
+  <link rel="canonical" href="https://neelshahmd.com/um-tools/">
+  <link rel="alternate" type="text/markdown" href="https://neelshahmd.com/um-tools/index.md">
+  <meta name="author" content="Neel Shah, MD, MSc">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Utilization Management Tools I Built | Neel Shah, MD, MSc">
+  <meta property="og:description" content="Three utilization management tools by a physician advisor: peer-to-peer outcomes, case rate versus daily rate, and call scheduling. All demo data is invented.">
+  <meta property="og:url" content="https://neelshahmd.com/um-tools/">
+  <meta property="og:image" content="https://neelshahmd.com/assets/og/og-olive-studio-tool.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Neel Shah, MD, MSc: name card with headshot.">
+  <meta property="og:site_name" content="Neel Shah, MD, MSc">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/um-tools.css">
+  <script src="/assets/site.js" defer></script>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+      .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://neelshahmd.com/um-tools/#page",
+      "url": "https://neelshahmd.com/um-tools/",
+      "name": "Three tools I built for utilization management",
+      "description": "Three utilization management tools by a physician advisor: peer-to-peer outcomes, case rate versus daily rate, and call scheduling. All demo data is invented.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-22T23:15:48-06:00",
+      "isPartOf": {
+        "@id": "https://neelshahmd.com/#website"
+      },
+      "author": {
+        "@id": "https://neelshahmd.com/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://neelshahmd.com/um-tools/#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://neelshahmd.com/um-tools/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://neelshahmd.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "UM tools",
+          "item": "https://neelshahmd.com/um-tools/"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://www.doximity.com/pub/neel-shah-md-8cd98ac5",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-chrome>
+  <div class="head-row">
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
+    <nav class="keynav" aria-label="Primary">
+      <ul data-copy="global.nav">
+        <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/" aria-current="page">UM tools</a></li>
+        <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+        <li><a href="/research/" data-nav="/research/">Research</a></li>
+        <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
+      <div class="morph" data-morph>
+        <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
+        <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
+        <div class="morph-panel" id="morph-panel" hidden>
+          <span class="morph-bg" aria-hidden="true"></span>
+          <div class="morph-body">
+            <nav aria-label="All pages">
+              <ul class="morph-pages" data-copy="global.nav">
+                <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/" aria-current="page">UM tools</a></li>
+                <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+                <li><a href="/research/" data-nav="/research/">Research</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+                <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+                
+                <li><a href="/about/" data-nav="/about/">About</a></li>
+                <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+              </ul>
+            </nav>
+            <p class="morph-label" id="morph-profiles">Profiles</p>
+            <ul class="morph-profiles" aria-labelledby="morph-profiles" data-copy="global.sameAs">
+              <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+              <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+              <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="morph-scrim" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <section class="page-hero um-hero" aria-labelledby="um-h">
+    <div class="wrap">
+      <h1 class="page-title" id="um-h">Three tools I built for utilization management</h1>
+      <p class="intro">Utilization management (UM) checks whether each hospital stay is medically necessary at its level of care. A physician advisor needs to know which denials were reversed, what each stay was paid, and who takes the next call with a health plan. I built one tool for each question. Every result shown in the demos is invented.</p>
+    </div>
+  </section>
+
+  <section class="section panel" id="tools" aria-label="The three tools">
+    <div class="wrap">
+      <ol class="um-index">
+        <li>
+          <h2><a href="/um-tools/peer-to-peer-dashboard/"><span class="nw">Peer-to-peer</span> dashboard</a></h2>
+          <p class="um-q">Which denials did a call with the health plan reverse?</p>
+          <p class="um-a">Helps decide which payer patterns to raise, where documentation needs work and which cases to appeal.</p>
+          <p class="meta">Excel</p>
+        </li>
+        <li>
+          <h2><a href="/um-tools/medicaid-drg-per-diem/">Medicaid payment dashboard</a></h2>
+          <p class="um-q">What would the same Medicaid stay be paid each way?</p>
+          <p class="um-a">Helps decide which kinds of stay to study when a payer moves from a daily rate to one payment per case.</p>
+          <p class="meta">Excel</p>
+        </li>
+        <li>
+          <h2><a href="#scheduler"><span class="nw">Peer-to-peer</span> scheduler</a></h2>
+          <p class="um-q">Which physician advisor takes this call?</p>
+          <p class="um-a">Helps decide who takes each call and shows where no one is covering.</p>
+          <p class="meta">Microsoft Lists and Power Automate</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="principles" aria-labelledby="principles-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="principles-h">Rules I build by</h2>
+      </div>
+      <ol class="rows">
+        <li><h3 class="row-lead">One place to paste</h3><p class="row-text">Each Excel workbook takes one export, in one place. There is no second copy to keep up by hand.</p></li>
+        <li><h3 class="row-lead">Formulas do the arithmetic</h3><p class="row-text">In both workbooks, the rates and totals come from formulas, so a new paste updates them all.</p></li>
+        <li><h3 class="row-lead">The workbook checks its own data</h3><p class="row-text">One flags a review with no date. The other compares its totals with the totals in the finance extract.</p></li>
+        <li><h3 class="row-lead">No percentage from a handful of cases</h3><p class="row-text">With fewer than 8 decided calls, the <span class="nw">peer-to-peer</span> workbook prints the count and stops there.</p></li>
+        <li><h3 class="row-lead">Patient details stay out of shared views</h3><p class="row-text">The scheduler’s dashboard shows no patient details. The payment workbook can produce a copy with case IDs in place of account numbers.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section panel" id="scheduler" aria-labelledby="sched-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="sched-h">Who takes a <span class="nw">peer-to-peer</span> call when the window is short?</h2>
+        <p class="lede">The advisor already listed as on duty for that hour. These calls come with short windows, so the calendar should settle the question before a request arrives. <b class="um-status">Built and tested with synthetic data.</b></p>
+      </div>
+      <figure class="um-demo um-sched" data-demo data-build data-um-sched data-result="assigned">
+        <figcaption data-demo-label><b>Invented data.</b> Advisor A, Advisor B and this week are made up.</figcaption>
+        <div class="um-sched-grid">
+          <div>
+            <div class="um-controls" data-no-md>
+              <fieldset class="um-seg um-seg--list">
+                <legend>A plan offers a call. Pick one.</legend>
+                <div class="um-opts um-opts--list">
+<label><input type="radio" name="um-request" value="0" checked autocomplete="off" data-head="Assigned to Advisor A" data-line="Advisor A is on duty and free, so the call has an owner before it starts." data-when="Monday, 1 p.m."><span><b>Call 1</b> Monday, 1 p.m.</span></label>
+<label><input type="radio" name="um-request" value="1" autocomplete="off" data-head="Overlap flagged" data-line="Advisor B is on duty but already busy at 11 a.m., so a person must move one of the two." data-when="Thursday, 11 a.m."><span><b>Call 2</b> Thursday, 11 a.m.</span></label>
+<label><input type="radio" name="um-request" value="2" autocomplete="off" data-head="No one on duty" data-line="The calendar has no advisor for this day. A person must find one." data-when="Wednesday, noon"><span><b>Call 3</b> Wednesday, noon</span></label>
+<label><input type="radio" name="um-request" value="3" autocomplete="off" data-head="Not accepted" data-line="The time falls outside working hours, which end at 5 p.m. in this example." data-when="Tuesday, 5 p.m."><span><b>Call 4</b> Tuesday, 5 p.m.</span></label>
+                </div>
+              </fieldset>
+            </div>
+            <div class="um-result" aria-hidden="true">
+              <p class="um-act" data-act>A person must act</p>
+              <p class="um-num um-num--words" data-res-head>Assigned to Advisor A</p>
+              <p class="um-sub" data-res-line>Advisor A is on duty and free, so the call has an owner before it starts.</p>
+              <p class="um-inv">Invented data</p>
+            </div>
+          </div>
+          <div class="um-cal" aria-hidden="true">
+            <div class="um-clock"><span style="--h:0">8 a.m.</span><span style="--h:2">10</span><span style="--h:4">noon</span><span style="--h:6">2 p.m.</span><span style="--h:8">4</span></div>
+            <div class="um-week">
+<div class="um-day"><span class="um-dayname">Mon</span><span class="um-duty">A</span><span class="um-hours"><i class="um-busy" style="--h:2;--n:2"><span>Busy</span></i><i class="um-closed"></i></span></div>
+<div class="um-day"><span class="um-dayname">Tue</span><span class="um-duty">A</span><span class="um-hours"><i class="um-busy" style="--h:1;--n:3"><span>Busy</span></i><i class="um-closed"></i></span></div>
+<div class="um-day is-empty"><span class="um-dayname">Wed</span><span class="um-duty">None</span><span class="um-hours"><i class="um-closed"></i></span></div>
+<div class="um-day"><span class="um-dayname">Thu</span><span class="um-duty">B</span><span class="um-hours"><i class="um-busy" style="--h:2;--n:2"><span>Busy</span></i><i class="um-closed"></i></span></div>
+<div class="um-day"><span class="um-dayname">Fri</span><span class="um-duty">B</span><span class="um-hours"><i class="um-busy" style="--h:2;--n:2"><span>Busy</span></i><i class="um-closed"></i></span></div>
+<script type="application/json" data-um-data="scheduler">{"first":8,"last":18,"close":17,"days":["Monday","Tuesday","Wednesday","Thursday","Friday"],"duty":["A","A",null,"B","B"],"busy":[{"day":0,"hour":10,"length":2},{"day":1,"hour":9,"length":3},{"day":3,"hour":10,"length":2},{"day":4,"hour":10,"length":2}],"requests":[{"day":0,"hour":13,"result":"assigned"},{"day":3,"hour":11,"result":"overlap"},{"day":2,"hour":12,"result":"gap"},{"day":1,"hour":17,"result":"blocked"}]}</script>
+              <div class="um-field"><span class="um-token" data-token style="--day:0;--h:5"><b data-grow="move" style="--from-x:-60px;--i:2"><span data-token-name>Call 1</span></b></span></div>
+            </div>
+            <ul class="um-calkey"><li><i class="k-duty"></i>Advisor on duty</li><li><i class="k-busy"></i>Advisor busy</li><li><i class="k-off"></i>After hours</li><li><i class="k-act"></i>A person must act</li></ul>
+          </div>
+        </div>
+        <p class="visually-hidden" role="status" aria-live="polite" data-no-md data-um-live></p>
+        <noscript><p class="um-note">The controls need JavaScript. The calendar shows the first call; the table below has all four.</p></noscript>
+      </figure>
+      <div class="um-tablewrap" data-no-md>
+        <table class="um-table um-table--cal">
+          <caption>Invented data. What the calendar shows for each call, and what happens next.</caption>
+          <thead><tr><th scope="col">Call offered</th><th scope="col">Calendar</th><th scope="col">Result</th></tr></thead>
+          <tbody>
+<tr><th scope="row">Call 1: Monday, 1 p.m.</th><td>Advisor A is on duty and free</td><td><b>Assigned to Advisor A</b></td></tr>
+<tr><th scope="row">Call 2: Thursday, 11 a.m.</th><td>Advisor B is on duty but busy</td><td><b>Overlap flagged</b></td></tr>
+<tr><th scope="row">Call 3: Wednesday, noon</th><td>No advisor is on duty</td><td><b>No one on duty</b></td></tr>
+<tr><th scope="row">Call 4: Tuesday, 5 p.m.</th><td>Working hours end at 5 p.m.</td><td><b>Not accepted</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="scheduler-build" aria-label="How the scheduler works">
+    <div class="wrap">
+      <div class="path-row">
+        <h2>One shared calendar</h2>
+        <div class="path-body">
+          <p>Calls, times when an advisor is busy, and weeks when an advisor is on hospital service all sit in one Microsoft list. An automated flow assigns the advisor on duty, gives the call a case ID, and flags an overlap, a wrong advisor or a missing one. The form blocks calls outside working hours.</p>
+        </div>
+      </div>
+      <div class="path-row">
+        <h2>What the caller sees first</h2>
+        <div class="path-body">
+          <p>The request form shows which criteria set that payer uses to judge a stay, so the advisor can prepare against the right ones. The scheduler’s dashboard shows no patient details, because covering a call does not require them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section panel" id="next" aria-label="Contact">
+    <div class="wrap">
+      <div class="path-row">
+        <h2>If you lead a children’s hospital</h2>
+        <div class="path-body">
+          <p>I am open to advising on utilization management, status, denials and documentation. <a href="/advisory/">Hospital advisory</a> has the details. To ask about these tools, send a short note.</p>
+          <a class="go" href="/contact/">Send an inquiry</a>
+        </div>
+      </div>
+      <div class="path-row">
+        <h2>If you build health AI</h2>
+        <div class="path-body">
+          <p>An AI product for this work has to be tested against what happened after each denial, counted the same way every time. <a href="/ai/">Clinical AI advisory</a> covers how I approach that testing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot" data-chrome>
+  <div class="wrap">
+    <p class="foot-id" data-copy="global.descriptor.tool">Neel Shah, MD, MSc, pediatric intensivist, physician advisor and clinical AI researcher</p>
+    <div class="foot-grid">
+      <nav aria-label="Site index" id="site-index">
+        <ul class="foot-links" data-copy="global.nav">
+          <li><a href="/" data-nav="/">Home</a></li>
+          <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/" aria-current="page">UM tools</a></li>
+          <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+          <li><a href="/research/" data-nav="/research/">Research</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+          <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+          
+          <li><a href="/about/" data-nav="/about/">About</a></li>
+          <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="foot-links" data-copy="global.sameAs" aria-label="Profiles">
+        <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+        <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+        
+        <li><a href="https://www.doximity.com/pub/neel-shah-md-8cd98ac5" rel="me">Doximity</a></li>
+        <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+        <li><a href="https://x.com/ShahNeel" rel="me">X</a></li>
+        <li><a href="https://www.wikidata.org/wiki/Q98723788" rel="me">Wikidata</a></li>
+      </ul>
+      <p class="foot-notes"><span data-copy="global.footer.disclosure.tool">Advisory, speaking and <span class="nw">AI-validation</span> work offered on this site is my own and independent of my employers, and they do not endorse it.</span> <span data-copy="global.footer.demos">The utilization tools pages show my own methods with invented data and are for education only. They contain no employer, payer or patient data.</span> <span data-copy="global.footer.no-phi">Do not send patient information through this site.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/um-tools.js" defer></script>
+</body>
+</html>

@@ -1,57 +1,86 @@
 ---
-title: "Pediatric Physician Advisor: Status and Denials | Neel Shah, MD, MSc"
+title: "Pediatric Physician Advisor: Status, Denials | Neel Shah, MD"
 description: "Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome."
 canonical: "https://neelshahmd.com/advisory/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-07T12:39:32-06:00"
+date_modified: "2026-12-23T00:42:05-06:00"
 ---
 
-# Pediatric utilization management, status and denials, with AI in view
+# What can a pediatric physician advisor do for a children’s hospital?
 
-I am a pediatric intensivist and Lead Physician Advisor at St. Louis Children’s Hospital. The role covers utilization management, observation versus inpatient status, peer-to-peer reviews with health plans, denials, and coding and clinical documentation integrity (CDI).
+I can review how a children’s hospital assigns status, prepares peer-to-peer calls, tracks denials and documents severity, and I can judge AI products sold for that work. I bring a practicing intensivist’s reading of the chart, a physician advisor’s view of the payer, and board certification in clinical informatics. A first conversation sets the scope.
 
 [Send an inquiry](https://neelshahmd.com/contact/)
 
-I am also board certified in clinical informatics, so I ask of each step where software can help and where a physician has to decide. I am open to advising children’s hospital leaders on pediatric utilization questions and on AI tools for this work. This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.
-
-- Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis
 - Lead Physician Advisor, St. Louis Children’s Hospital
+- Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis
 - Board certified in Clinical Informatics, American Board of Preventive Medicine
 
-## How AI fits a utilization decision
+This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.
 
-A generic sequence for one hospital stay; it describes no specific hospital, health plan or criteria.
+## Five problems I can help with
 
-1. The hospital requests approval.
-   A hospital asks the health plan to approve an admission, a level of care or more days, and sends the clinical record.
-2. A reviewer checks criteria.
-   A reviewer compares the record with a criteria set such as InterQual or MCG, both of which have pediatric versions.
-3. AI assists the review.
-   Software can check the record against the posted criteria; its output is a draft for a person to verify.
-4. A physician decides.
-   A physician weighs the record and the criteria and decides whether the child needs this level of care; software should not decide alone.
-5. Approval, denial or appeal.
-   The plan approves or denies; a denial can go to a peer-to-peer call between physicians or to a written appeal.
+All five belong to utilization management, which asks whether each hospital stay, and each day of it, is medically necessary at its level of care.[1,2] [See the steps in one decision](https://neelshahmd.com/#sequence)
 
-## Utilization management
+Medicaid covers nearly 4 in 10 US children.[6]
 
-Utilization management asks whether each hospital stay, and each day of it, is medically necessary at its level of care.[1,2] Health plans check that against criteria sets such as InterQual and MCG, and both publish pediatric versions.[1,2,3] Software can check a record against those criteria;[4] I look at what it misses in children and where a physician must decide.
+**The child’s payer comes first.** A rule written for Medicare may not be the one that applies.
 
-## Observation versus inpatient status
+### Short stays that could be observation or inpatient
 
-Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.[5] Medicare’s two-midnight rule sets the benchmark for Medicare stays,[5] but Medicaid covers nearly 4 in 10 US children.[6] For Medicare Advantage plans, CMS has said algorithms or AI alone cannot deny an admission or downgrade it to observation.[4]
+Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.[5] The rule depends on who pays, so ask that first. Medicare’s two-midnight rule covers payment under Medicare Part A.[7]
 
-## Peer-to-peer reviews
+[Compare a daily rate with one payment per stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)
 
-When a health plan disputes medical necessity, it often offers a peer-to-peer: a call between the hospital’s physician and the plan’s medical director.[1] A pediatric physician-advisor program writing in 2024 called it arguably the highest-value step in the denials and appeals process.[1] If AI drafts the case summary for that call, a physician should check it against the chart first.
+What I would review
 
-## Denials and appeals
+- How staff identify the payer before status is set
+- Stays whose status changed, and why
+- What the chart says about the expected length of stay
 
-Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.[1] When AI drafts an appeal letter, each clinical fact and number in it needs a check against the record. I publish an open-source plugin, [fabrication-audit](https://github.com/neelshah4/claude-fabrication-audit), that checks the numbers in a draft before it is shared.
+### Peer-to-peer calls that go in unprepared
 
-## CDI and documentation
+When a health plan disputes medical necessity, it often offers a peer-to-peer: a call between a hospital physician and the plan’s medical director.[1] A pediatric physician-advisor program writing in 2024 called the call arguably the highest-value step in the denials and appeals process.[1]
 
-Clinical documentation integrity (CDI) checks that the chart shows how sick the child is, in terms that coders and health plans can use. When an ambient AI scribe drafts part of the note, the same check applies to text no clinician typed. As an advisor, I would review both for accuracy and for what coding or medical-necessity review needs.
+[How to count an overturn rate](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)
+
+What I would review
+
+- Which denials get a call, and which are missed
+- The case summary the caller has in hand, checked against the chart
+- How calls that reverse a denial are counted
+
+### Denials that no one can explain
+
+Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.[1] If AI drafts the appeal letter, check each clinical fact and number in it against the record.
+
+What I would review
+
+- Denials by payer, reason and service
+- Which denials were appealed, and what happened
+- A sample of appeal letters against the record
+
+### Charts that understate how sick the child is
+
+Clinical documentation integrity (CDI) checks that the chart shows how sick the child is, in terms that coders and health plans can use. When an ambient AI scribe, software that listens to the visit, drafts part of the note, the same check applies to text no clinician typed.
+
+What I would review
+
+- Whether the note supports the diagnoses that are coded
+- What a medical-necessity reviewer would find missing
+- AI-drafted text, for accuracy
+
+### AI products sold for utilization review
+
+Software can check a record against criteria sets such as InterQual and MCG.[2,3,4] For Medicare Advantage plans, CMS said in 2024 that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.[4] I hold AI for children’s hospitals to the same standard.
+
+[How I evaluate an AI tool](https://neelshahmd.com/ai/) [Three utilization tools I built](https://neelshahmd.com/um-tools/)
+
+What I would review
+
+- Whether it was tested on children, and by age
+- The stays it passes as well as the ones it flags
+- Which decisions stay with a physician
 
 ## Questions
 
@@ -59,21 +88,19 @@ Clinical documentation integrity (CDI) checks that the chart shows how sick the 
 
 A physician advisor works between the hospital, its physicians and the health plans. The work includes reviewing patient status and medical necessity, holding peer-to-peer calls with plan medical directors, helping write appeals, and teaching clinical teams about documentation and denial trends.[1]
 
-### How is observation versus inpatient status decided for a child?
+### How is observation or inpatient status decided for a child?
 
-The admitting physician decides, and the medical record has to support that decision. For Medicare, the two-midnight rule is the benchmark: an admission is generally payable when the physician expects a medically necessary stay that crosses two midnights.[5]
+Start with the child’s payer, because the payer’s rules set what will be paid. The admitting physician then decides, and the medical record has to support that decision. Under Medicare Part A, an inpatient admission is generally payable when the admitting physician expects hospital care that crosses two midnights.[5,7]
 
-### What is a peer-to-peer review?
-
-When a health plan disputes the medical necessity of a stay, it often offers a peer-to-peer: a call between a hospital physician, often a physician advisor, and the plan’s medical director. The hospital physician walks through the child’s course against the plan’s criteria.[1]
-
-### How does pediatric utilization management differ from adult utilization management?
+### How does pediatric utilization management differ from adult work?
 
 The criteria, the payers and the available expertise differ. InterQual’s pediatric criteria span nine levels of care, including newborn nursery and neonatal intensive care,[2] and MCG publishes pediatric inpatient guidelines.[3] A pediatric program writing in *The Hospitalist* in 2024 reported a significant gap in pediatric-specific expertise among outside utilization vendors.[1]
 
-### Can AI help with utilization review and denial appeals, and where does physician judgment stay?
+## Tell me which of these problems you have
 
-Software can assist, for example by checking a record against posted coverage criteria.[4] For Medicare Advantage plans, CMS said in February 2024 that each decision must rest on the individual patient’s circumstances, and that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.[4] I hold AI for children’s hospitals to the same standard.
+If you lead utilization, CDI or revenue-cycle work at a children’s hospital, send a short note. Say what you run and what you want reviewed.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
 
 ## Sources
 
@@ -83,9 +110,4 @@ Software can assist, for example by checking a record against posted coverage cr
 4. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), question 2. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
 5. Fact Sheet: Two-Midnight Rule (updated March 12, 2026). Centers for Medicare & Medicaid Services; 2026. [cms.gov](https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf)
 6. Medicaid and Children’s Health: 5 Issues to Watch Amid Recent Federal Changes. KFF; October 15, 2025. [kff.org](https://www.kff.org/medicaid/medicaid-and-childrens-health-5-issues-to-watch-amid-recent-federal-changes/)
-
-## Inquiries
-
-If you lead utilization, CDI or revenue-cycle work at a children’s hospital and want a pediatric physician’s view, including on AI tools, send a short note.
-
-[Send an inquiry](https://neelshahmd.com/contact/)
+7. 42 CFR 412.3, Admissions, paragraph (d)(1). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/412.3)

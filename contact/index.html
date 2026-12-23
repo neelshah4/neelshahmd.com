@@ -22,26 +22,76 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/pages.css">
   <script src="/assets/site.js" defer></script>
   <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
       .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
     }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://neelshahmd.com/contact/#page",
+      "url": "https://neelshahmd.com/contact/",
+      "name": "Advisory, speaking and AI-validation inquiries",
+      "description": "Send an inquiry about pediatric utilization advisory work, clinical AI validation, advisory boards or a talk. Do not send patient information.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-23T00:41:17-06:00",
+      "isPartOf": {
+        "@id": "https://neelshahmd.com/#website"
+      },
+      "about": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://profiles.wustl.edu/en/persons/neel-shah/",
+        "https://www.doximity.com/pub/neel-shah-md-8cd98ac5",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788"
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head" data-chrome>
   <div class="head-row">
-    <a class="wordmark" href="/" data-nav="/">Neel Shah, MD, MSc</a>
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
     <nav class="keynav" aria-label="Primary">
       <ul data-copy="global.nav">
         <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
         <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
         <li><a href="/research/" data-nav="/research/">Research</a></li>
         <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
@@ -50,7 +100,6 @@
     <div class="head-actions">
       <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav" aria-current="page">Contact</a>
       <div class="morph" data-morph>
-        <!-- No JavaScript: the pill is a link to the page index in the footer. site.js swaps in the toggle. -->
         <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
         <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
         <div class="morph-panel" id="morph-panel" hidden>
@@ -59,9 +108,10 @@
             <nav aria-label="All pages">
               <ul class="morph-pages" data-copy="global.nav">
                 <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
                 <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
                 <li><a href="/research/" data-nav="/research/">Research</a></li>
-                <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
                 <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
                 
                 <li><a href="/about/" data-nav="/about/">About</a></li>
@@ -84,13 +134,21 @@
 </header>
 
 <main id="main">
-  <section class="page-hero" aria-labelledby="contact-h">
+  <section class="page-hero page-hero--lead" aria-labelledby="contact-h">
     <div class="wrap">
       <h1 class="page-title" id="contact-h" data-copy="contact.h1">Advisory, speaking and <span class="nw">AI-validation</span> inquiries</h1>
     </div>
     <div class="wrap inquiry-grid contact-grid">
       <div class="inquiry-head">
-        <p class="intro" data-copy="contact.intro">Send a short note about advisory work for a children’s hospital, clinical validation or an advisory role for a <span class="nw">health-AI</span> company, or a talk. The site lists no prices or packages; scope comes after a first conversation.</p>
+        <p class="intro" data-copy="contact.intro">Send a short note about advisory work for a children’s hospital, clinical validation or an advisory role for a <span class="nw">health-AI</span> company, or a talk. The reply comes by email, and we settle the scope in a first conversation.</p>
+        <div class="contact-who">
+          <div class="portrait"><img class="photo photo-studio" src="/assets/headshot-studio-800.jpg" srcset="/assets/headshot-studio-208.jpg 208w, /assets/headshot-studio-416.jpg 416w, /assets/headshot-studio-480.jpg 480w, /assets/headshot-studio-800.jpg 800w" sizes="(max-width: 759px) 104px, 240px" width="800" height="800" alt="Neel Shah, MD, MSc, in a navy suit, white shirt and navy tie, against a grey background."></div>
+          <ul class="roles-strip" data-copy="home.hero.roles">
+            <li>Lead Physician Advisor, St. Louis Children’s Hospital</li>
+            <li>Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis</li>
+            <li>Board certified in Clinical Informatics, American Board of Preventive Medicine</li>
+          </ul>
+        </div>
       </div>
       <form class="form" id="inquiry-form" action="https://api.web3forms.com/submit" method="POST" data-copy="home.inquiry.form">
   <input type="hidden" name="access_key" value="23c64e74-f144-4ad1-b4aa-eb4fccacf18a">
@@ -118,18 +176,13 @@
   </div>
   <div class="field">
     <label for="f-need">What you need checked or advised</label>
-    <span class="help" id="h-need">For example: status or denials questions, a pediatric validation plan, an advisory board seat, a talk.</span>
-    <textarea id="f-need" name="need" rows="3" required aria-describedby="h-need"></textarea>
+    <span class="help" id="h-need">For example: status or denials questions, a pediatric validation plan, an advisory-board seat, or a talk. Add anything else I should know.</span>
+    <textarea id="f-need" name="need" rows="5" required aria-describedby="h-need"></textarea>
   </div>
   <div class="field">
     <label for="f-time">Timeline <span class="opt">(optional)</span></label>
     <span class="help" id="h-time">When you need an answer or a decision.</span>
     <input id="f-time" name="timeline" type="text" aria-describedby="h-time">
-  </div>
-  <div class="field">
-    <label for="f-msg">Message <span class="opt">(optional)</span></label>
-    <span class="help" id="h-msg">Anything else I should know.</span>
-    <textarea id="f-msg" name="message" rows="5" aria-describedby="h-msg"></textarea>
   </div>
   <div class="submit-row">
     <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
@@ -149,9 +202,10 @@
         <ul class="foot-links" data-copy="global.nav">
           <li><a href="/" data-nav="/">Home</a></li>
           <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
           <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
           <li><a href="/research/" data-nav="/research/">Research</a></li>
-          <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
           <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
           
           <li><a href="/about/" data-nav="/about/">About</a></li>

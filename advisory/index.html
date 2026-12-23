@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en" data-palette="olive" data-photo="studio">
+<html lang="en" data-palette="olive" data-photo="studio" data-strip>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pediatric Physician Advisor: Status and Denials | Neel Shah, MD, MSc</title>
+  <title>Pediatric Physician Advisor: Status, Denials | Neel Shah, MD</title>
   <meta name="description" content="Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome.">
   <link rel="canonical" href="https://neelshahmd.com/advisory/">
   <link rel="alternate" type="text/markdown" href="https://neelshahmd.com/advisory/index.md">
   <meta name="author" content="Neel Shah, MD, MSc">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Pediatric Physician Advisor: Status and Denials | Neel Shah, MD, MSc">
+  <meta property="og:title" content="Pediatric Physician Advisor: Status, Denials | Neel Shah, MD">
   <meta property="og:description" content="Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome.">
   <meta property="og:url" content="https://neelshahmd.com/advisory/">
   <meta property="og:image" content="https://neelshahmd.com/assets/og/og-olive-studio.png">
@@ -22,12 +22,12 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/pages.css">
   <script src="/assets/site.js" defer></script>
   <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
       .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
@@ -59,15 +59,50 @@
   "url": "https://neelshahmd.com/advisory/"
 }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://profiles.wustl.edu/en/persons/neel-shah/",
+        "https://www.doximity.com/pub/neel-shah-md-8cd98ac5",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788"
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head" data-chrome>
   <div class="head-row">
-    <a class="wordmark" href="/" data-nav="/">Neel Shah, MD, MSc</a>
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
     <nav class="keynav" aria-label="Primary">
       <ul data-copy="global.nav">
         <li><a href="/advisory/" data-nav="/advisory/" aria-current="page">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
         <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
         <li><a href="/research/" data-nav="/research/">Research</a></li>
         <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
@@ -76,7 +111,6 @@
     <div class="head-actions">
       <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
       <div class="morph" data-morph>
-        <!-- No JavaScript: the pill is a link to the page index in the footer. site.js swaps in the toggle. -->
         <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
         <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
         <div class="morph-panel" id="morph-panel" hidden>
@@ -85,9 +119,10 @@
             <nav aria-label="All pages">
               <ul class="morph-pages" data-copy="global.nav">
                 <li><a href="/advisory/" data-nav="/advisory/" aria-current="page">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
                 <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
                 <li><a href="/research/" data-nav="/research/">Research</a></li>
-                <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
                 <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
                 
                 <li><a href="/about/" data-nav="/about/">About</a></li>
@@ -110,80 +145,120 @@
 </header>
 
 <main id="main">
-  <section class="page-hero" aria-labelledby="adv-h">
+  <section class="page-hero page-hero--lead page-hero--ask" aria-labelledby="adv-h">
     <div class="wrap">
-      <h1 class="page-title" id="adv-h" data-copy="advisory.h1">Pediatric utilization management, status and denials, with AI in view</h1>
+      <h1 class="page-title" id="adv-h" data-copy="advisory.h1">What can a pediatric physician advisor do for a children’s hospital?</h1>
       <div class="hero-split">
         <div>
-          <p class="intro" data-copy="advisory.intro">I am a pediatric intensivist and Lead Physician Advisor at St. Louis Children’s Hospital. The role covers utilization management, observation versus inpatient status, <span class="nw">peer-to-peer</span> reviews with health plans, denials, and coding and clinical documentation integrity (CDI).</p>
+          <p class="intro" data-copy="advisory.intro">I can review how a children’s hospital assigns status, prepares <span class="nw">peer-to-peer</span> calls, tracks denials and documents severity, and I can judge AI products sold for that work. I bring a practicing intensivist’s reading of the chart, a physician advisor’s view of the payer, and board certification in clinical informatics. A first conversation sets the scope.</p>
           <a class="go" href="/contact/" data-copy="advisory.cta">Send an inquiry</a>
         </div>
         <div>
-          <p class="hero-more" data-copy="advisory.intro">I am also board certified in clinical informatics, so I ask of each step where software can help and where a physician has to decide. I am open to advising children’s hospital leaders on pediatric utilization questions and on AI tools for this work. This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.</p>
           <ul class="roles-strip" data-copy="home.hero.roles">
-          <li>Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis</li>
-          <li>Lead Physician Advisor, St. Louis Children’s Hospital</li>
-          <li>Board certified in Clinical Informatics, American Board of Preventive Medicine</li>
-        </ul>
+            <li>Lead Physician Advisor, St. Louis Children’s Hospital</li>
+            <li>Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis</li>
+            <li>Board certified in Clinical Informatics, American Board of Preventive Medicine</li>
+          </ul>
+          <p class="own-work" data-copy="advisory.intro">This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.</p>
         </div>
       </div>
     </div>
   </section>
 
+  <nav class="topic-strip" data-topic-strip aria-label="On this page"><ol><li><a href="#status">Status</a></li><li><a href="#peer-to-peer"><span class="nw">Peer-to-peer</span> calls</a></li><li><a href="#denials">Denials</a></li><li><a href="#cdi">Documentation</a></li><li><a href="#utilization-management">AI products</a></li><li><a href="#questions">Questions</a></li></ol></nav>
 
-  <!-- How AI fits a utilization decision: the home component and copy -->
-  <section class="section panel" id="sequence" aria-labelledby="seq-h">
+  <section class="section panel" id="topics" aria-labelledby="topics-h">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="seq-h" data-copy="home.sequence.heading">How AI fits a utilization decision</h2>
-        <p class="lede" data-copy="home.sequence.lede" data-review>A generic sequence for one hospital stay; it describes no specific hospital, health plan or criteria.</p>
+      <div class="section-head topics-h">
+        <h2 class="big-h" id="topics-h">Five problems I can help with</h2>
+        <p class="lede" data-copy="advisory.topic.um.body">All five belong to utilization management, which asks whether each hospital stay, and each day of it, is medically necessary at its level of care.<sup class="cite"><a href="#src-1">1</a>,<a href="#src-2">2</a></sup> <a href="/#sequence">See the steps in one decision</a></p>
       </div>
-      <ol class="seq-steps">
-        <li class="step" data-copy="home.sequence.step-1" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">The hospital requests approval.</p><p class="step-text">A hospital asks the health plan to approve an admission, a level of care or more days, and sends the clinical record.</p></li>
-        <li class="step" data-copy="home.sequence.step-2" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">A reviewer checks criteria.</p><p class="step-text">A reviewer compares the record with a criteria set such as InterQual or MCG, both of which have pediatric versions.</p></li>
-        <li class="step" data-copy="home.sequence.step-3" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">AI assists the review.</p><p class="step-text">Software can check the record against the posted criteria; its output is a draft for a person to verify.</p></li>
-        <li class="step is-decision" data-copy="home.sequence.step-4" data-review><span class="step-tick" aria-hidden="true"></span><div class="decision" data-mark><p class="step-label">A physician decides.</p><p class="step-text">A physician weighs the record and the criteria and decides whether the child needs this level of care; software should not decide alone.</p></div></li>
-        <li class="step" data-copy="home.sequence.step-5" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">Approval, denial or appeal.</p><p class="step-text">The plan approves or denies; a denial can go to a <span class="nw">peer-to-peer</span> call between physicians or to a written appeal.</p></li>
-      </ol>
+      <figure class="tenths" data-build>
+        <div class="tenths-row" aria-hidden="true"><span class="tenth is-on"><span data-grow="y" style="--i:0"></span></span><span class="tenth is-on"><span data-grow="y" style="--i:1"></span></span><span class="tenth is-on"><span data-grow="y" style="--i:2"></span></span><span class="tenth is-on"><span data-grow="y" style="--i:3"></span></span><span class="tenth"></span><span class="tenth"></span><span class="tenth"></span><span class="tenth"></span><span class="tenth"></span><span class="tenth"></span></div>
+        <p class="tenths-label">Medicaid covers nearly 4 in 10 US children.<sup class="cite"><a href="#src-6">6</a></sup></p>
+        <figcaption><b>The child’s payer comes first.</b> A rule written for Medicare may not be the one that applies.</figcaption>
+      </figure>
+      <div class="topics">
+        <article class="path-row topic" id="status">
+          <div>
+            <h3 data-copy="advisory.topic.status.heading">Short stays that could be observation or inpatient</h3>
+            <p class="topic-text" data-copy="advisory.topic.status.body">Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.<sup class="cite"><a href="#src-5">5</a></sup> The rule depends on who pays, so ask that first. Medicare’s <span class="nw">two-midnight</span> rule covers payment under Medicare Part A.<sup class="cite"><a href="#src-7">7</a></sup></p>
+            
+            <a class="more" href="/um-tools/medicaid-drg-per-diem/">Compare a daily rate with one payment per stay</a>
+          </div>
+          <div class="review">
+            <p class="review-h">What I would review</p>
+            <ul>
+            <li>How staff identify the payer before status is set</li>
+            <li>Stays whose status changed, and why</li>
+            <li>What the chart says about the expected length of stay</li>
+            </ul>
+          </div>
+        </article>
+        <article class="path-row topic" id="peer-to-peer">
+          <div>
+            <h3 data-copy="advisory.topic.p2p.heading"><span class="nw">Peer-to-peer</span> calls that go in unprepared</h3>
+            <p class="topic-text" data-copy="advisory.topic.p2p.body">When a health plan disputes medical necessity, it often offers a <span class="nw">peer-to-peer</span>: a call between a hospital physician and the plan’s medical director.<sup class="cite"><a href="#src-1">1</a></sup> A pediatric physician-advisor program writing in 2024 called the call arguably the highest-value step in the denials and appeals process.<sup class="cite"><a href="#src-1">1</a></sup></p>
+            <a class="more" href="/um-tools/peer-to-peer-dashboard/">How to count an overturn rate</a>
+          </div>
+          <div class="review">
+            <p class="review-h">What I would review</p>
+            <ul>
+            <li>Which denials get a call, and which are missed</li>
+            <li>The case summary the caller has in hand, checked against the chart</li>
+            <li>How calls that reverse a denial are counted</li>
+            </ul>
+          </div>
+        </article>
+        <article class="path-row topic" id="denials">
+          <div>
+            <h3 data-copy="advisory.topic.denials.heading">Denials that no one can explain</h3>
+            <p class="topic-text" data-copy="advisory.topic.denials.body">Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.<sup class="cite"><a href="#src-1">1</a></sup> If AI drafts the appeal letter, check each clinical fact and number in it against the record.</p>
+          </div>
+          <div class="review">
+            <p class="review-h">What I would review</p>
+            <ul>
+            <li>Denials by payer, reason and service</li>
+            <li>Which denials were appealed, and what happened</li>
+            <li>A sample of appeal letters against the record</li>
+            </ul>
+          </div>
+        </article>
+        <article class="path-row topic" id="cdi">
+          <div>
+            <h3 data-copy="advisory.topic.cdi.heading">Charts that understate how sick the child is</h3>
+            <p class="topic-text" data-copy="advisory.topic.cdi.body">Clinical documentation integrity (CDI) checks that the chart shows how sick the child is, in terms that coders and health plans can use. When an ambient AI scribe, software that listens to the visit, drafts part of the note, the same check applies to text no clinician typed.</p>
+          </div>
+          <div class="review">
+            <p class="review-h">What I would review</p>
+            <ul>
+            <li>Whether the note supports the diagnoses that are coded</li>
+            <li>What a medical-necessity reviewer would find missing</li>
+            <li><span class="nw">AI-drafted</span> text, for accuracy</li>
+            </ul>
+          </div>
+        </article>
+        <article class="path-row topic" id="utilization-management">
+          <div>
+            <h3 data-copy="advisory.topic.um.heading">AI products sold for utilization review</h3>
+            <p class="topic-text" data-copy="advisory.topic.um.body">Software can check a record against criteria sets such as InterQual and MCG.<sup class="cite"><a href="#src-2">2</a>,<a href="#src-3">3</a>,<a href="#src-4">4</a></sup> For Medicare Advantage plans, CMS said in 2024 that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.<sup class="cite"><a href="#src-4">4</a></sup> I hold AI for children’s hospitals to the same standard.</p>
+            <a class="more" href="/ai/">How I evaluate an AI tool</a>
+            <a class="more" href="/um-tools/">Three utilization tools I built</a>
+          </div>
+          <div class="review">
+            <p class="review-h">What I would review</p>
+            <ul>
+            <li>Whether it was tested on children, and by age</li>
+            <li>The stays it passes as well as the ones it flags</li>
+            <li>Which decisions stay with a physician</li>
+            </ul>
+          </div>
+        </article>
+      </div>
     </div>
   </section>
 
-  <section class="section" id="topics" aria-label="Topics">
-    <div class="wrap">
-      <article class="path-row" id="utilization-management">
-        <h2 data-copy="advisory.topic.um.heading">Utilization management</h2>
-        <div class="path-body">
-          <p data-copy="advisory.topic.um.body">Utilization management asks whether each hospital stay, and each day of it, is medically necessary at its level of care.<sup class="cite"><a href="#src-1">1</a>,<a href="#src-2">2</a></sup> Health plans check that against criteria sets such as InterQual and MCG, and both publish pediatric versions.<sup class="cite"><a href="#src-1">1</a>,<a href="#src-2">2</a>,<a href="#src-3">3</a></sup> Software can check a record against those criteria;<sup class="cite"><a href="#src-4">4</a></sup> I look at what it misses in children and where a physician must decide.</p>
-        </div>
-      </article>
-      <article class="path-row" id="status">
-        <h2 data-copy="advisory.topic.status.heading">Observation versus inpatient status</h2>
-        <div class="path-body">
-          <p data-copy="advisory.topic.status.body">Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.<sup class="cite"><a href="#src-5">5</a></sup> Medicare’s <span class="nw">two-midnight</span> rule sets the benchmark for Medicare stays,<sup class="cite"><a href="#src-5">5</a></sup> but Medicaid covers nearly 4 in 10 US children.<sup class="cite"><a href="#src-6">6</a></sup> For Medicare Advantage plans, CMS has said algorithms or AI alone cannot deny an admission or downgrade it to observation.<sup class="cite"><a href="#src-4">4</a></sup></p>
-        </div>
-      </article>
-      <article class="path-row" id="peer-to-peer">
-        <h2 data-copy="advisory.topic.p2p.heading"><span class="nw">Peer-to-peer</span> reviews</h2>
-        <div class="path-body">
-          <p data-copy="advisory.topic.p2p.body">When a health plan disputes medical necessity, it often offers a <span class="nw">peer-to-peer</span>: a call between the hospital’s physician and the plan’s medical director.<sup class="cite"><a href="#src-1">1</a></sup> A pediatric physician-advisor program writing in 2024 called it arguably the highest-value step in the denials and appeals process.<sup class="cite"><a href="#src-1">1</a></sup> If AI drafts the case summary for that call, a physician should check it against the chart first.</p>
-        </div>
-      </article>
-      <article class="path-row" id="denials">
-        <h2 data-copy="advisory.topic.denials.heading">Denials and appeals</h2>
-        <div class="path-body">
-          <p data-copy="advisory.topic.denials.body">Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.<sup class="cite"><a href="#src-1">1</a></sup> When AI drafts an appeal letter, each clinical fact and number in it needs a check against the record. I publish an <span class="nw">open-source</span> plugin, <a href="https://github.com/neelshah4/claude-fabrication-audit">fabrication-audit</a>, that checks the numbers in a draft before it is shared.</p>
-        </div>
-      </article>
-      <article class="path-row" id="cdi">
-        <h2 data-copy="advisory.topic.cdi.heading">CDI and documentation</h2>
-        <div class="path-body">
-          <p data-copy="advisory.topic.cdi.body">Clinical documentation integrity (CDI) checks that the chart shows how sick the child is, in terms that coders and health plans can use. When an ambient AI scribe drafts part of the note, the same check applies to text no clinician typed. As an advisor, I would review both for accuracy and for what coding or medical-necessity review needs.</p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section panel" id="questions" aria-labelledby="faq-h">
+  <section class="section" id="questions" aria-labelledby="faq-h">
     <div class="wrap">
       <div class="section-head">
         <h2 id="faq-h">Questions</h2>
@@ -194,26 +269,28 @@
           <p data-copy="advisory.faq.1" data-review>A physician advisor works between the hospital, its physicians and the health plans. The work includes reviewing patient status and medical necessity, holding <span class="nw">peer-to-peer</span> calls with plan medical directors, helping write appeals, and teaching clinical teams about documentation and denial trends.<sup class="cite"><a href="#src-1">1</a></sup></p>
         </div>
         <div class="faq-item">
-          <h3 data-copy="advisory.faq.2">How is observation versus inpatient status decided for a child?</h3>
-          <p data-copy="advisory.faq.2" data-review>The admitting physician decides, and the medical record has to support that decision. For Medicare, the <span class="nw">two-midnight</span> rule is the benchmark: an admission is generally payable when the physician expects a medically necessary stay that crosses two midnights.<sup class="cite"><a href="#src-5">5</a></sup></p>
+          <h3 data-copy="advisory.faq.2">How is observation or inpatient status decided for a child?</h3>
+          <p data-copy="advisory.faq.2" data-review>Start with the child’s payer, because the payer’s rules set what will be paid. The admitting physician then decides, and the medical record has to support that decision. Under Medicare Part A, an inpatient admission is generally payable when the admitting physician expects hospital care that crosses two midnights.<sup class="cite"><a href="#src-5">5</a>,<a href="#src-7">7</a></sup></p>
         </div>
         <div class="faq-item">
-          <h3 data-copy="advisory.faq.3">What is a <span class="nw">peer-to-peer</span> review?</h3>
-          <p data-copy="advisory.faq.3" data-review>When a health plan disputes the medical necessity of a stay, it often offers a <span class="nw">peer-to-peer</span>: a call between a hospital physician, often a physician advisor, and the plan’s medical director. The hospital physician walks through the child’s course against the plan’s criteria.<sup class="cite"><a href="#src-1">1</a></sup></p>
-        </div>
-        <div class="faq-item">
-          <h3 data-copy="advisory.faq.4">How does pediatric utilization management differ from adult utilization management?</h3>
+          <h3 data-copy="advisory.faq.4">How does pediatric utilization management differ from adult work?</h3>
           <p data-copy="advisory.faq.4" data-review>The criteria, the payers and the available expertise differ. InterQual’s pediatric criteria span nine levels of care, including newborn nursery and neonatal intensive care,<sup class="cite"><a href="#src-2">2</a></sup> and MCG publishes pediatric inpatient guidelines.<sup class="cite"><a href="#src-3">3</a></sup> A pediatric program writing in <cite>The Hospitalist</cite> in 2024 reported a significant gap in pediatric-specific expertise among outside utilization vendors.<sup class="cite"><a href="#src-1">1</a></sup></p>
-        </div>
-        <div class="faq-item">
-          <h3 data-copy="advisory.faq.5">Can AI help with utilization review and denial appeals, and where does physician judgment stay?</h3>
-          <p data-copy="advisory.faq.5" data-review>Software can assist, for example by checking a record against posted coverage criteria.<sup class="cite"><a href="#src-4">4</a></sup> For Medicare Advantage plans, CMS said in February 2024 that each decision must rest on the individual patient’s circumstances, and that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.<sup class="cite"><a href="#src-4">4</a></sup> I hold AI for children’s hospitals to the same standard.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="sources" aria-labelledby="sources-h">
+  <section class="close" id="inquiry" aria-labelledby="cta-h">
+    <div class="wrap close-grid">
+      <h2 id="cta-h" data-copy="home.inquiry.heading">Tell me which of these problems you have</h2>
+      <div>
+        <p data-copy="advisory.cta">If you lead utilization, CDI or revenue-cycle work at a children’s hospital, send a short note. Say what you run and what you want reviewed.</p>
+        <a class="go" href="/contact/" data-copy="advisory.cta">Send an inquiry</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section quiet" id="sources" aria-labelledby="sources-h">
     <div class="wrap split">
       <h2 id="sources-h">Sources</h2>
       <ol class="sources" data-copy="advisory.sources">
@@ -223,19 +300,8 @@
         <li id="src-4">HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (<span class="nw">CMS-4201-F</span>), question 2. Centers for Medicare &amp; Medicaid Services; February 6, 2024. <a href="https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf">cms.gov</a></li>
         <li id="src-5">Fact Sheet: <span class="nw">Two-Midnight</span> Rule (updated March 12, 2026). Centers for Medicare &amp; Medicaid Services; 2026. <a href="https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf">cms.gov</a></li>
         <li id="src-6">Medicaid and Children’s Health: 5 Issues to Watch Amid Recent Federal Changes. KFF; October 15, 2025. <a href="https://www.kff.org/medicaid/medicaid-and-childrens-health-5-issues-to-watch-amid-recent-federal-changes/">kff.org</a></li>
+        <li id="src-7">42 CFR 412.3, Admissions, paragraph (d)(1). Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/412.3">law.cornell.edu</a></li>
       </ol>
-    </div>
-  </section>
-
-  <section class="section" id="inquiry" aria-labelledby="cta-h">
-    <div class="wrap">
-      <div class="path-row">
-        <h2 id="cta-h" data-copy="home.inquiry.heading">Inquiries</h2>
-        <div class="path-body">
-          <p data-copy="advisory.cta">If you lead utilization, CDI or revenue-cycle work at a children’s hospital and want a pediatric physician’s view, including on AI tools, send a short note.</p>
-          <a class="go" href="/contact/" data-copy="advisory.cta">Send an inquiry</a>
-        </div>
-      </div>
     </div>
   </section>
 </main>
@@ -248,9 +314,10 @@
         <ul class="foot-links" data-copy="global.nav">
           <li><a href="/" data-nav="/">Home</a></li>
           <li><a href="/advisory/" data-nav="/advisory/" aria-current="page">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
           <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
           <li><a href="/research/" data-nav="/research/">Research</a></li>
-          <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
           <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
           
           <li><a href="/about/" data-nav="/about/">About</a></li>

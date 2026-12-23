@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-palette="olive" data-photo="studio">
+<html lang="en" data-palette="olive" data-photo="studio" data-strip>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,26 +22,76 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/pages.css">
   <script src="/assets/site.js" defer></script>
   <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
       .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
     }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://neelshahmd.com/tools/#page",
+      "url": "https://neelshahmd.com/tools/",
+      "name": "Open tools for bedside teaching and clinical AI",
+      "description": "Thirteen teaching tools for pediatric and adult critical care, and open-source AI plugins that check citations and numbers in a draft.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-22T20:24:43-06:00",
+      "isPartOf": {
+        "@id": "https://neelshahmd.com/#website"
+      },
+      "about": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://profiles.wustl.edu/en/persons/neel-shah/",
+        "https://www.doximity.com/pub/neel-shah-md-8cd98ac5",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788"
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head" data-chrome>
   <div class="head-row">
-    <a class="wordmark" href="/" data-nav="/">Neel Shah, MD, MSc</a>
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
     <nav class="keynav" aria-label="Primary">
       <ul data-copy="global.nav">
         <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
         <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
         <li><a href="/research/" data-nav="/research/">Research</a></li>
         <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
@@ -50,7 +100,6 @@
     <div class="head-actions">
       <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
       <div class="morph" data-morph>
-        <!-- No JavaScript: the pill is a link to the page index in the footer. site.js swaps in the toggle. -->
         <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
         <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
         <div class="morph-panel" id="morph-panel" hidden>
@@ -59,9 +108,10 @@
             <nav aria-label="All pages">
               <ul class="morph-pages" data-copy="global.nav">
                 <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
                 <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
                 <li><a href="/research/" data-nav="/research/">Research</a></li>
-                <li><a href="/tools/" data-nav="/tools/" aria-current="page">Tools</a></li>
+                <li><a href="/tools/" data-nav="/tools/" aria-current="page">Teaching tools</a></li>
                 <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
                 
                 <li><a href="/about/" data-nav="/about/">About</a></li>
@@ -84,155 +134,179 @@
 </header>
 
 <main id="main">
-  <section class="page-hero" aria-labelledby="tools-h">
+  <section class="page-hero page-hero--lead" aria-labelledby="tools-h">
     <div class="wrap">
       <h1 class="page-title" id="tools-h" data-copy="tools.h1">Open tools for bedside teaching and clinical AI</h1>
+      <p class="intro" data-copy="tools.intro">Thirteen teaching tools for pediatric and adult critical care run as single web pages. There is no install and no account, and nothing you type leaves your browser. Four <span class="nw">open-source</span> AI plugins are on GitHub. The teaching tools are for education and are not medical devices.</p>
       <p class="profile-line" data-copy="tools.profile"><a href="https://github.com/neelshah4" rel="me">GitHub neelshah4</a></p>
-      <p class="intro" data-copy="tools.intro">I build two kinds of public tools. Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account, and nothing typed leaves your browser. Four <span class="nw">open-source</span> AI plugins for Claude Code are on GitHub, with a marketplace repository that installs them. The teaching tools are for education and are not medical devices.</p>
     </div>
   </section>
 
-  <section class="section panel" id="teaching" aria-label="Teaching tools">
+  <nav class="topic-strip" data-topic-strip aria-label="On this page"><ol><li><a href="#featured">Three to try</a></li><li><a href="#teaching">Ten more tools</a></li><li><a href="#plugins">AI plugins</a></li></ol></nav>
+
+  <section class="section panel" id="featured" aria-label="Three teaching tools to try">
     <div class="wrap">
-      <div class="block">
-        <div class="block-head">
-          <h2 data-copy="tools.list.order">Teaching tools: breathing and the ventilator</h2>
-        </div>
-        <ol class="rows rows--tools">
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-fundamentals.html">Ventilator Fundamentals</a></h3>
-            <p class="row-text">The equation of motion made movable: pressure, flow and volume solved live as compliance and resistance change.</p>
-            <p class="meta">Adult and pediatric</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-advanced.html">Ventilator Advanced</a></h3>
-            <p class="row-text">Patient effort vs ventilator pressure, why PRVC withdraws support as effort rises, decremental PEEP trial, deadspace vs shunt.</p>
-            <p class="meta">Adult and pediatric</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/asthma-critical-care.html">Critical Asthma</a></h3>
-            <p class="row-text">Drugs, noninvasive support and the ventilator in pediatric critical asthma, each number tagged with its source population.</p>
-            <p class="meta">Pediatric</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/albuterol-hfnc-delivery.html">Albuterol Aerosol Delivery During HFNC</a></h3>
-            <p class="row-text">Reported inhaled/lung dose as % of nominal nebulizer dose against HFNC flow rate, from <span class="nw">study-level</span> values <span class="nw">2011-2026</span>.</p>
-            <p class="meta">Adult and pediatric</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/ards-subphenotype-explorer.html">ARDS Inflammatory Subphenotypes</a></h3>
-            <p class="row-text">Runs published hypo- and hyperinflammatory ARDS classifiers; exploratory only; reports a range when an input is missing.</p>
-            <p class="meta">Adult and pediatric</p>
-          </li>
-        </ol>
+      <ul class="rows free shots">
+        <li class="tool-pic shot-main" data-copy="tools.list.order">
+          <h2><a href="https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-fundamentals.html">Ventilator Fundamentals</a></h2>
+          <p class="row-text">Change how stiff the lung is or how narrow the airway is, and watch pressure, flow and volume change with each breath.</p>
+          <figure class="shot">
+            <picture>
+              <source media="(max-width: 759px)" srcset="/assets/tool-ventilator-phone-780.webp" width="780" height="549">
+              <img src="/assets/tool-ventilator-900.webp" srcset="/assets/tool-ventilator-900.webp 900w, /assets/tool-ventilator-1600.webp 1600w" sizes="(max-width: 1360px) 90vw, 1267px" width="1600" height="840" decoding="async" alt="Ventilator Fundamentals on screen: live traces of pressure and flow that rise and fall with each breath.">
+            </picture>
+          </figure>
+        </li>
+        <li class="tool-pic" data-copy="tools.list.order">
+          <h2><a href="https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-aki-risk-tool.html">Pediatric AKI Risk Tool</a></h2>
+          <p class="row-text">Scores a child’s risk of severe acute kidney injury (AKI) day by day, then updates it with urine and blood markers.</p>
+          <figure class="shot">
+            <picture><source media="(max-width: 759px)" srcset="/assets/tool-kidney-phone-700.webp" width="700" height="262"><img src="/assets/tool-kidney-760.webp" srcset="/assets/tool-kidney-760.webp 760w, /assets/tool-kidney-1200.webp 1200w" sizes="(max-width: 899px) 90vw, 605px" width="1200" height="533" loading="lazy" decoding="async" alt="The kidney tool’s result card: a renal angina score of 20 out of 40, marked positive."></picture>
+            <figcaption>Shown with invented inputs.</figcaption>
+          </figure>
+        </li>
+        <li class="tool-pic" data-copy="tools.list.order">
+          <h2><a href="https://neelshah4.github.io/neel-clinical-skills/tools/vv-ecmo-oxygenation-calculator.html"><span class="nw">V-V</span> ECMO Oxygenation Calculator</a></h2>
+          <p class="row-text">Shows how pump flow and the heart’s output set blood oxygen when a machine oxygenates blood for failing lungs.</p>
+          <figure class="shot">
+            <picture><source media="(max-width: 759px)" srcset="/assets/tool-ecmo-phone-714.webp" width="714" height="342"><img src="/assets/tool-ecmo-760.webp" srcset="/assets/tool-ecmo-760.webp 760w, /assets/tool-ecmo-1200.webp 1200w" sizes="(max-width: 899px) 90vw, 605px" width="1200" height="533" loading="lazy" decoding="async" alt="The ECMO calculator’s results: predicted arterial saturation 88.4 percent, solved venous saturation 65.1 percent."></picture>
+            <figcaption>Shown with the tool’s own example values.</figcaption>
+          </figure>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="teaching" aria-labelledby="teach-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="teach-h">Ten more teaching tools</h2>
+        <p class="lede">Written for clinicians and trainees, so the descriptions use clinical terms.</p>
       </div>
-      <div class="block">
-        <div class="block-head">
-          <h2 data-copy="tools.list.order">Teaching tools: ECMO and circulation</h2>
+      <div class="toolset">
+        <div class="block" id="breathing">
+          <div class="block-head"><h3 class="group-head" data-copy="tools.list.order">Breathing and the ventilator</h3></div>
+          <ol class="rows rows--short">
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-advanced.html">Ventilator Advanced</a></h3>
+              <p class="row-text">Patient effort against ventilator pressure, stepping PEEP down, and dead space compared with shunt.</p>
+              <p class="meta">Adult and pediatric</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/asthma-critical-care.html">Critical Asthma</a></h3>
+              <p class="row-text">Drugs, noninvasive support and the ventilator in pediatric critical asthma, each number tagged with its source population.</p>
+              <p class="meta">Pediatric</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/albuterol-hfnc-delivery.html">Albuterol Aerosol Delivery During HFNC</a></h3>
+              <p class="row-text">How much nebulized albuterol reaches the lung as <span class="nw">high-flow</span> nasal cannula (HFNC) flow rises, from studies published 2011 to 2026.</p>
+              <p class="meta">Adult and pediatric</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/ards-subphenotype-explorer.html">ARDS Inflammatory Subphenotypes</a></h3>
+              <p class="row-text">Runs published hypo- and hyperinflammatory ARDS classifiers; exploratory only; reports a range when an input is missing.</p>
+              <p class="meta">Adult and pediatric</p>
+            </li>
+          </ol>
         </div>
-        <ol class="rows rows--tools">
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/vv-ecmo-oxygenation-calculator.html"><span class="nw">V-V</span> ECMO Oxygenation Calculator</a></h3>
-            <p class="row-text">Interactive teaching model of <span class="nw">V-V</span> ECMO oxygenation on the Bartlett mixing model; VO<sub>2</sub> is an input, SvO<sub>2</sub> is solved from the Fick relation.</p>
-            <p class="meta">Adult and pediatric</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/venous-return-wars.html">The Venous Return Wars</a></h3>
-            <p class="row-text">Interactive teaching essay on the Guyton versus Brengelmann venous-return dispute with four live rigs.</p>
-            <p class="meta">General physiology</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/co2-gap-scvo2-interpreter.html">CO<sub>2</sub> Gap and ScvO<sub>2</sub> Interpretation</a></h3>
-            <p class="row-text">Tiered interpretation of PCO<sub>2</sub> gap, <span class="nw">Pv-aCO</span><sub>2</sub>/Ca-vO<sub>2</sub> ratio, ScvO<sub>2</sub> and lactate with a decision-path trace for trainees.</p>
-          </li>
-        </ol>
-      </div>
-      <div class="block">
-        <div class="block-head">
-          <h2 data-copy="tools.list.order">Teaching tools: kidney, fluids and sodium</h2>
+        <div class="block" id="circulation">
+          <div class="block-head"><h3 class="group-head" data-copy="tools.list.order">ECMO and circulation</h3></div>
+          <ol class="rows rows--short">
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/venous-return-wars.html">The Venous Return Wars</a></h3>
+              <p class="row-text">A teaching essay on two views of what drives blood back to the heart, with four live models.</p>
+              <p class="meta">General physiology</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/co2-gap-scvo2-interpreter.html">CO<sub>2</sub> Gap and ScvO<sub>2</sub> Interpretation</a></h3>
+              <p class="row-text">Tiered interpretation of PCO<sub>2</sub> gap, <span class="nw">Pv-aCO</span><sub>2</sub>/Ca-vO<sub>2</sub> ratio, ScvO<sub>2</sub> and lactate with a decision-path trace for trainees.</p>
+            </li>
+          </ol>
         </div>
-        <ol class="rows rows--tools">
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/crrt-fundamentals.html">CRRT</a></h3>
-            <p class="row-text">CRRT clearance, replacement-fluid placement, anticoagulation and net ultrafiltration, every number tagged sourced, derived or illustrative.</p>
-            <p class="meta">Adult and pediatric</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-aki-risk-tool.html">Pediatric AKI Risk Tool</a></h3>
-            <p class="row-text">Renal angina index tracked daily plus a Bayesian layer moving a pretest <span class="nw">severe-AKI</span> rate to a posttest probability using urinary NGAL and cystatin C.</p>
-            <p class="meta">Pediatric</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-dysnatremia-di.html">Pediatric Dysnatremia and Diabetes Insipidus</a></h3>
-            <p class="row-text">Reads sodium, weight-indexed urine output and urine concentration into a ranked differential, then runs a vasopressin infusion.</p>
-            <p class="meta">Pediatric</p>
-          </li>
-        </ol>
-      </div>
-      <div class="block">
-        <div class="block-head">
-          <h2 data-copy="tools.list.order">Teaching tools: brain and blood</h2>
+        <div class="block" id="kidney">
+          <div class="block-head"><h3 class="group-head" data-copy="tools.list.order">Kidney, fluids and sodium</h3></div>
+          <ol class="rows rows--short">
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/crrt-fundamentals.html">CRRT</a></h3>
+              <p class="row-text">Continuous dialysis (CRRT): clearance, replacement fluid, anticoagulation and fluid removal, with every number marked sourced, derived or illustrative.</p>
+              <p class="meta">Adult and pediatric</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-dysnatremia-di.html">Pediatric Dysnatremia and Diabetes Insipidus</a></h3>
+              <p class="row-text">Reads sodium, weight-indexed urine output and urine concentration into a ranked differential, then runs a vasopressin infusion.</p>
+              <p class="meta">Pediatric</p>
+            </li>
+          </ol>
         </div>
-        <ol class="rows rows--tools">
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/prx-cppopt-map-challenge.html">Neurocritical Care: PRx, CPPopt and MAP Challenge</a></h3>
-            <p class="row-text">Animated autoregulation waveforms, PRx vs CPP <span class="nw">U-curve</span>, norepinephrine/MAP challenge simulator and SIBICC protocol walkthrough.</p>
-            <p class="meta">Adult and pediatric</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/icu-cbc-interpreter.html">ICU CBC Interpreter</a></h3>
-            <p class="row-text">Bedside CBC interpretation through a sepsis lens, evidence graded per finding, with nine switchable confounders.</p>
-          </li>
-        </ol>
+        <div class="block" id="brain">
+          <div class="block-head"><h3 class="group-head" data-copy="tools.list.order">Brain, blood and procedures</h3></div>
+          <ol class="rows rows--short">
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/prx-cppopt-map-challenge.html">Neurocritical Care: PRx, CPPopt and MAP Challenge</a></h3>
+              <p class="row-text">Animated autoregulation waveforms, PRx vs CPP <span class="nw">U-curve</span>, norepinephrine/MAP challenge simulator and SIBICC protocol walkthrough.</p>
+              <p class="meta">Adult and pediatric</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/icu-cbc-interpreter.html">ICU CBC Interpreter</a></h3>
+              <p class="row-text">Bedside CBC interpretation through a sepsis lens, evidence graded per finding, with nine switchable confounders.</p>
+            </li>
+            <li id="checklist" data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://neelshah4.github.io/picu-pre-procedure-checklist/">PICU <span class="nw">Pre-Procedure</span> Checklist</a></h3>
+              <p class="row-text">A bedside checklist for six pediatric ICU procedures; it stores nothing.</p>
+              <p class="meta">A checklist, separate from the 13 teaching tools</p>
+            </li>
+          </ol>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="plugins" aria-labelledby="plugins-h">
+  <section class="section panel" id="plugins" aria-labelledby="plugins-h">
     <div class="wrap">
       <div class="block">
-        <div class="block-head">
+        <div class="block-head block-head--stack">
           <h2 id="plugins-h" data-copy="tools.list.order">AI plugins</h2>
+          <p class="lede split-lede"><span class="nw">Add-ons</span> for Claude Code, an AI assistant made by Anthropic.</p>
         </div>
-        <ol class="rows rows--tools">
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-icu-clinical-consult"><span class="nw">icu-clinical-consult</span></a></h3>
-            <p class="row-text"><span class="nw">Multi-agent</span> critical-care consult: four specialists reason independently, a synthesizer reconciles. Decision support for licensed clinicians.</p>
-            <p class="meta">MIT license, v1.3.1</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-citation-verification"><span class="nw">citation-verification</span></a></h3>
-            <p class="row-text">Verifies every PMID, DOI, PMC, arXiv and NCT identifier against live registries and flags any it cannot confirm.</p>
-            <p class="meta">MIT license, v2026.11.16</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-fabrication-audit"><span class="nw">fabrication-audit</span></a></h3>
-            <p class="row-text">Verifies the checkable numbers in a draft (doses, thresholds, percentages, effect sizes) before it ships.</p>
-            <p class="meta">MIT license, v2026.9.24</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-prompt-optimizer"><span class="nw">prompt-optimizer</span></a></h3>
-            <p class="row-text">Turns a request into a structured prompt block before Claude produces content; ships enforcement hooks.</p>
-            <p class="meta">MIT license, v2026.11.20</p>
-          </li>
-          <li data-copy="tools.list.order">
-            <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-plugins">plugins</a></h3>
-            <p class="row-text">Claude Code plugin marketplace for academic and clinical work (installs the four plugins above).</p>
-            <p class="meta">MIT license, v1.4.12</p>
-          </li>
+        <ol class="rows talks">
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-icu-clinical-consult"><span class="nw">icu-clinical-consult</span></a></h3>
+              <p class="row-text">Four AI specialists reason separately about an ICU question and a fifth reconciles them. Decision support for licensed clinicians.</p>
+              <p class="meta">MIT license, v1.3.1</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-citation-verification"><span class="nw">citation-verification</span></a></h3>
+              <p class="row-text">Checks every paper and trial identifier in a draft against its live registry and flags any it cannot confirm.</p>
+              <p class="meta">MIT license, v2026.11.16</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-fabrication-audit"><span class="nw">fabrication-audit</span></a></h3>
+              <p class="row-text">Checks the numbers in a draft (doses, thresholds, percentages, effect sizes) before it is shared.</p>
+              <p class="meta">MIT license, v2026.9.24</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-prompt-optimizer"><span class="nw">prompt-optimizer</span></a></h3>
+              <p class="row-text">Turns a request into a structured prompt before Claude starts writing.</p>
+              <p class="meta">MIT license, v2026.11.20</p>
+            </li>
+            <li data-copy="tools.list.order">
+              <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-plugins">plugins</a></h3>
+              <p class="row-text">Installs the four plugins above.</p>
+              <p class="meta">MIT license, v1.4.12</p>
+            </li>
         </ol>
+        <p class="um-line-link">I also built three tools for utilization management, the review of whether a hospital stay will be paid. <a class="more" href="/um-tools/">Try them with invented data</a></p>
       </div>
     </div>
   </section>
 
-  <section class="section panel" id="checklist" aria-label="PICU Pre-Procedure Checklist">
-    <div class="wrap">
-      <article class="path-row">
-        <h2 data-copy="tools.list.order"><a href="https://neelshah4.github.io/picu-pre-procedure-checklist/">PICU <span class="nw">Pre-Procedure</span> Checklist</a></h2>
-        <div class="path-body">
-          <p data-copy="tools.list.order">A bedside checklist for six pediatric ICU procedures; it stores nothing.</p>
-        </div>
-      </article>
+  <section class="close" id="inquiry" aria-labelledby="cta-h">
+    <div class="wrap close-grid">
+      <h2 id="cta-h" data-copy="home.inquiry.heading">Tell me what a tool got wrong, or what you need</h2>
+      <div>
+        <p data-copy="ai.cta">Send a correction, a teaching request or a question about an AI product. Do not send patient information.</p>
+        <a class="go" href="/contact/" data-copy="ai.cta">Send an inquiry</a>
+      </div>
     </div>
   </section>
 </main>
@@ -245,9 +319,10 @@
         <ul class="foot-links" data-copy="global.nav">
           <li><a href="/" data-nav="/">Home</a></li>
           <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
           <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
           <li><a href="/research/" data-nav="/research/">Research</a></li>
-          <li><a href="/tools/" data-nav="/tools/" aria-current="page">Tools</a></li>
+          <li><a href="/tools/" data-nav="/tools/" aria-current="page">Teaching tools</a></li>
           <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
           
           <li><a href="/about/" data-nav="/about/">About</a></li>

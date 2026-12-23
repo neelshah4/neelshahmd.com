@@ -1,6 +1,6 @@
 # robots.txt for https://neelshahmd.com
 # Policy: search, answer and user-request bots may read the whole site.
-# Training bots follow decision D1 (Neel chose allow). Blocking a training
+# Training bots are allowed. Blocking a training
 # bot does not remove the site from ChatGPT, Claude, Perplexity, Google Search
 # or Bing answers. Exception: Google-Extended also limits grounding in Gemini
 # apps outside Search.
@@ -37,7 +37,7 @@ Allow: /
 User-agent: Perplexity-User
 Allow: /
 
-# Training (decision D1). To opt out, change "Allow: /" to "Disallow: /"
+# Training. To opt out, change "Allow: /" to "Disallow: /"
 # in each group below. Leave the groups above unchanged.
 User-agent: GPTBot
 Allow: /

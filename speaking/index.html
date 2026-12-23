@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en" data-palette="olive" data-photo="studio">
+<html lang="en" data-palette="olive" data-photo="studio" data-strip>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Speaking and Teaching on Clinical AI and ECMO | Neel Shah, MD, MSc</title>
+  <title>Speaking on Clinical AI and ECMO | Neel Shah, MD, MSc</title>
   <meta name="description" content="Talks, courses, an SCCM microlearning module and fellowship teaching by Neel Shah, MD, MSc, on clinical AI, ECMO and mechanical ventilation.">
   <link rel="canonical" href="https://neelshahmd.com/speaking/">
   <link rel="alternate" type="text/markdown" href="https://neelshahmd.com/speaking/index.md">
   <meta name="author" content="Neel Shah, MD, MSc">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Speaking and Teaching on Clinical AI and ECMO | Neel Shah, MD, MSc">
+  <meta property="og:title" content="Speaking on Clinical AI and ECMO | Neel Shah, MD, MSc">
   <meta property="og:description" content="Talks, courses, an SCCM microlearning module and fellowship teaching by Neel Shah, MD, MSc, on clinical AI, ECMO and mechanical ventilation.">
   <meta property="og:url" content="https://neelshahmd.com/speaking/">
   <meta property="og:image" content="https://neelshahmd.com/assets/og/og-olive-studio.png">
@@ -22,12 +22,12 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/pages.css">
   <script src="/assets/site.js" defer></script>
   <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
       .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
@@ -43,7 +43,7 @@
       "url": "https://neelshahmd.com/speaking/",
       "name": "Speaking and teaching",
       "description": "Talks, courses, an SCCM microlearning module and fellowship teaching by Neel Shah, MD, MSc, on clinical AI, ECMO and mechanical ventilation.",
-      "dateModified": "2026-12-07T12:41:17-06:00",
+      "dateModified": "2026-12-22T23:14:55-06:00",
       "isPartOf": {
         "@id": "https://neelshahmd.com/#website"
       },
@@ -317,15 +317,50 @@
   ]
 }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://profiles.wustl.edu/en/persons/neel-shah/",
+        "https://www.doximity.com/pub/neel-shah-md-8cd98ac5",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788"
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head" data-chrome>
   <div class="head-row">
-    <a class="wordmark" href="/" data-nav="/">Neel Shah, MD, MSc</a>
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
     <nav class="keynav" aria-label="Primary">
       <ul data-copy="global.nav">
         <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
         <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
         <li><a href="/research/" data-nav="/research/">Research</a></li>
         <li><a href="/speaking/" data-nav="/speaking/" aria-current="page">Speaking</a></li>
@@ -334,7 +369,6 @@
     <div class="head-actions">
       <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
       <div class="morph" data-morph>
-        <!-- No JavaScript: the pill is a link to the page index in the footer. site.js swaps in the toggle. -->
         <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
         <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
         <div class="morph-panel" id="morph-panel" hidden>
@@ -343,9 +377,10 @@
             <nav aria-label="All pages">
               <ul class="morph-pages" data-copy="global.nav">
                 <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
                 <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
                 <li><a href="/research/" data-nav="/research/">Research</a></li>
-                <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
                 <li><a href="/speaking/" data-nav="/speaking/" aria-current="page">Speaking</a></li>
                 
                 <li><a href="/about/" data-nav="/about/">About</a></li>
@@ -368,12 +403,15 @@
 </header>
 
 <main id="main">
-  <section class="page-hero" aria-labelledby="speaking-h">
+  <section class="page-hero page-hero--lead" aria-labelledby="speaking-h">
     <div class="wrap">
       <h1 class="page-title" id="speaking-h" data-copy="speaking.h1">Speaking and teaching</h1>
       <p class="intro" data-copy="speaking.intro">I speak on clinical AI in children’s care, on ECMO and mechanical ventilation, and on how to judge a prediction model. Recent talks include Grand Rounds at Washington University and sessions at the ELSO, CHEST and Keystone Symposia meetings. I am also open to talks on AI in utilization review and documentation.</p>
+      <a class="go hero-cta" href="/contact/" data-copy="speaking.cta">Ask about a talk</a>
     </div>
   </section>
+
+  <nav class="topic-strip" data-topic-strip aria-label="On this page"><ol><li><a href="#past">Talks</a></li><li><a href="#courses-content">Courses</a></li><li><a href="#washu-teaching">Fellowship teaching</a></li><li><a href="#abstract-presentations">Abstracts</a></li><li><a href="#reviewer">Reviewing</a></li></ol></nav>
 
   <section class="section panel" id="talks" aria-label="Talks">
     <div class="wrap">
@@ -381,7 +419,7 @@
         <div class="block-head">
           <h2 data-copy="speaking.list.items">Talks</h2>
         </div>
-        <ol class="rows rows--wide">
+        <ol class="rows talks">
           <li data-copy="speaking.list.items">
             <h3 class="row-lead">“Gas Exchange and Neurologic Outcomes on ECMO”</h3>
             <p class="row-text">Pediatric Grand Rounds, West Virginia University, Morgantown, West Virginia, December 2026.</p>
@@ -464,7 +502,7 @@
         <div class="block-head">
           <h2 data-copy="speaking.courses.heading">Courses and educational content</h2>
         </div>
-        <ol class="rows rows--wide">
+        <ol class="rows talks">
           <li data-copy="speaking.courses.items">
             <h3 class="row-lead">“Electrical Impedance Tomography in the Critically Ill Child: From Lung Physiology to Personalized Pediatric Mechanical Ventilation”</h3>
             <p class="row-text">A <span class="nw">hands-on</span> clinical workshop, St. Louis, September 2026.</p>
@@ -480,12 +518,12 @@
           </li>
         </ol>
       </div>
-      <div class="block split" id="washu-teaching">
-        <div>
+      <div class="block" id="washu-teaching">
+        <div class="block-head block-head--stack">
           <h2 data-copy="speaking.teaching.heading">Teaching at Washington University</h2>
           <p class="lede split-lede" data-copy="speaking.teaching.lede">Pediatric critical care fellowship, yearly since 2022 unless noted.</p>
         </div>
-        <ul class="ruled-list" data-copy="speaking.teaching.items">
+        <ul class="rows free pairs" data-copy="speaking.teaching.items">
           <li>Understanding respiratory mechanics: static lung mechanics</li>
           <li>Pediatric ARDS: ancillary therapies</li>
           <li>Pediatric ARDS: understanding the seminal trials</li>
@@ -506,7 +544,7 @@
           <h2 data-copy="speaking.abstracts.heading">Selected abstract presentations</h2>
           <p class="lede split-lede" data-copy="speaking.abstracts.heading">First author.</p>
         </div>
-        <ol class="rows rows--wide">
+        <ol class="rows talks">
           <li data-copy="speaking.abstracts.items">
             <h3 class="row-lead">“Utilizing Deep Learning Neural Networks to Predict Neurological Outcomes in Pediatric ECMO Patients”</h3>
             <p class="row-text">Oral presentation, EuroELSO 2019, Barcelona.</p>
@@ -529,7 +567,7 @@
         <div class="block-head">
           <h2 data-copy="speaking.reviewer.heading">Abstract and program reviewer</h2>
         </div>
-        <ol class="rows rows--wide">
+        <ol class="rows talks">
           <li data-copy="speaking.reviewer.items"><h3 class="row-lead">Machine Learning for Healthcare</h3><p class="row-text">2022 to 2024</p></li>
           <li data-copy="speaking.reviewer.items"><h3 class="row-lead">ELSO Annual Conference</h3><p class="row-text">Since 2023</p></li>
           <li data-copy="speaking.reviewer.items"><h3 class="row-lead">AMIA Clinical Informatics Conference</h3><p class="row-text">Since 2025</p></li>
@@ -539,15 +577,13 @@
     </div>
   </section>
 
-  <section class="section" id="inquiry" aria-labelledby="inq-h">
-    <div class="wrap">
-      <article class="path-row">
-        <h2 id="inq-h" data-copy="home.inquiry.heading">Inquiries</h2>
-        <div class="path-body">
-          <p data-copy="speaking.cta">To ask about a talk, use the inquiry form and name the meeting, the audience and the date.</p>
-          <a class="go" href="/contact/" data-copy="advisory.cta">Send an inquiry</a>
-        </div>
-      </article>
+  <section class="close" id="inquiry" aria-labelledby="inq-h">
+    <div class="wrap close-grid">
+      <h2 id="inq-h" data-copy="home.inquiry.heading">Invite me to speak</h2>
+      <div>
+        <p data-copy="speaking.cta">Name the meeting, the audience and the date, and what you want them to leave with.</p>
+        <a class="go" href="/contact/" data-copy="speaking.cta">Send an inquiry</a>
+      </div>
     </div>
   </section>
 </main>
@@ -560,9 +596,10 @@
         <ul class="foot-links" data-copy="global.nav">
           <li><a href="/" data-nav="/">Home</a></li>
           <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
           <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
           <li><a href="/research/" data-nav="/research/">Research</a></li>
-          <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
           <li><a href="/speaking/" data-nav="/speaking/" aria-current="page">Speaking</a></li>
           
           <li><a href="/about/" data-nav="/about/">About</a></li>

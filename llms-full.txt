@@ -12,153 +12,190 @@ Source: https://neelshahmd.com/
 
 Pediatric intensivist, physician advisor and clinical AI researcher in St. Louis
 
-I work at the bedside and in payer review, the two places clinical AI for children has to hold up.
+I am open to advising children’s hospitals on patient status, denials and documentation, and to checking health AI against pediatric data and bedside practice.
 
-- Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis
-- Lead Physician Advisor, St. Louis Children’s Hospital
-- Board certified in Clinical Informatics, American Board of Preventive Medicine
+[Hospital advisory](https://neelshahmd.com/advisory/) [Clinical AI advisory](https://neelshahmd.com/ai/)
 
-Profiles
-
-- [ORCID](https://orcid.org/0000-0001-8873-6482)
-- [GitHub](https://github.com/neelshah4)
-- [LinkedIn](https://www.linkedin.com/in/drneelshah)
-- [ResearchGate](https://www.researchgate.net/profile/Neel-Shah-40)
+- **Associate Professor of Pediatrics** Pediatric Critical Care Medicine, Washington University in St. Louis
+- **Lead Physician Advisor** St. Louis Children’s Hospital
+- **Board certified, Clinical Informatics** American Board of Preventive Medicine
 
 ## For children’s hospital leaders
 
-As Lead Physician Advisor at St. Louis Children’s Hospital, I work on utilization management, observation versus inpatient status, peer-to-peer reviews, denials, and coding and documentation integrity. Outside that role, I am open to advising other children’s hospitals on these questions, including where AI can help.
+I do this work as Lead Physician Advisor at St. Louis Children’s Hospital. Other children’s hospitals can ask me about:
 
-[Hospital advisory](https://neelshahmd.com/advisory/)
+- Observation or inpatient status
+- Denials, appeals and calls with health plans
+- Documentation that supports coding and payment
+- AI products sold for this work
+
+[What I would review](https://neelshahmd.com/advisory/)
 
 ## For health-AI companies
 
-I am a pediatric intensivist, board certified in clinical informatics, and my published work tests where clinical prediction models fail. I am open to clinical validation, advisory-board and product-advice work on AI that reaches children’s care.
+My published work tests prediction models in critically ill children and adults and reports where they fail. Companies can ask me about:
 
-[Clinical AI advisory](https://neelshahmd.com/ai/)
+- Review of a product’s clinical logic and output
+- Design of a validation study in children
+- AI for documentation or utilization review
+- An advisory-board seat
 
-## Open teaching and AI tools
-
-Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account. Four open-source AI plugins for Claude Code, installed from one marketplace repository, include two that check the citations and numbers in a draft before it is shared.
-
-[See the tools](https://neelshahmd.com/tools/)
-
-## Credentials
-
-| Credential | Body | Year |
-| --- | --- | --- |
-| Associate Professor of Pediatrics, Pediatric Critical Care Medicine (on faculty since 2020) | Washington University in St. Louis | 2026 |
-| Lead Physician Advisor (Physician Advisor since 2025) | St. Louis Children’s Hospital | 2026 |
-| Faculty, AI for Health Institute | Washington University in St. Louis | 2023 |
-| Board certification, Clinical Informatics | American Board of Preventive Medicine | 2025 |
-| Board certification, Pediatric Critical Care Medicine | American Board of Pediatrics | 2020 |
-| Board certification, General Pediatrics | American Board of Pediatrics | 2017 |
-| MSc, Biomedical Informatics | Washington University in St. Louis | 2025 |
+[How I evaluate a tool](https://neelshahmd.com/ai/)
 
 ## How AI fits a utilization decision
 
-A generic sequence for one hospital stay; it describes no specific hospital, health plan or criteria.
+Utilization review asks whether a hospital stay is medically necessary at its level of care. These are the usual steps for one stay, not the rules of any one hospital or health plan.
 
 1. The hospital requests approval.
-   A hospital asks the health plan to approve an admission, a level of care or more days, and sends the clinical record.
+   It sends the clinical record and asks the health plan to approve the stay.
 2. A reviewer checks criteria.
-   A reviewer compares the record with a criteria set such as InterQual or MCG, both of which have pediatric versions.
+   The record is compared with a criteria set such as InterQual or MCG. Both have pediatric versions.
 3. AI assists the review.
-   Software can check the record against the posted criteria; its output is a draft for a person to verify.
+   Software can check the record against the criteria. A person verifies what it drafts.
 4. A physician decides.
-   A physician weighs the record and the criteria and decides whether the child needs this level of care; software should not decide alone.
+   A physician weighs the record and the criteria and decides whether the child needs this level of care. Software should not decide alone.
 5. Approval, denial or appeal.
-   The plan approves or denies; a denial can go to a peer-to-peer call between physicians or to a written appeal.
+   A denial can go to a peer-to-peer call between physicians or to a written appeal. [How to count the calls that reverse a denial](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)
+
+## Three tools I built for utilization management
+
+Each one answers a question a hospital has to settle. You can try all three with invented data.
+
+- **[Which denials did a call reverse?](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)**
+  An Excel dashboard counts calls between hospital and health-plan physicians, and what each one changed.
+- **[Daily rate or one payment per stay?](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)**
+  An Excel dashboard compares both ways of paying for the same Medicaid stay.
+- **[Who takes the next call?](https://neelshahmd.com/um-tools/#scheduler)**
+  A shared calendar finds the physician on duty. Built and tested with synthetic data.
+
+Invented data in all three drawings. [See the tools together](https://neelshahmd.com/um-tools/)
 
 ## Research
 
-Much of my research applies machine learning and large datasets to children on ECMO (machine support for failing lungs or heart).
+Much of it applies machine learning and large datasets to children on ECMO, the machine that takes over for failing lungs or heart.
 
-1. A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.
-   Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author.
-   [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/); [DOI 10.3390/jcm9092718](https://doi.org/10.3390/jcm9092718)
-2. Chart-interval blood pressure under-counts brief low-pressure events in children on ECMO, which may limit the accuracy of decision-support tools and machine-learning models.
-   EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO. *Information*, 2026. First author.
-   [PMID 42039933](https://pubmed.ncbi.nlm.nih.gov/42039933/); [DOI 10.3390/info17020135](https://doi.org/10.3390/info17020135)
-3. Published ECMO mortality scores discriminated poorly in 1,147 patients with COVID-19.
-   Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international COVID-19 cohort. *Artificial Organs*, 2023. First author.
-   [PMID 37032544](https://pubmed.ncbi.nlm.nih.gov/37032544/); [DOI 10.1111/aor.14542](https://doi.org/10.1111/aor.14542)
-4. In 7,270 children on ECMO, a PaCO2 drop of more than 30% soon after starting was independently linked to neurologic complications (OR 1.25).
-   Early Changes in Arterial Partial Pressure of Carbon Dioxide and Blood Pressure After Starting Extracorporeal Membrane Oxygenation in Children: Extracorporeal Life Support Organization Database Study of Neurologic Complications. *Pediatric Critical Care Medicine*, 2023. First author.
-   [PMID 36877009](https://pubmed.ncbi.nlm.nih.gov/36877009/); [DOI 10.1097/PCC.0000000000003216](https://doi.org/10.1097/PCC.0000000000003216)
+A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.
 
-## Tools
+Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author. [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/)
 
-1. **[Ventilator Fundamentals](https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-fundamentals.html)**
-   Change lung stiffness and airway resistance and watch pressure, flow and volume respond, solved live from the equation of motion.
-2. **[Pediatric AKI Risk Tool](https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-aki-risk-tool.html)**
-   Tracks the renal angina index day by day and moves a pretest risk of severe kidney injury to a posttest probability using NGAL and cystatin C.
-3. **[Citation verification plugin](https://github.com/neelshah4/claude-citation-verification)**
-   Checks every PMID, DOI, PMC, arXiv and NCT identifier in a draft against live registries and marks any it cannot confirm.
+1. Blood pressure charted at routine intervals under-counts brief low-pressure events in children on ECMO.
+   EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO. *Information*, 2026. First author. [PMID 42039933](https://pubmed.ncbi.nlm.nih.gov/42039933/)
+2. Published ECMO mortality scores did poorly at telling survivors from non-survivors in a cohort of 1,147 patients with COVID-19.
+   Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international COVID-19 cohort. *Artificial Organs*, 2023. First author. [PMID 37032544](https://pubmed.ncbi.nlm.nih.gov/37032544/)
+
+[All papers and grants](https://neelshahmd.com/research/)
 
 ## Speaking
 
-1. **“Latest AI Tools”**
+1. **“Gas Exchange and Neurologic Outcomes on ECMO”**
+   Pediatric Grand Rounds, West Virginia University, December 2026.
+2. **“Latest AI Tools”**
    ELSO 37th Annual Conference, Nashville, September 2026.
-2. **“Medical AI: Answers Are Not Outcomes”**
+3. **“Medical AI: Answers Are Not Outcomes”**
    Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.
 
-## Inquiries
+[All talks and courses](https://neelshahmd.com/speaking/)
 
-I welcome inquiries about advisory work for children’s hospitals, clinical validation and advisory roles for health-AI companies, and speaking. Tell me who you are, what you run and what you need.
+## Teaching tools
 
-[Inquiry form](https://neelshahmd.com/contact/). Do not send patient information.
+Ventilator Fundamentals, one of 13 critical-care teaching tools that run in a browser with no account.
+
+[See the teaching tools and AI plugins](https://neelshahmd.com/tools/)
+
+## Credentials
+
+- 2025 MSc, Biomedical Informatics Washington University in St. Louis
+- 2023 Faculty, AI for Health Institute Washington University in St. Louis
+- 2020 Board certification, Pediatric Critical Care Medicine American Board of Pediatrics
+- 2017 Board certification, General Pediatrics American Board of Pediatrics
+
+[Full credentials and disclosures](https://neelshahmd.com/about/)
+
+## Ask about advisory work, AI validation or a talk
+
+Tell me who you are, what you run and what you need. Do not send patient information.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
 
 ---
 
 Source: https://neelshahmd.com/advisory/
 
-# Pediatric utilization management, status and denials, with AI in view
+# What can a pediatric physician advisor do for a children’s hospital?
 
-I am a pediatric intensivist and Lead Physician Advisor at St. Louis Children’s Hospital. The role covers utilization management, observation versus inpatient status, peer-to-peer reviews with health plans, denials, and coding and clinical documentation integrity (CDI).
+I can review how a children’s hospital assigns status, prepares peer-to-peer calls, tracks denials and documents severity, and I can judge AI products sold for that work. I bring a practicing intensivist’s reading of the chart, a physician advisor’s view of the payer, and board certification in clinical informatics. A first conversation sets the scope.
 
 [Send an inquiry](https://neelshahmd.com/contact/)
 
-I am also board certified in clinical informatics, so I ask of each step where software can help and where a physician has to decide. I am open to advising children’s hospital leaders on pediatric utilization questions and on AI tools for this work. This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.
-
-- Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis
 - Lead Physician Advisor, St. Louis Children’s Hospital
+- Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis
 - Board certified in Clinical Informatics, American Board of Preventive Medicine
 
-## How AI fits a utilization decision
+This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.
 
-A generic sequence for one hospital stay; it describes no specific hospital, health plan or criteria.
+## Five problems I can help with
 
-1. The hospital requests approval.
-   A hospital asks the health plan to approve an admission, a level of care or more days, and sends the clinical record.
-2. A reviewer checks criteria.
-   A reviewer compares the record with a criteria set such as InterQual or MCG, both of which have pediatric versions.
-3. AI assists the review.
-   Software can check the record against the posted criteria; its output is a draft for a person to verify.
-4. A physician decides.
-   A physician weighs the record and the criteria and decides whether the child needs this level of care; software should not decide alone.
-5. Approval, denial or appeal.
-   The plan approves or denies; a denial can go to a peer-to-peer call between physicians or to a written appeal.
+All five belong to utilization management, which asks whether each hospital stay, and each day of it, is medically necessary at its level of care.[1,2] [See the steps in one decision](https://neelshahmd.com/#sequence)
 
-## Utilization management
+Medicaid covers nearly 4 in 10 US children.[6]
 
-Utilization management asks whether each hospital stay, and each day of it, is medically necessary at its level of care.[1,2] Health plans check that against criteria sets such as InterQual and MCG, and both publish pediatric versions.[1,2,3] Software can check a record against those criteria;[4] I look at what it misses in children and where a physician must decide.
+**The child’s payer comes first.** A rule written for Medicare may not be the one that applies.
 
-## Observation versus inpatient status
+### Short stays that could be observation or inpatient
 
-Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.[5] Medicare’s two-midnight rule sets the benchmark for Medicare stays,[5] but Medicaid covers nearly 4 in 10 US children.[6] For Medicare Advantage plans, CMS has said algorithms or AI alone cannot deny an admission or downgrade it to observation.[4]
+Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.[5] The rule depends on who pays, so ask that first. Medicare’s two-midnight rule covers payment under Medicare Part A.[7]
 
-## Peer-to-peer reviews
+[Compare a daily rate with one payment per stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)
 
-When a health plan disputes medical necessity, it often offers a peer-to-peer: a call between the hospital’s physician and the plan’s medical director.[1] A pediatric physician-advisor program writing in 2024 called it arguably the highest-value step in the denials and appeals process.[1] If AI drafts the case summary for that call, a physician should check it against the chart first.
+What I would review
 
-## Denials and appeals
+- How staff identify the payer before status is set
+- Stays whose status changed, and why
+- What the chart says about the expected length of stay
 
-Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.[1] When AI drafts an appeal letter, each clinical fact and number in it needs a check against the record. I publish an open-source plugin, [fabrication-audit](https://github.com/neelshah4/claude-fabrication-audit), that checks the numbers in a draft before it is shared.
+### Peer-to-peer calls that go in unprepared
 
-## CDI and documentation
+When a health plan disputes medical necessity, it often offers a peer-to-peer: a call between a hospital physician and the plan’s medical director.[1] A pediatric physician-advisor program writing in 2024 called the call arguably the highest-value step in the denials and appeals process.[1]
 
-Clinical documentation integrity (CDI) checks that the chart shows how sick the child is, in terms that coders and health plans can use. When an ambient AI scribe drafts part of the note, the same check applies to text no clinician typed. As an advisor, I would review both for accuracy and for what coding or medical-necessity review needs.
+[How to count an overturn rate](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)
+
+What I would review
+
+- Which denials get a call, and which are missed
+- The case summary the caller has in hand, checked against the chart
+- How calls that reverse a denial are counted
+
+### Denials that no one can explain
+
+Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.[1] If AI drafts the appeal letter, check each clinical fact and number in it against the record.
+
+What I would review
+
+- Denials by payer, reason and service
+- Which denials were appealed, and what happened
+- A sample of appeal letters against the record
+
+### Charts that understate how sick the child is
+
+Clinical documentation integrity (CDI) checks that the chart shows how sick the child is, in terms that coders and health plans can use. When an ambient AI scribe, software that listens to the visit, drafts part of the note, the same check applies to text no clinician typed.
+
+What I would review
+
+- Whether the note supports the diagnoses that are coded
+- What a medical-necessity reviewer would find missing
+- AI-drafted text, for accuracy
+
+### AI products sold for utilization review
+
+Software can check a record against criteria sets such as InterQual and MCG.[2,3,4] For Medicare Advantage plans, CMS said in 2024 that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.[4] I hold AI for children’s hospitals to the same standard.
+
+[How I evaluate an AI tool](https://neelshahmd.com/ai/) [Three utilization tools I built](https://neelshahmd.com/um-tools/)
+
+What I would review
+
+- Whether it was tested on children, and by age
+- The stays it passes as well as the ones it flags
+- Which decisions stay with a physician
 
 ## Questions
 
@@ -166,21 +203,19 @@ Clinical documentation integrity (CDI) checks that the chart shows how sick the 
 
 A physician advisor works between the hospital, its physicians and the health plans. The work includes reviewing patient status and medical necessity, holding peer-to-peer calls with plan medical directors, helping write appeals, and teaching clinical teams about documentation and denial trends.[1]
 
-### How is observation versus inpatient status decided for a child?
+### How is observation or inpatient status decided for a child?
 
-The admitting physician decides, and the medical record has to support that decision. For Medicare, the two-midnight rule is the benchmark: an admission is generally payable when the physician expects a medically necessary stay that crosses two midnights.[5]
+Start with the child’s payer, because the payer’s rules set what will be paid. The admitting physician then decides, and the medical record has to support that decision. Under Medicare Part A, an inpatient admission is generally payable when the admitting physician expects hospital care that crosses two midnights.[5,7]
 
-### What is a peer-to-peer review?
-
-When a health plan disputes the medical necessity of a stay, it often offers a peer-to-peer: a call between a hospital physician, often a physician advisor, and the plan’s medical director. The hospital physician walks through the child’s course against the plan’s criteria.[1]
-
-### How does pediatric utilization management differ from adult utilization management?
+### How does pediatric utilization management differ from adult work?
 
 The criteria, the payers and the available expertise differ. InterQual’s pediatric criteria span nine levels of care, including newborn nursery and neonatal intensive care,[2] and MCG publishes pediatric inpatient guidelines.[3] A pediatric program writing in *The Hospitalist* in 2024 reported a significant gap in pediatric-specific expertise among outside utilization vendors.[1]
 
-### Can AI help with utilization review and denial appeals, and where does physician judgment stay?
+## Tell me which of these problems you have
 
-Software can assist, for example by checking a record against posted coverage criteria.[4] For Medicare Advantage plans, CMS said in February 2024 that each decision must rest on the individual patient’s circumstances, and that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.[4] I hold AI for children’s hospitals to the same standard.
+If you lead utilization, CDI or revenue-cycle work at a children’s hospital, send a short note. Say what you run and what you want reviewed.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
 
 ## Sources
 
@@ -190,12 +225,225 @@ Software can assist, for example by checking a record against posted coverage cr
 4. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), question 2. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
 5. Fact Sheet: Two-Midnight Rule (updated March 12, 2026). Centers for Medicare & Medicaid Services; 2026. [cms.gov](https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf)
 6. Medicaid and Children’s Health: 5 Issues to Watch Amid Recent Federal Changes. KFF; October 15, 2025. [kff.org](https://www.kff.org/medicaid/medicaid-and-childrens-health-5-issues-to-watch-amid-recent-federal-changes/)
+7. 42 CFR 412.3, Admissions, paragraph (d)(1). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/412.3)
+
+---
+
+Source: https://neelshahmd.com/um-tools/
+
+# Three tools I built for utilization management
+
+Utilization management (UM) checks whether each hospital stay is medically necessary at its level of care. A physician advisor needs to know which denials were reversed, what each stay was paid, and who takes the next call with a health plan. I built one tool for each question. Every result shown in the demos is invented.
+
+1. **[Peer-to-peer dashboard](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)**
+   Which denials did a call with the health plan reverse?
+   Helps decide which payer patterns to raise, where documentation needs work and which cases to appeal.
+   Excel
+2. **[Medicaid payment dashboard](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)**
+   What would the same Medicaid stay be paid each way?
+   Helps decide which kinds of stay to study when a payer moves from a daily rate to one payment per case.
+   Excel
+3. **Peer-to-peer scheduler**
+   Which physician advisor takes this call?
+   Helps decide who takes each call and shows where no one is covering.
+   Microsoft Lists and Power Automate
+
+## Rules I build by
+
+1. **One place to paste**
+   Each Excel workbook takes one export, in one place. There is no second copy to keep up by hand.
+2. **Formulas do the arithmetic**
+   In both workbooks, the rates and totals come from formulas, so a new paste updates them all.
+3. **The workbook checks its own data**
+   One flags a review with no date. The other compares its totals with the totals in the finance extract.
+4. **No percentage from a handful of cases**
+   With fewer than 8 decided calls, the peer-to-peer workbook prints the count and stops there.
+5. **Patient details stay out of shared views**
+   The scheduler’s dashboard shows no patient details. The payment workbook can produce a copy with case IDs in place of account numbers.
+
+## Who takes a peer-to-peer call when the window is short?
+
+The advisor already listed as on duty for that hour. These calls come with short windows, so the calendar should settle the question before a request arrives. **Built and tested with synthetic data.**
+
+**Invented data.** Advisor A, Advisor B and this week are made up.
+
+## One shared calendar
+
+Calls, times when an advisor is busy, and weeks when an advisor is on hospital service all sit in one Microsoft list. An automated flow assigns the advisor on duty, gives the call a case ID, and flags an overlap, a wrong advisor or a missing one. The form blocks calls outside working hours.
+
+## What the caller sees first
+
+The request form shows which criteria set that payer uses to judge a stay, so the advisor can prepare against the right ones. The scheduler’s dashboard shows no patient details, because covering a call does not require them.
+
+## If you lead a children’s hospital
+
+I am open to advising on utilization management, status, denials and documentation. [Hospital advisory](https://neelshahmd.com/advisory/) has the details. To ask about these tools, send a short note.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+## If you build health AI
+
+An AI product for this work has to be tested against what happened after each denial, counted the same way every time. [Clinical AI advisory](https://neelshahmd.com/ai/) covers how I approach that testing.
+
+---
+
+Source: https://neelshahmd.com/um-tools/medicaid-drg-per-diem/
+
+# One hospital stay, priced two ways
+
+Multiply the daily rate by the days in the stay. Set that beside the single payment the case rate gives for the same stay. A daily rate, or per diem, pays more with each day. A case rate pays one set amount per discharge.[1] An APR-DRG is one way to set that amount: it groups stays by diagnosis, treatment and how sick the patient is.[2]
+
+## A longer stay changes which rate pays more
+
+Choose how sick the child is, then drag the stay from 1 to 20 days. The case payment stays level while the daily total climbs past it.
+
+**Invented data.** Amounts are in units, not dollars, and describe no real health plan.
+
+Real programs are less tidy. Many add payment for very costly stays and adjust for certain hospitals,[1] and some pay less when a patient is transferred.[3] The demo leaves those out.
+
+## What the terms mean
+
+1. **APR-DRG**
+   All Patient Refined Diagnosis Related Group. It puts each inpatient stay into a group of similar patients and was built to cover people outside Medicare, including newborns.[2]
+2. **Severity of illness (SOI), 1 to 4**
+   Within each group, a stay is ranked minor, moderate, major or extreme. The rank draws on the main diagnosis, the other diagnoses recorded and age.[2] A condition that never reaches the chart cannot raise it.
+3. **Per diem**
+   One base rate, multiplied by the number of days in the hospital.[1]
+
+## What changes when a payer moves to a case rate
+
+### What does a denial cost?
+
+Under a daily rate, a denied day usually costs that day’s payment. Under a case rate, the larger risks are a denied admission or a lower severity level, because either can change the payment for the whole stay.
+
+### Does it still matter whether each extra day was needed?
+
+Yes. An extra day adds cost and holds a bed, and under a case rate it may add no payment. Rules for costly stays and transfers can also bring length of stay back into the sum.[3] Check your own state’s rules and your own contract.
+
+### Which charts should documentation review sample?
+
+Choose them on clinical grounds, not by what the stay was paid. Include stays that gained under the case rate as well as stays that lost. The aim is a chart that shows how sick the child was.
+
+## How my dashboard compares them
+
+I built it in Excel. One finance extract is pasted in, and formulas compare the case payment expected for each stay with what the daily rate would have paid for that same stay. It shows the difference by payer, length of stay, severity, diagnosis group, unit and month. Finance, contracting, clinical documentation and utilization management each have their own tab.
+
+## How it checks itself
+
+It checks its totals against the totals row in the extract. Each recalculation also tests the layout, the dates, the coverage and the capacity of the workbook. A new diagnosis group appears without anyone updating a list. It can produce a copy with case IDs in place of account numbers.
+
+## What it helps a hospital decide
+
+- Which kinds of stay gain or lose under a case rate
+- Where length of stay matters more than it did
+- What documentation review should sample
 
 ## Inquiries
 
-If you lead utilization, CDI or revenue-cycle work at a children’s hospital and want a pediatric physician’s view, including on AI tools, send a short note.
+If your payers are moving from daily rates to case rates, or you build software that estimates the effect, send a short note.
 
 [Send an inquiry](https://neelshahmd.com/contact/)
+
+## Related tools
+
+This page counts payment. [The peer-to-peer dashboard](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/) counts how many denials a call reversed. [All three tools](https://neelshahmd.com/um-tools/) are on one page, with the call scheduler.
+
+## Sources
+
+1. Medicaid Inpatient Hospital Services Fee-for-Service Payment Policy. Medicaid and CHIP Payment and Access Commission (MACPAC); December 2018. [macpac.gov](https://www.macpac.gov/wp-content/uploads/2016/03/Medicaid-Inpatient-Hospital-Services-Fee-for-Service-Payment-Policy.pdf)
+2. Overview of Disease Severity Measures Disseminated with the Nationwide Inpatient Sample (NIS) and Kids’ Inpatient Database (KID). Agency for Healthcare Research and Quality. [hcup-us.ahrq.gov](https://hcup-us.ahrq.gov/db/nation/nis/severity_overview.jsp)
+3. Medicaid Inpatient Hospital Payment Method: APR-DRG, Frequently Asked Questions, questions 15 to 17 (an example of one program’s rules). District of Columbia Department of Health Care Finance; effective October 1, 2026. [dhcf.dc.gov](https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/documents/DC%20APR-DRG%20FAQ%20Eff%2010-01-2026%20DCI26003.pdf)
+
+---
+
+Source: https://neelshahmd.com/um-tools/peer-to-peer-dashboard/
+
+# How to count a peer-to-peer overturn rate
+
+Divide the calls that were overturned by the calls that were decided. Leave out calls that never took place, and report them beside the rate. Then say whether a partial overturn counts. A peer-to-peer is a call in which a hospital physician asks a health plan’s medical director to change a denial.[1]
+
+## The same calls give four different rates
+
+Each square below is one invented denial, meaning a stay that a made-up health plan refused to pay as billed. The calls never change. Only the counting rule does.
+
+1. **Count every denial**
+   This is the share of all denials that a call reversed. It includes denials nobody asked to discuss.
+2. **Count the calls requested**
+   Leave out the 10 denials for which nobody requested a call. No outcome changed, but the rate rises.
+3. **Count the calls decided**
+   Leave out the 12 calls that were requested but never completed. The rate rises again, and still no outcome has changed.
+4. **Add the partial overturns**
+   Some calls win part of the request, such as payment as an observation stay instead of an inpatient stay. Counting those raises the rate, so print the rule next to the number.
+
+**Invented data.** A random number generator gave every plan the same odds.
+
+Every invented plan had the same odds, yet Plan A reads 22% and Plan C reads 38% of decided calls. Chance alone made that gap. Before you raise a pattern with a payer, look at how many decided calls stand behind it.
+
+## Three rates to keep apart
+
+One published guide calls these the pursuit rate, the overturn rate and the effective overturn rate.[2] Naming each one by what it divides by is clearer.
+
+1. **Share of denials taken to a call**
+   Calls made, divided by all denials that could have had one. A low share means denials are going unchallenged.
+2. **Share of decided calls overturned**
+   Calls overturned, divided by calls that ended in a decision. This describes the calls themselves. It can look good because only the strongest cases were taken to a call.
+3. **Share of all denials overturned**
+   Calls overturned, divided by all denials. This describes the whole program, because a denial nobody challenged counts against it.
+
+## How my dashboard handles the hard cases
+
+I built it in Excel. These rules decide what it prints.
+
+1. **Calls that never took place are counted apart**
+   My dashboard divides by decided calls. It shows the calls that were not completed as their own number.
+2. **Fewer than 8 decided calls: a count, no percentage**
+   In the invented data above, Plan D has only 4 decided calls, so the chart shows “2 of 4” and no percentage. With 4 calls, one result moves the rate by 25 points.
+3. **Length of stay counts midnights, not hours**
+   A 30-hour stay that starts at 1 a.m. crosses one midnight. One that starts at 8 p.m. crosses two. Medicare’s benchmark for paying an inpatient stay is two midnights.[3] That rule covers Medicare Part A, so for a child, first ask who the payer is.
+4. **Two reviews of one stay are both kept**
+   One stay can have more than one real review. The dashboard compares several fields before it calls a row a duplicate.
+5. **Appeal notes survive the monthly update**
+   Appeal status sits on its own tab, so pasting a new month of data never overwrites it.
+6. **A check tab looks for bad data**
+   A Data Check tab comes with the charts. A review with no date, for example, is flagged.
+
+## What it helps a hospital decide
+
+- Which payer patterns to raise in contract talks
+- Where documentation or the choice of observation or inpatient status needs work
+- Which cases to appeal in writing
+
+## One place to paste, no hand-typed totals
+
+A spreadsheet with a separate hand-kept tab for each payer is hard to keep right. Copies drift apart, and typed totals go out of date. This workbook is designed to take one export in one place, and formulas recalculate every tab, chart and rate.
+
+It has no macros, no pivot tables and no links to other files, so it behaves the same on Mac, on Windows and in a browser.
+
+## If you build AI for peer-to-peer work
+
+Settle these points before you quote an overturn rate or train on one. A model trained on the word “overturned” learns whatever counting rule the hospital used.
+
+- Which cases are in the total: all denials, calls requested or calls decided
+- Whether a partial overturn counts as a win
+- How many decided calls stand behind each rate
+- How calls that never took place are reported
+- Who recorded the outcome, and whether anyone checked it
+
+## Inquiries
+
+If you want a second look at how your hospital or your product counts peer-to-peer outcomes, send a short note.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+## Related tools
+
+A peer-to-peer rate counts cases. [The payment comparison](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/) counts what each stay is paid, by the day or by the case. [All three tools](https://neelshahmd.com/um-tools/) are on one page, with the call scheduler.
+
+## Sources
+
+1. Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. *The Hospitalist*; April 1, 2024. [the-hospitalist.org](https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/)
+2. Peer-to-Peer Reviews for Medical Necessity Appeals: Key Strategies for Revenue Recovery. Brundage Group; February 17, 2025. [brundagegroup.com](https://brundagegroup.com/peer-to-peer-reviews-for-medical-necessity-appeals-key-strategies-for-revenue-recovery/)
+3. Fact Sheet: Two-Midnight Rule. Centers for Medicare & Medicaid Services; March 2026. [cms.gov](https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf)
 
 ---
 
@@ -203,77 +451,99 @@ Source: https://neelshahmd.com/ai/
 
 # Clinical validation of health AI for children’s care
 
-I am a practicing pediatric intensivist, board certified in clinical informatics, with an MSc in biomedical informatics. My research builds and tests prediction models for children on ECMO, the machine that takes over for failing lungs or heart, and reports where those models fall short.
+I check whether an AI product works in children: against pediatric data, and against what happens at the bedside. Companies can ask me for a product review, a validation plan or an advisory-board seat.
 
 [Send an inquiry](https://neelshahmd.com/contact/)
 
-As Lead Physician Advisor at St. Louis Children’s Hospital, I also work on hospital stays, denials and documentation, the steps that utilization and documentation AI aims to assist. I am open to clinical validation, advisory-board and product-advice work for companies whose AI reaches children’s care.
+- Practicing pediatric intensivist, Washington University in St. Louis
+- Board certified in Clinical Informatics; MSc in Biomedical Informatics
+- Lead Physician Advisor, St. Louis Children’s Hospital
 
-## Clinical validation of AI for children
+## What I offer
 
-A model that works in adults, or at one hospital, can fail in children or at the next hospital. The American Academy of Pediatrics’ October 2026 policy statement notes that few generative AI tools have been rigorously evaluated in pediatrics, and it asks hospitals to check for validation on pediatric data before adopting one.[1,5] I check who was in the training data, how the model performs in a new pediatric population, and whether its labels match what happened at the bedside. I also serve as an endpoint adjudicator for TITRE, a 22-site randomized trial in children on ECMO, scoring organ dysfunction from blinded records (NCT05405426).
+- **A product review**
+  I compare the product’s clinical logic and output with pediatric bedside practice.
+- **A validation plan**
+  I help design a study on pediatric data. It reports how well the model ranks risk, whether its predicted risks come true, and where it fails.
+- **A check of its writing**
+  I compare AI-written notes and utilization reviews with the records and criteria behind them.
+- **A clear “not in children”**
+  I say plainly where a product should not be used in children.
 
-## Documentation and ambient AI
+I hold no outside roles and no equity in health-AI or utilization-management companies.
 
-In a children’s hospital, the clinical note feeds coding, clinical documentation integrity (CDI, the check that the chart shows how sick the patient is) and medical-necessity review. When an ambient AI scribe drafts that note, an error in the draft can reach a claim. I can review AI-drafted notes for clinical accuracy and for whether they document what a coder and a health plan need to see.
-
-## AI for utilization review and prior authorization
-
-As a physician advisor, I work on the hospital side of utilization review for children: status, peer-to-peer calls and denials. For Medicare Advantage plans, CMS has said software may assist with coverage decisions but cannot alone deny an admission or downgrade it to observation.[2] Products for children’s care also have to handle pediatric criteria sets, which include levels such as neonatal intensive care.[3,4]
-
-## Advisory boards
-
-I am open to serving on clinical advisory boards for companies whose products reach children’s care, in the ICU, in documentation or in utilization review. The seat would combine three views: a practicing pediatric intensivist, a physician advisor on hospital stays and denials, and a board-certified clinical informaticist. I will list any such role, paid or unpaid, on this site.
+I am open to single reviews, longer validation work and board seats. I will list any such role, paid or unpaid, on this site.
 
 ## How I evaluate a tool
 
-Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 policy statement.[1]
+Five checks, drawn from papers I wrote or co-wrote. Many of them study children on ECMO, the machine that takes over for failing lungs or heart.
 
-- **Check the labels against the bedside.**
-  In 78 children on ECMO, the chart held 3,471 low blood pressure events where continuous monitoring found 13,936 (PMID 42039933). That gap may limit the accuracy of models trained on chart data.
-- **Test it in a new population.**
-  Published ECMO mortality scores discriminated poorly in 1,147 patients with COVID-19 (AUROC 0.58 to 0.62; PMID 37032544). A kidney-injury model built at one hospital, then recalibrated on multicenter pediatric data, also discriminated poorly (AUROC 0.65 to 0.78) until new features were added (AUROC 0.80 to 0.88; PMID 42183744).
-- **Ask for calibration as well as discrimination.**
-  Discrimination is how well a model ranks sicker patients above well ones; calibration is whether its predicted risks match what happens. Neuro-SPARK, a registry-based score for neurologic injury on ECMO, had moderate discrimination (AUROC 0.63 and 0.64) and good calibration (PMID 38557687).
-- **Compare it with clinicians and simpler models.**
-  In 174 children on ECMO, a neural network predicted brain injury on imaging with 73% sensitivity and 80% specificity. Logistic regression reached 62% and 61%, and clinician judgment 39% and 69% (PMID 32842683).
-- **Keep a physician at the decision.**
-  My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside (PMID 36376506). The lead author of the AAP’s 2026 policy statement on generative AI said its use will need rigorous human oversight and accountability.[1]
+### Check the labels against the bedside.
 
-## AI and prediction-model papers
+A model learns from the chart. In 78 children on ECMO, the chart held about a quarter as many low blood pressure events as continuous monitoring found.
 
-1. Chart-interval blood pressure under-counts brief low-pressure events in children on ECMO, which may limit the accuracy of decision-support tools and machine-learning models.
-   EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO. *Information*, 2026. First author.
-   [PMID 42039933](https://pubmed.ncbi.nlm.nih.gov/42039933/); [DOI 10.3390/info17020135](https://doi.org/10.3390/info17020135)
-2. Across 186,540 admissions of critically ill children, a kidney-injury risk model discriminated poorly after recalibration (AUROC 0.65 to 0.78) and better once new features were added (AUROC 0.80 to 0.88).
+1. **13,936** low blood pressure events by continuous monitoring
+2. **3,471** low blood pressure events in the chart
+
+Low blood pressure only, in 78 children on ECMO. Monitoring read the pressure every 5 seconds; an event is a 3-minute window below the 10th percentile for age. For high blood pressure the two counts were close.
+
+EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO. *Information*, 2026. First author. [PMID 42039933](https://pubmed.ncbi.nlm.nih.gov/42039933/) [DOI 10.3390/info17020135](https://doi.org/10.3390/info17020135)
+
+1. **Test it in a new population.**
+   Published ECMO mortality scores did poorly at telling survivors from non-survivors in a cohort of 1,147 patients with COVID-19. Each score was run only on patients with enough data.
+   Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international COVID-19 cohort. *Artificial Organs*, 2023. First author. [PMID 37032544](https://pubmed.ncbi.nlm.nih.gov/37032544/) [DOI 10.1111/aor.14542](https://doi.org/10.1111/aor.14542)
+2. **Ask whether the predicted risks come true.**
+   A model can rank patients well and still give the wrong risk. Neuro-SPARK, a registry-based score for neurologic injury on ECMO, ranked risk only moderately well (AUROC 0.63 and 0.64, where 0.5 is a coin flip and 1 is perfect). We reported good calibration, meaning the predicted risks sat close to what happened, by Brier score (0.10 and 0.15; 0 is perfect).
+   Neurologic Statistical Prognostication and Risk Assessment for Kids on Extracorporeal Membrane Oxygenation-Neuro SPARK. *ASAIO Journal*, 2024. First author. [PMID 38557687](https://pubmed.ncbi.nlm.nih.gov/38557687/) [DOI 10.1097/MAT.0000000000002106](https://doi.org/10.1097/MAT.0000000000002106)
+3. **Compare it with clinicians and simpler models.**
+   In 174 children on ECMO, a neural network predicted brain injury on imaging with 73% sensitivity and 80% specificity. Logistic regression reached 62% and 61%, and clinician judgment 39% and 69%.
+   Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author. [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/) [DOI 10.3390/jcm9092718](https://doi.org/10.3390/jcm9092718)
+4. **Keep a physician at the decision.**
+   My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside ([PMID 36376506](https://pubmed.ncbi.nlm.nih.gov/36376506/)).
+
+**How well the models in three of my papers ranked risk.** AUROC runs from 0.5 (a coin flip) to 1.0 (perfect). Each bar spans the reported values. The studies differ in patients and outcomes, so the bars are not a contest.
+
+1. **0.58 to 0.62** Published ECMO mortality scores, COVID-19 (each run only on patients with enough data; the 0.62 came from 144)
+2. **0.63 to 0.64** Neuro-SPARK, neurologic injury on ECMO
+3. **0.65 to 0.78** Kidney-injury model, recalibrated on new hospitals’ data
+4. **0.80 to 0.88** The same kidney model with new features added
+
+[Ask me to evaluate a tool](https://neelshahmd.com/contact/)
+
+## Where this applies
+
+- **Prediction models**
+  A model that works in adults, or at one hospital, can fail in children or at the next hospital. I check who was in the training data and how the model performs in a new pediatric population.
+- **Documentation and AI scribes**
+  The clinical note feeds coding and medical-necessity review, so an error in an AI draft can reach a claim. I can review drafted notes for accuracy and for what a coder and a health plan need to see.
+- **Utilization review and prior authorization**
+  For Medicare Advantage plans, CMS says software may assist but cannot alone deny an admission.[2] Products for children also need pediatric criteria, which include levels such as neonatal intensive care.[3,4]
+  [Hospital advisory](https://neelshahmd.com/advisory/) [A tool I built](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)
+
+## More AI and prediction-model papers
+
+1. Across 186,540 admissions of critically ill children, a kidney-injury model ranked risk poorly until new features were added.
    External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data. *Critical Care Explorations*, 2026. Co-author.
-   [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/); [DOI 10.1097/CCE.0000000000001425](https://doi.org/10.1097/CCE.0000000000001425)
-3. A large language model helped build a causal network of factors in pediatric ECMO.
+   [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/) [DOI 10.1097/CCE.0000000000001425](https://doi.org/10.1097/CCE.0000000000001425)
+2. A large language model helped build a causal network of factors in pediatric ECMO.
    LLM-Guided Causal Bayesian Network Construction for Pediatric Patients on ECMO. *Artificial Intelligence in Medicine (AIME 2025), Lecture Notes in Computer Science*, 2025. Co-author.
    [DOI 10.1007/978-3-031-95841-0_48](https://doi.org/10.1007/978-3-031-95841-0_48)
-4. PreEMPT-ECMO, a deep-learning model, predicted ECMO use up to 96 hours ahead in 101,400 patients with COVID-19 and beat standard machine-learning models.
+3. PreEMPT-ECMO, a deep-learning model, predicted ECMO use up to 96 hours ahead in 101,400 patients with COVID-19 and beat standard machine-learning models.
    Multi-modal prediction of extracorporeal support—a resource intensive therapy, utilizing a large national database. *JAMIA Open*, 2025. Co-author.
-   [PMID 39764170](https://pubmed.ncbi.nlm.nih.gov/39764170/); [DOI 10.1093/jamiaopen/ooae158](https://doi.org/10.1093/jamiaopen/ooae158)
-5. A systematic review of 257 studies and a modified Delphi process produced 24 principles for sharing and harmonizing critical care data.
+   [PMID 39764170](https://pubmed.ncbi.nlm.nih.gov/39764170/) [DOI 10.1093/jamiaopen/ooae158](https://doi.org/10.1093/jamiaopen/ooae158)
+4. A systematic review of 257 studies and a modified Delphi process produced 24 principles for sharing and harmonizing critical care data.
    Guiding Principles for Data Sharing and Harmonization: Results of a Systematic Review and Modified Delphi From the Society of Critical Care Medicine Data Science Campaign. *Critical Care Medicine*, 2025. Co-author.
-   [PMID 39982146](https://pubmed.ncbi.nlm.nih.gov/39982146/); [DOI 10.1097/CCM.0000000000006578](https://doi.org/10.1097/CCM.0000000000006578)
-6. Neuro-SPARK, a registry-based risk score for neurologic injury on ECMO, had moderate discrimination and good calibration.
-   Neurologic Statistical Prognostication and Risk Assessment for Kids on Extracorporeal Membrane Oxygenation-Neuro SPARK. *ASAIO Journal*, 2024. First author.
-   [PMID 38557687](https://pubmed.ncbi.nlm.nih.gov/38557687/); [DOI 10.1097/MAT.0000000000002106](https://doi.org/10.1097/MAT.0000000000002106)
-7. Published ECMO mortality scores discriminated poorly in 1,147 patients with COVID-19.
-   Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international COVID-19 cohort. *Artificial Organs*, 2023. First author.
-   [PMID 37032544](https://pubmed.ncbi.nlm.nih.gov/37032544/); [DOI 10.1111/aor.14542](https://doi.org/10.1111/aor.14542)
-8. ForecastECMO predicted which ICU patients with COVID-19 would receive ECMO up to 48 hours ahead.
+   [PMID 39982146](https://pubmed.ncbi.nlm.nih.gov/39982146/) [DOI 10.1097/CCM.0000000000006578](https://doi.org/10.1097/CCM.0000000000006578)
+5. ForecastECMO predicted which ICU patients with COVID-19 would receive ECMO up to 48 hours ahead.
    Multi-horizon predictive models for guiding extracorporeal resource allocation in critically ill COVID-19 patients. *Journal of the American Medical Informatics Association*, 2023. Co-author.
-   [PMID 36575995](https://pubmed.ncbi.nlm.nih.gov/36575995/); [DOI 10.1093/jamia/ocac256](https://doi.org/10.1093/jamia/ocac256)
-9. A review of machine learning and AI methods in pediatric critical care, their uses and their limits at the bedside.
+   [PMID 36575995](https://pubmed.ncbi.nlm.nih.gov/36575995/) [DOI 10.1093/jamia/ocac256](https://doi.org/10.1093/jamia/ocac256)
+6. A review of machine learning and AI methods in pediatric critical care, their uses and their limits at the bedside.
    The use of machine learning and artificial intelligence within pediatric critical care. *Pediatric Research*, 2023. First author.
-   [PMID 36376506](https://pubmed.ncbi.nlm.nih.gov/36376506/); [DOI 10.1038/s41390-022-02380-6](https://doi.org/10.1038/s41390-022-02380-6)
-10. A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.
-    Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author.
-    [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/); [DOI 10.3390/jcm9092718](https://doi.org/10.3390/jcm9092718)
+   [PMID 36376506](https://pubmed.ncbi.nlm.nih.gov/36376506/) [DOI 10.1038/s41390-022-02380-6](https://doi.org/10.1038/s41390-022-02380-6)
 
-## AI talks
+[All papers and grants](https://neelshahmd.com/research/)
+
+## Recent AI talks
 
 1. **“Latest AI Tools”**
    ELSO 37th Annual Conference, Nashville, September 2026.
@@ -282,35 +552,28 @@ Five checks, drawn from papers I wrote or co-wrote and from the AAP’s 2026 pol
 3. **“AI in Detection of Pulmonary Nodules”**
    CHEST Annual Meeting, October 2025.
    Moderator.
-4. **“AI in ECMO”**
-   PALISI PediECMO, St. Louis, June 2025.
-   Panelist.
-5. **“AI in Predictive Analytics for Patient Outcomes”**
-   SCCM Midwest Chapter, September 2024.
-6. **“Advanced Clinical Decision Making: Machine Learning Applications in the Pediatric Intensive Care Unit”**
-   WFPICCS, Cancun, June 2024.
+
+[All talks and courses](https://neelshahmd.com/speaking/)
 
 ## Questions
 
 ### How should a children’s hospital check an AI tool before using it?
 
-The AAP’s October 2026 policy statement asks hospitals to vet AI tools for HIPAA compliance, financial conflicts and validation on pediatric data before using them.[5]
+Ask whose data it learned from, what counted as the right answer, and how it did in children like yours. Then compare it with your own clinicians. In my study, the chart held about a quarter as many low blood pressure events as the monitor (check 1), so a tool trained on charts can learn from an incomplete record. The American Academy of Pediatrics (AAP) also encourages administrators to vet AI for HIPAA compliance, financial conflicts and validation on pediatric data.[5]
 
 ### Why can an AI model that works in adults fail in children?
 
-The AAP’s 2026 policy statement notes that adult patient data may not apply to children.[5] The answer is testing in children, at more than one site, before use.
+Children of different ages differ from one another as well as from adults. Even a kidney-injury model tested in critically ill children ranked risk poorly on data from other hospitals (AUROC 0.65 to 0.78) until new features were added (0.80 to 0.88; [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/)). The AAP says most generative AI tools are trained on data where children are underrepresented.[1]
 
-### What does a clinical advisor to a health-AI company do?
+### How would you validate AI for pediatric utilization review?
 
-The work I offer has four parts. I review a product’s clinical logic and outputs against pediatric bedside practice. I help design a validation study on pediatric data that reports discrimination, calibration and failure cases. I check documentation and utilization outputs against the records and criteria they rely on. And I say plainly where a product should not be used in children.
+I would have at least two physicians review the same stays without seeing the tool’s answer, and report how often they agree. Their shared answer is the standard. I would read the stays the tool passed as well as the ones it flagged, because a missed case raises no alert. I would report results by age, from newborns to teenagers. And I would name in advance the decisions a person must make, starting with any denial or change of status.
 
-### Do you serve on advisory boards or act as a clinical validator?
+## Tell me what your product does
 
-I am open to both, and to shorter product reviews. This work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.
+If you are building or buying AI that will reach a child’s care, say what it does, what you need checked and by when. Do not send patient information.
 
-### How do I ask about advisory, speaking or AI-validation work?
-
-Use the [inquiry form](https://neelshahmd.com/contact/). Tell me who you are, what you are building or running, what you need checked and by when. Do not send patient information. The site lists no prices or packages; scope comes after a first conversation.
+[Send an inquiry](https://neelshahmd.com/contact/)
 
 ## Sources
 
@@ -320,12 +583,6 @@ Use the [inquiry form](https://neelshahmd.com/contact/). Tell me who you are, wh
 4. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
 5. AAP publishes guidance for AI use in pediatrics. Healio; October 5, 2026. [healio.com](https://www.healio.com/news/pediatrics/20261005/aap-publishes-guidance-for-ai-use-in-pediatrics)
 
-## Inquiries
-
-If you are building or buying AI that will reach a child’s care, send a short note on what it does and what you need checked.
-
-[Send an inquiry](https://neelshahmd.com/contact/)
-
 ---
 
 Source: https://neelshahmd.com/research/
@@ -334,9 +591,39 @@ Source: https://neelshahmd.com/research/
 
 [ORCID 0000-0001-8873-6482](https://orcid.org/0000-0001-8873-6482)
 
-My research applies machine learning and large clinical datasets to critically ill children and adults, and tests where prediction models hold up and where they fail. Much of it is in children on ECMO (machine support for failing lungs or heart), using the international ELSO Registry, multicenter datasets and high-frequency bedside monitoring.
+My research applies machine learning and large clinical datasets to critically ill children and adults, and tests where prediction models hold up and where they fail. Much of it is in children on ECMO (machine support for failing lungs or heart), using the international ELSO Registry, multicenter ICU datasets and 5-second bedside monitoring. Work under way covers driving pressure (the pressure that stretches the lung with each breath) and bedside lung imaging with electrical impedance tomography.
 
-Cohort sizes in the selected papers below, on a log scale
+## Selected papers
+
+### Clinical AI and prediction models
+
+1. A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.
+   **Shah N**, Farhat A, Tweed J, et al. Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author.
+   [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/) [DOI 10.3390/jcm9092718](https://doi.org/10.3390/jcm9092718)
+2. Published ECMO mortality scores discriminated poorly in a cohort of 1,147 patients with COVID-19.
+   **Shah N**, Xue B, Xu Z, et al. Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international COVID-19 cohort. *Artificial Organs*, 2023. First author.
+   [PMID 37032544](https://pubmed.ncbi.nlm.nih.gov/37032544/) [DOI 10.1111/aor.14542](https://doi.org/10.1111/aor.14542)
+3. Neuro-SPARK, a registry-based risk score for neurologic injury on ECMO, had moderate discrimination (AUROC 0.63 and 0.64) and good calibration by Brier score.
+   **Shah N**, Mathur S, Shanmugham P, et al. Neurologic Statistical Prognostication and Risk Assessment for Kids on Extracorporeal Membrane Oxygenation-Neuro SPARK. *ASAIO Journal*, 2024. First author.
+   [PMID 38557687](https://pubmed.ncbi.nlm.nih.gov/38557687/) [DOI 10.1097/MAT.0000000000002106](https://doi.org/10.1097/MAT.0000000000002106)
+4. ForecastECMO predicted which ICU patients with COVID-19 would receive ECMO up to 48 hours ahead.
+   Xue B, **Shah N**, Yang H, et al. Multi-horizon predictive models for guiding extracorporeal resource allocation in critically ill COVID-19 patients. *Journal of the American Medical Informatics Association*, 2023. Co-author.
+   [PMID 36575995](https://pubmed.ncbi.nlm.nih.gov/36575995/) [DOI 10.1093/jamia/ocac256](https://doi.org/10.1093/jamia/ocac256)
+5. PreEMPT-ECMO, a deep-learning model, predicted ECMO use up to 96 hours ahead in 101,400 patients with COVID-19 and beat standard machine-learning models.
+   Zhu D, Xue B, **Shah N**, et al. Multi-modal prediction of extracorporeal support—a resource intensive therapy, utilizing a large national database. *JAMIA Open*, 2025. Co-author.
+   [PMID 39764170](https://pubmed.ncbi.nlm.nih.gov/39764170/) [DOI 10.1093/jamiaopen/ooae158](https://doi.org/10.1093/jamiaopen/ooae158)
+6. Across 186,540 admissions of critically ill children, a kidney-injury risk model discriminated poorly after recalibration (AUROC 0.65 to 0.78) and better once new features were added (AUROC 0.80 to 0.88).
+   Dziorny AC, Drury S, Clark A, …, **Shah N**, et al. External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data. *Critical Care Explorations*, 2026. Co-author.
+   [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/) [DOI 10.1097/CCE.0000000000001425](https://doi.org/10.1097/CCE.0000000000001425)
+7. A review of machine learning and AI methods in pediatric critical care, their uses and their limits at the bedside.
+   **Shah N**, Arshad A, Mazer MB, et al. The use of machine learning and artificial intelligence within pediatric critical care. *Pediatric Research*, 2023. First author.
+   [PMID 36376506](https://pubmed.ncbi.nlm.nih.gov/36376506/) [DOI 10.1038/s41390-022-02380-6](https://doi.org/10.1038/s41390-022-02380-6)
+
+[How I use these findings to evaluate AI](https://neelshahmd.com/ai/)
+
+### Big data: registries and high-frequency monitoring
+
+How many patients each study included. Each step on the scale is ten times the last.
 
 1. **186,540** ICU admissions
 2. **101,400** patients with COVID-19
@@ -347,75 +634,45 @@ Cohort sizes in the selected papers below, on a log scale
 7. **78** children on ECMO
 8. **72** children on ECMO
 
-With colleagues in computer science and informatics, I have built and tested machine-learning models that predict brain injury in children on ECMO and ECMO use in patients with COVID-19, and found that published ECMO mortality scores discriminated poorly in a new population. The data behind this work include the ELSO Registry, multicenter pediatric ICU datasets and 5-second bedside monitoring, which shows what charted data miss. Published physiology studies cover early drops in blood carbon dioxide and high oxygen levels on veno-arterial ECMO; work under way covers driving pressure (the pressure that stretches the lung with each breath) and bedside lung imaging with electrical impedance tomography.
-
-## Selected papers
-
-### Clinical AI and prediction models
-
-1. A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.
-   **Shah N**, Farhat A, Tweed J, et al. Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author.
-   [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/); [DOI 10.3390/jcm9092718](https://doi.org/10.3390/jcm9092718)
-2. Published ECMO mortality scores discriminated poorly in 1,147 patients with COVID-19.
-   **Shah N**, Xue B, Xu Z, et al. Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international COVID-19 cohort. *Artificial Organs*, 2023. First author.
-   [PMID 37032544](https://pubmed.ncbi.nlm.nih.gov/37032544/); [DOI 10.1111/aor.14542](https://doi.org/10.1111/aor.14542)
-3. Neuro-SPARK, a registry-based risk score for neurologic injury on ECMO, had moderate discrimination and good calibration.
-   **Shah N**, Mathur S, Shanmugham P, et al. Neurologic Statistical Prognostication and Risk Assessment for Kids on Extracorporeal Membrane Oxygenation-Neuro SPARK. *ASAIO Journal*, 2024. First author.
-   [PMID 38557687](https://pubmed.ncbi.nlm.nih.gov/38557687/); [DOI 10.1097/MAT.0000000000002106](https://doi.org/10.1097/MAT.0000000000002106)
-4. ForecastECMO predicted which ICU patients with COVID-19 would receive ECMO up to 48 hours ahead.
-   Xue B, **Shah N**, Yang H, et al. Multi-horizon predictive models for guiding extracorporeal resource allocation in critically ill COVID-19 patients. *Journal of the American Medical Informatics Association*, 2023. Co-author.
-   [PMID 36575995](https://pubmed.ncbi.nlm.nih.gov/36575995/); [DOI 10.1093/jamia/ocac256](https://doi.org/10.1093/jamia/ocac256)
-5. PreEMPT-ECMO, a deep-learning model, predicted ECMO use up to 96 hours ahead in 101,400 patients with COVID-19 and beat standard machine-learning models.
-   Zhu D, Xue B, **Shah N**, et al. Multi-modal prediction of extracorporeal support—a resource intensive therapy, utilizing a large national database. *JAMIA Open*, 2025. Co-author.
-   [PMID 39764170](https://pubmed.ncbi.nlm.nih.gov/39764170/); [DOI 10.1093/jamiaopen/ooae158](https://doi.org/10.1093/jamiaopen/ooae158)
-6. Across 186,540 admissions of critically ill children, a kidney-injury risk model discriminated poorly after recalibration (AUROC 0.65 to 0.78) and better once new features were added (AUROC 0.80 to 0.88).
-   Dziorny AC, Drury S, Clark A, …, **Shah N**, et al. External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data. *Critical Care Explorations*, 2026. Co-author.
-   [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/); [DOI 10.1097/CCE.0000000000001425](https://doi.org/10.1097/CCE.0000000000001425)
-7. A review of machine learning and AI methods in pediatric critical care, their uses and their limits at the bedside.
-   **Shah N**, Arshad A, Mazer MB, et al. The use of machine learning and artificial intelligence within pediatric critical care. *Pediatric Research*, 2023. First author.
-   [PMID 36376506](https://pubmed.ncbi.nlm.nih.gov/36376506/); [DOI 10.1038/s41390-022-02380-6](https://doi.org/10.1038/s41390-022-02380-6)
-
-### Big data: registries and high-frequency monitoring
-
 1. Chart-interval blood pressure under-counts brief low-pressure events in children on ECMO, which may limit the accuracy of decision-support tools and machine-learning models.
    **Shah N**, Sanford E, Busch DR, et al. EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO. *Information (Basel)*, 2026. First author.
-   [PMID 42039933](https://pubmed.ncbi.nlm.nih.gov/42039933/); [DOI 10.3390/info17020135](https://doi.org/10.3390/info17020135)
+   [PMID 42039933](https://pubmed.ncbi.nlm.nih.gov/42039933/) [DOI 10.3390/info17020135](https://doi.org/10.3390/info17020135)
 2. In 7,270 children on ECMO, a PaCO2 drop of more than 30% soon after starting was independently linked to neurologic complications (OR 1.25).
    **Shah N**, Li X, Shanmugham P, et al. Early Changes in Arterial Partial Pressure of Carbon Dioxide and Blood Pressure After Starting Extracorporeal Membrane Oxygenation in Children: Extracorporeal Life Support Organization Database Study of Neurologic Complications. *Pediatric Critical Care Medicine*, 2023. First author.
-   [PMID 36877009](https://pubmed.ncbi.nlm.nih.gov/36877009/); [DOI 10.1097/PCC.0000000000003216](https://doi.org/10.1097/PCC.0000000000003216)
+   [PMID 36877009](https://pubmed.ncbi.nlm.nih.gov/36877009/) [DOI 10.1097/PCC.0000000000003216](https://doi.org/10.1097/PCC.0000000000003216)
 3. In 12,753 children on V-A ECMO, exposure to PaO2 above 250 mmHg was associated with more neurologic complications (aOR 1.30), severe injury (aOR 1.28) and mortality (aOR 1.59).
    Kwong R, Sanford E, Li X, …, **Shah N**. Hyperoxia and neurologic complications in pediatric veno-arterial extracorporeal membrane oxygenation: a retrospective ELSO registry study. *Critical Care*, 2026. Senior author.
    [DOI 10.1186/s13054-026-06310-4](https://doi.org/10.1186/s13054-026-06310-4)
 4. In 72 children on ECMO, total time with impaired cerebral autoregulation was not linked to brain injury, but impaired autoregulation was most common before ECMO and low blood pressure during those periods was associated with injury.
    Sanford EL, Busch DR, **Shah N**, et al. Impaired Cerebral Autoregulation in Pediatric Patients with ECMO: A Retrospective Analysis of ECMO Time Periods and Association with Neurologic Injury. *Neurocritical Care*, 2026. Co-author.
-   [PMID 42151721](https://pubmed.ncbi.nlm.nih.gov/42151721/); [DOI 10.1007/s12028-026-02531-1](https://doi.org/10.1007/s12028-026-02531-1)
+   [PMID 42151721](https://pubmed.ncbi.nlm.nih.gov/42151721/) [DOI 10.1007/s12028-026-02531-1](https://doi.org/10.1007/s12028-026-02531-1)
 5. A systematic review of 257 studies and a modified Delphi process produced 24 principles for sharing and harmonizing critical care data.
    Armaignac DL, Heavner SF, Rausen M, …, **Shah N**, et al. Guiding Principles for Data Sharing and Harmonization: Results of a Systematic Review and Modified Delphi From the Society of Critical Care Medicine Data Science Campaign. *Critical Care Medicine*, 2025. Co-author.
-   [PMID 39982146](https://pubmed.ncbi.nlm.nih.gov/39982146/); [DOI 10.1097/CCM.0000000000006578](https://doi.org/10.1097/CCM.0000000000006578)
+   [PMID 39982146](https://pubmed.ncbi.nlm.nih.gov/39982146/) [DOI 10.1097/CCM.0000000000006578](https://doi.org/10.1097/CCM.0000000000006578)
 
 ### ECMO and lung physiology
 
 1. A review arguing that swings in pulmonary blood flow and pressure during mechanical ventilation injure the lung’s small vessels, so heart-lung targets may help prevent ventilator-induced injury.
    **Shah N**, Katira BH. Role of cardiopulmonary interactions in development of ventilator-induced lung injury—Experimental evidence and clinical Implications. *Frontiers in Physiology*, 2023. First author.
-   [PMID 37534365](https://pubmed.ncbi.nlm.nih.gov/37534365/); [DOI 10.3389/fphys.2023.1228476](https://doi.org/10.3389/fphys.2023.1228476)
+   [PMID 37534365](https://pubmed.ncbi.nlm.nih.gov/37534365/) [DOI 10.3389/fphys.2023.1228476](https://doi.org/10.3389/fphys.2023.1228476)
 2. A review finding that most ECMO prognostic scores rely on registry data and predict mortality, leaving a gap in tools that guide timing of cannulation.
    **Shah N**, Said AS. Extracorporeal Support Prognostication—Time to Move the Goal Posts? *Membranes*, 2021. First author.
-   [PMID 34357187](https://pubmed.ncbi.nlm.nih.gov/34357187/); [DOI 10.3390/membranes11070537](https://doi.org/10.3390/membranes11070537)
+   [PMID 34357187](https://pubmed.ncbi.nlm.nih.gov/34357187/) [DOI 10.3390/membranes11070537](https://doi.org/10.3390/membranes11070537)
 
 ## Other peer-reviewed papers
 
 1. Among 14 children with vasopressor-resistant shock, 10 (71%) responded to angiotensin II with a lower vasoactive score or higher blood pressure; one had peripheral ischemia.
    Dotolo N, Luecke C, Liviskie CJ, …, **Shah N**, et al. Continuous Hemodynamic Response to Angiotensin II in Critically Ill Pediatric Patients: A Single Center Cohort Study. *Journal of Pediatric Pharmacology and Therapeutics*, 2025. Co-author.
-   [PMID 41112332](https://pubmed.ncbi.nlm.nih.gov/41112332/); [DOI 10.5863/JPPT-24-00121](https://doi.org/10.5863/JPPT-24-00121)
+   [PMID 41112332](https://pubmed.ncbi.nlm.nih.gov/41112332/) [DOI 10.5863/JPPT-24-00121](https://doi.org/10.5863/JPPT-24-00121)
 2. In a 41-child US case series, influenza-associated necrotizing encephalopathy was often fatal (27% died, mostly from herniation) and left 63% of 90-day survivors with at least moderate disability.
    Silverman A, Walsh R, Santoro JD, …, **Shah N**, et al. Influenza-Associated Acute Necrotizing Encephalopathy in US Children. *JAMA*, 2025. Co-author.
-   [PMID 40736730](https://pubmed.ncbi.nlm.nih.gov/40736730/); [DOI 10.1001/jama.2025.11534](https://doi.org/10.1001/jama.2025.11534)
+   [PMID 40736730](https://pubmed.ncbi.nlm.nih.gov/40736730/) [DOI 10.1001/jama.2025.11534](https://doi.org/10.1001/jama.2025.11534)
 3. A Euro-ELSO working-group review that lists modifiable factors in the first 24 hours of pediatric ECMO that may affect brain injury and are candidates for interventional trials.
    Joram N, Thiagarajan RR, Bembea M, …, **Shah N**, et al. Can we reduce the risk of neurological injury in critically ill children on initiation of ECLS? A narrative review of potential modifiable factors. *Perfusion*, 2025. Co-author.
-   [PMID 40263906](https://pubmed.ncbi.nlm.nih.gov/40263906/); [DOI 10.1177/02676591251329555](https://doi.org/10.1177/02676591251329555)
+   [PMID 40263906](https://pubmed.ncbi.nlm.nih.gov/40263906/) [DOI 10.1177/02676591251329555](https://doi.org/10.1177/02676591251329555)
 4. Across 149 children with cancer or stem-cell transplant on ECMO at 16 centers, 52-64% survived to decannulation but only 36-42% survived to hospital discharge; CPR before ECMO was linked to higher mortality.
    Mowrer MC, Lima L, Nair R, …, **Shah N**, et al. Pediatric Hematology and Oncology Patients on Extracorporeal Membrane Oxygenation: Outcomes in a Multicenter, Retrospective Cohort, 2009-2021. *Pediatric Critical Care Medicine*, 2024. Co-author.
-   [PMID 39028213](https://pubmed.ncbi.nlm.nih.gov/39028213/); [DOI 10.1097/PCC.0000000000003584](https://doi.org/10.1097/PCC.0000000000003584)
+   [PMID 39028213](https://pubmed.ncbi.nlm.nih.gov/39028213/) [DOI 10.1097/PCC.0000000000003584](https://doi.org/10.1097/PCC.0000000000003584)
 
 ## Conference papers
 
@@ -440,86 +697,105 @@ With colleagues in computer science and informatics, I have built and tested mac
 
 Contributor to PELICAN (Predicting ECMO Neurological Injuries using Machine Learning), an NIH-funded R01 from the National Institute of Neurological Disorders and Stroke, based at UT Southwestern, 2023 to 2028.
 
+## Ask about a study, a model or a talk
+
+Say what you are working on and what you need. Do not send patient information.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
 ---
 
 Source: https://neelshahmd.com/tools/
 
 # Open tools for bedside teaching and clinical AI
 
+Thirteen teaching tools for pediatric and adult critical care run as single web pages. There is no install and no account, and nothing you type leaves your browser. Four open-source AI plugins are on GitHub. The teaching tools are for education and are not medical devices.
+
 [GitHub neelshah4](https://github.com/neelshah4)
 
-I build two kinds of public tools. Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account, and nothing typed leaves your browser. Four open-source AI plugins for Claude Code are on GitHub, with a marketplace repository that installs them. The teaching tools are for education and are not medical devices.
+- **[Ventilator Fundamentals](https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-fundamentals.html)**
+  Change how stiff the lung is or how narrow the airway is, and watch pressure, flow and volume change with each breath.
+- **[Pediatric AKI Risk Tool](https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-aki-risk-tool.html)**
+  Scores a child’s risk of severe acute kidney injury (AKI) day by day, then updates it with urine and blood markers.
+  Shown with invented inputs.
+- **[V-V ECMO Oxygenation Calculator](https://neelshah4.github.io/neel-clinical-skills/tools/vv-ecmo-oxygenation-calculator.html)**
+  Shows how pump flow and the heart’s output set blood oxygen when a machine oxygenates blood for failing lungs.
+  Shown with the tool’s own example values.
 
-## Teaching tools: breathing and the ventilator
+## Ten more teaching tools
 
-1. **[Ventilator Fundamentals](https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-fundamentals.html)**
-   The equation of motion made movable: pressure, flow and volume solved live as compliance and resistance change.
+Written for clinicians and trainees, so the descriptions use clinical terms.
+
+### Breathing and the ventilator
+
+1. **[Ventilator Advanced](https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-advanced.html)**
+   Patient effort against ventilator pressure, stepping PEEP down, and dead space compared with shunt.
    Adult and pediatric
-2. **[Ventilator Advanced](https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-advanced.html)**
-   Patient effort vs ventilator pressure, why PRVC withdraws support as effort rises, decremental PEEP trial, deadspace vs shunt.
-   Adult and pediatric
-3. **[Critical Asthma](https://neelshah4.github.io/neel-clinical-skills/tools/asthma-critical-care.html)**
+2. **[Critical Asthma](https://neelshah4.github.io/neel-clinical-skills/tools/asthma-critical-care.html)**
    Drugs, noninvasive support and the ventilator in pediatric critical asthma, each number tagged with its source population.
    Pediatric
-4. **[Albuterol Aerosol Delivery During HFNC](https://neelshah4.github.io/neel-clinical-skills/tools/albuterol-hfnc-delivery.html)**
-   Reported inhaled/lung dose as % of nominal nebulizer dose against HFNC flow rate, from study-level values 2011-2026.
+3. **[Albuterol Aerosol Delivery During HFNC](https://neelshah4.github.io/neel-clinical-skills/tools/albuterol-hfnc-delivery.html)**
+   How much nebulized albuterol reaches the lung as high-flow nasal cannula (HFNC) flow rises, from studies published 2011 to 2026.
    Adult and pediatric
-5. **[ARDS Inflammatory Subphenotypes](https://neelshah4.github.io/neel-clinical-skills/tools/ards-subphenotype-explorer.html)**
+4. **[ARDS Inflammatory Subphenotypes](https://neelshah4.github.io/neel-clinical-skills/tools/ards-subphenotype-explorer.html)**
    Runs published hypo- and hyperinflammatory ARDS classifiers; exploratory only; reports a range when an input is missing.
    Adult and pediatric
 
-## Teaching tools: ECMO and circulation
+### ECMO and circulation
 
-1. **[V-V ECMO Oxygenation Calculator](https://neelshah4.github.io/neel-clinical-skills/tools/vv-ecmo-oxygenation-calculator.html)**
-   Interactive teaching model of V-V ECMO oxygenation on the Bartlett mixing model; VO2 is an input, SvO2 is solved from the Fick relation.
-   Adult and pediatric
-2. **[The Venous Return Wars](https://neelshah4.github.io/neel-clinical-skills/tools/venous-return-wars.html)**
-   Interactive teaching essay on the Guyton versus Brengelmann venous-return dispute with four live rigs.
+1. **[The Venous Return Wars](https://neelshah4.github.io/neel-clinical-skills/tools/venous-return-wars.html)**
+   A teaching essay on two views of what drives blood back to the heart, with four live models.
    General physiology
-3. **[CO2 Gap and ScvO2 Interpretation](https://neelshah4.github.io/neel-clinical-skills/tools/co2-gap-scvo2-interpreter.html)**
+2. **[CO2 Gap and ScvO2 Interpretation](https://neelshah4.github.io/neel-clinical-skills/tools/co2-gap-scvo2-interpreter.html)**
    Tiered interpretation of PCO2 gap, Pv-aCO2/Ca-vO2 ratio, ScvO2 and lactate with a decision-path trace for trainees.
 
-## Teaching tools: kidney, fluids and sodium
+### Kidney, fluids and sodium
 
 1. **[CRRT](https://neelshah4.github.io/neel-clinical-skills/tools/crrt-fundamentals.html)**
-   CRRT clearance, replacement-fluid placement, anticoagulation and net ultrafiltration, every number tagged sourced, derived or illustrative.
+   Continuous dialysis (CRRT): clearance, replacement fluid, anticoagulation and fluid removal, with every number marked sourced, derived or illustrative.
    Adult and pediatric
-2. **[Pediatric AKI Risk Tool](https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-aki-risk-tool.html)**
-   Renal angina index tracked daily plus a Bayesian layer moving a pretest severe-AKI rate to a posttest probability using urinary NGAL and cystatin C.
-   Pediatric
-3. **[Pediatric Dysnatremia and Diabetes Insipidus](https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-dysnatremia-di.html)**
+2. **[Pediatric Dysnatremia and Diabetes Insipidus](https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-dysnatremia-di.html)**
    Reads sodium, weight-indexed urine output and urine concentration into a ranked differential, then runs a vasopressin infusion.
    Pediatric
 
-## Teaching tools: brain and blood
+### Brain, blood and procedures
 
 1. **[Neurocritical Care: PRx, CPPopt and MAP Challenge](https://neelshah4.github.io/neel-clinical-skills/tools/prx-cppopt-map-challenge.html)**
    Animated autoregulation waveforms, PRx vs CPP U-curve, norepinephrine/MAP challenge simulator and SIBICC protocol walkthrough.
    Adult and pediatric
 2. **[ICU CBC Interpreter](https://neelshah4.github.io/neel-clinical-skills/tools/icu-cbc-interpreter.html)**
    Bedside CBC interpretation through a sepsis lens, evidence graded per finding, with nine switchable confounders.
+3. **[PICU Pre-Procedure Checklist](https://neelshah4.github.io/picu-pre-procedure-checklist/)**
+   A bedside checklist for six pediatric ICU procedures; it stores nothing.
+   A checklist, separate from the 13 teaching tools
 
 ## AI plugins
 
+Add-ons for Claude Code, an AI assistant made by Anthropic.
+
 1. **[icu-clinical-consult](https://github.com/neelshah4/claude-icu-clinical-consult)**
-   Multi-agent critical-care consult: four specialists reason independently, a synthesizer reconciles. Decision support for licensed clinicians.
+   Four AI specialists reason separately about an ICU question and a fifth reconciles them. Decision support for licensed clinicians.
    MIT license, v1.3.1
 2. **[citation-verification](https://github.com/neelshah4/claude-citation-verification)**
-   Verifies every PMID, DOI, PMC, arXiv and NCT identifier against live registries and flags any it cannot confirm.
+   Checks every paper and trial identifier in a draft against its live registry and flags any it cannot confirm.
    MIT license, v2026.11.16
 3. **[fabrication-audit](https://github.com/neelshah4/claude-fabrication-audit)**
-   Verifies the checkable numbers in a draft (doses, thresholds, percentages, effect sizes) before it ships.
+   Checks the numbers in a draft (doses, thresholds, percentages, effect sizes) before it is shared.
    MIT license, v2026.9.24
 4. **[prompt-optimizer](https://github.com/neelshah4/claude-prompt-optimizer)**
-   Turns a request into a structured prompt block before Claude produces content; ships enforcement hooks.
+   Turns a request into a structured prompt before Claude starts writing.
    MIT license, v2026.11.20
 5. **[plugins](https://github.com/neelshah4/claude-plugins)**
-   Claude Code plugin marketplace for academic and clinical work (installs the four plugins above).
+   Installs the four plugins above.
    MIT license, v1.4.12
 
-## [PICU Pre-Procedure Checklist](https://neelshah4.github.io/picu-pre-procedure-checklist/)
+I also built three tools for utilization management, the review of whether a hospital stay will be paid. [Try them with invented data](https://neelshahmd.com/um-tools/)
 
-A bedside checklist for six pediatric ICU procedures; it stores nothing.
+## Tell me what a tool got wrong, or what you need
+
+Send a correction, a teaching request or a question about an AI product. Do not send patient information.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
 
 ---
 
@@ -528,6 +804,8 @@ Source: https://neelshahmd.com/speaking/
 # Speaking and teaching
 
 I speak on clinical AI in children’s care, on ECMO and mechanical ventilation, and on how to judge a prediction model. Recent talks include Grand Rounds at Washington University and sessions at the ELSO, CHEST and Keystone Symposia meetings. I am also open to talks on AI in utilization review and documentation.
+
+[Ask about a talk](https://neelshahmd.com/contact/)
 
 ## Talks
 
@@ -621,9 +899,9 @@ First author.
 4. **Society of Critical Care Medicine Annual Congress**
    Since 2025
 
-## Inquiries
+## Invite me to speak
 
-To ask about a talk, use the inquiry form and name the meeting, the audience and the date.
+Name the meeting, the audience and the date, and what you want them to leave with.
 
 [Send an inquiry](https://neelshahmd.com/contact/)
 
@@ -633,37 +911,50 @@ Source: https://neelshahmd.com/about/
 
 # About Neel Shah
 
-Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics in Pediatric Critical Care Medicine at Washington University in St. Louis. He is Lead Physician Advisor at St. Louis Children’s Hospital, where his work covers utilization management, observation versus inpatient status, peer-to-peer reviews, denials, and coding and clinical documentation integrity. He is board certified in general pediatrics, pediatric critical care medicine and clinical informatics, holds an MSc in biomedical informatics, and is faculty in the WashU AI for Health Institute. His research uses registry and bedside data to study brain injury in children on ECMO and to build and test prediction models, including where they fail. He has built 13 public teaching tools for critical care and four open-source AI plugins for Claude Code. He serves on ELSO’s Data Scientific Committee, SCCM’s Data Science Committee and ASAIO’s Publications Committee. He is open to advisory, speaking and AI-validation inquiries.
-
-Short bio
-
 Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics at Washington University in St. Louis and Lead Physician Advisor at St. Louis Children’s Hospital. Board certified in clinical informatics, he studies brain injury and prediction models in children on ECMO and builds teaching and AI tools.
+
+## Full bio
+
+Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics in Pediatric Critical Care Medicine at Washington University in St. Louis. He is Lead Physician Advisor at St. Louis Children’s Hospital, where his work covers utilization management, observation versus inpatient status, peer-to-peer reviews, denials, and coding and clinical documentation integrity. He is board certified in general pediatrics, pediatric critical care medicine and clinical informatics, holds an MSc in biomedical informatics, and is faculty in the WashU AI for Health Institute.
+
+His research uses registry and bedside data to study brain injury in children on ECMO and to build and test prediction models, including where they fail.
+
+He has built 13 public teaching tools for critical care and four open-source AI plugins for Claude Code. He serves on ELSO’s Data Scientific Committee, SCCM’s Data Science Committee and ASAIO’s Publications Committee. He is open to advisory, speaking and AI-validation inquiries.
 
 ## Credentials
 
-| Type | Credential | Body | Years |
-| --- | --- | --- | --- |
-| Appointment | Associate Professor of Pediatrics, Pediatric Critical Care Medicine (Clinician Track) | Washington University in St. Louis | 2026 to present |
-| Appointment | Assistant Professor of Pediatrics, Pediatric Critical Care Medicine (Clinician Track) | Washington University in St. Louis | 2020 to 2026 |
-| Appointment | Lead Physician Advisor | St. Louis Children’s Hospital | 2026 to present |
-| Appointment | Physician Advisor | St. Louis Children’s Hospital | 2025 to 2026 |
-| Appointment | Faculty, AI for Health Institute, Institute for Informatics | Washington University in St. Louis | 2023 to present |
-| Board | Clinical Informatics | American Board of Preventive Medicine | 2025 |
-| Board | Pediatric Critical Care Medicine | American Board of Pediatrics | 2020 |
-| Board | General Pediatrics | American Board of Pediatrics | 2017 |
-| Education | MSc, Biomedical Informatics | Washington University in St. Louis | 2025 |
-| Education | Fellowship, Pediatric Critical Care Medicine | UT Southwestern Medical Center | 2017 to 2020 |
-| Education | Residency, Pediatrics | University at Buffalo | 2014 to 2017 |
-| Education | MD | St. George’s University | 2014 |
-| Education | Diploma of Higher Education | Northumbria University | 2010 |
-| Education | BSc (Honours) | McMaster University | 2009 |
-| License | Missouri | State medical license, active | 2019 to present |
-| Society | Extracorporeal Life Support Organization (ELSO); Data Scientific Committee member | ELSO | 2021 to present; committee 2022 to present |
-| Society | Society of Critical Care Medicine (SCCM); Data Science Committee member | SCCM | 2023 to present; committee 2025 to present |
-| Society | Pediatric Acute Lung Injury and Sepsis Investigators (PALISI) | PALISI | 2023 to present |
-| Committee | Publications Committee member | ASAIO | 2026 to present |
-| Trial role | Endpoint adjudicator, TITRE trial (NCT05405426) | Multicenter trial, sponsor Boston Children’s Hospital | 2026 |
-| Honor | Presidential Citation (to be presented) | Society of Critical Care Medicine | 2027 |
+### Appointments
+
+- 2026 to now **Lead Physician Advisor** St. Louis Children’s Hospital
+- 2026 to now **Associate Professor of Pediatrics, Pediatric Critical Care Medicine (Clinician Track)** Washington University in St. Louis
+- 2025 to 2026 **Physician Advisor** St. Louis Children’s Hospital
+- 2023 to now **Faculty, AI for Health Institute, Institute for Informatics** Washington University in St. Louis
+- 2020 to 2026 **Assistant Professor of Pediatrics, Pediatric Critical Care Medicine (Clinician Track)** Washington University in St. Louis
+
+### Education
+
+- 2025 **MSc, Biomedical Informatics** Washington University in St. Louis
+- 2017 to 2020 **Fellowship, Pediatric Critical Care Medicine** UT Southwestern Medical Center
+- 2014 to 2017 **Residency, Pediatrics** University at Buffalo
+- 2014 **MD** St. George’s University
+- 2010 **Diploma of Higher Education** Northumbria University
+- 2009 **BSc (Honours)** McMaster University
+
+### Boards and license
+
+- 2025 **Board certified, Clinical Informatics** American Board of Preventive Medicine
+- 2020 **Board certified, Pediatric Critical Care Medicine** American Board of Pediatrics
+- 2019 to now **Missouri medical license** Active
+- 2017 **Board certified, General Pediatrics** American Board of Pediatrics
+
+### Committees, societies and honors
+
+- 2027 **Presidential Citation (to be presented)** Society of Critical Care Medicine
+- 2026 to now **Publications Committee member** ASAIO
+- 2026 **Endpoint adjudicator, TITRE trial (NCT05405426)** Multicenter trial, sponsor Boston Children’s Hospital
+- 2025 to now **Data Science Committee member** Society of Critical Care Medicine (SCCM); society member since 2023
+- 2023 to now **Member** Pediatric Acute Lung Injury and Sepsis Investigators (PALISI)
+- 2022 to now **Data Scientific Committee member** Extracorporeal Life Support Organization (ELSO); society member since 2021
 
 ## Which Neel Shah is this?
 
@@ -687,8 +978,15 @@ This site belongs to Neel Shah, MD, MSc, a pediatric critical care physician at 
 - Washington University in St. Louis and St. Louis Children’s Hospital are named on this site only as my employers.
 - I hold no outside roles and no equity in health-AI or utilization-management companies.
 - The teaching tools are for education only and are not medical devices.
+- The utilization tools pages show my own methods with invented data. They contain no employer, payer or patient data.
 - The AI plugins are open source under the MIT license, and the critical-care consult plugin is decision support for licensed clinicians.
 - Nothing on this site is medical advice for a specific patient.
+
+## Ask about advisory work, AI validation or a talk
+
+Tell me who you are, what you run and what you need. Do not send patient information.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
 
 ---
 
@@ -696,6 +994,10 @@ Source: https://neelshahmd.com/contact/
 
 # Advisory, speaking and AI-validation inquiries
 
-Send a short note about advisory work for a children’s hospital, clinical validation or an advisory role for a health-AI company, or a talk. The site lists no prices or packages; scope comes after a first conversation.
+Send a short note about advisory work for a children’s hospital, clinical validation or an advisory role for a health-AI company, or a talk. The reply comes by email, and we settle the scope in a first conversation.
+
+- Lead Physician Advisor, St. Louis Children’s Hospital
+- Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis
+- Board certified in Clinical Informatics, American Board of Preventive Medicine
 
 [Inquiry form](https://neelshahmd.com/contact/). Do not send patient information.

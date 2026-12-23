@@ -12,9 +12,12 @@ Each page link below goes to a Markdown copy of that page. The page to cite is t
 
 ## Work
 - [Advisory](https://neelshahmd.com/advisory/index.md): Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome.
+- [UM tools](https://neelshahmd.com/um-tools/index.md): Three utilization management tools by a physician advisor: peer-to-peer outcomes, case rate versus daily rate, and call scheduling. All demo data is invented.
+- [Peer-to-Peer Overturn Rate Dashboard](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/index.md): How a children’s hospital can calculate its peer-to-peer overturn rate, with a working chart on invented data and the counting rules behind my dashboard.
+- [APR-DRG vs Per Diem for One Stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/index.md): How to compare an APR-DRG case payment with a daily (per-diem) rate for the same hospital stay, with a working chart in invented units.
 - [Clinical AI](https://neelshahmd.com/ai/index.md): A pediatric intensivist and clinical informaticist who checks health AI against pediatric data and bedside practice. Validation and advisory inquiries.
-- [Tools](https://neelshahmd.com/tools/index.md): Thirteen teaching tools for pediatric and adult critical care, and open-source AI plugins that check citations and numbers in a draft.
 - [Research](https://neelshahmd.com/research/index.md): Research on brain and lung injury in children on ECMO and on testing clinical prediction models, with plain findings, PMIDs and DOIs.
+- [Teaching tools](https://neelshahmd.com/tools/index.md): Thirteen teaching tools for pediatric and adult critical care, and open-source AI plugins that check citations and numbers in a draft.
 
 ## Contact
 - [Contact](https://neelshahmd.com/contact/index.md): Send an inquiry about pediatric utilization advisory work, clinical AI validation, advisory boards or a talk. Do not send patient information. The inquiry form works on the web page, https://neelshahmd.com/contact/.

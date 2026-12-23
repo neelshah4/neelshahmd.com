@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-palette="olive" data-photo="studio">
+<html lang="en" data-palette="olive" data-photo="studio" data-strip>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -22,12 +22,12 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/pages.css">
   <script src="/assets/site.js" defer></script>
   <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
       .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
@@ -43,7 +43,7 @@
       "url": "https://neelshahmd.com/research/",
       "name": "Research and publications",
       "description": "Research on brain and lung injury in children on ECMO and on testing clinical prediction models, with plain findings, PMIDs and DOIs.",
-      "dateModified": "2026-12-07T13:05:04-06:00",
+      "dateModified": "2026-12-22T23:15:48-06:00",
       "isPartOf": {
         "@id": "https://neelshahmd.com/#website"
       },
@@ -155,7 +155,7 @@
               "https://pubmed.ncbi.nlm.nih.gov/37032544/"
             ],
             "url": "https://doi.org/10.1111/aor.14542",
-            "description": "Published ECMO mortality scores discriminated poorly in 1,147 patients with COVID-19."
+            "description": "Published ECMO mortality scores discriminated poorly in a cohort of 1,147 patients with COVID-19."
           }
         },
         {
@@ -204,7 +204,7 @@
               "https://pubmed.ncbi.nlm.nih.gov/38557687/"
             ],
             "url": "https://doi.org/10.1097/MAT.0000000000002106",
-            "description": "Neuro-SPARK, a registry-based risk score for neurologic injury on ECMO, had moderate discrimination and good calibration."
+            "description": "Neuro-SPARK, a registry-based risk score for neurologic injury on ECMO, had moderate discrimination (AUROC 0.63 and 0.64) and good calibration by Brier score."
           }
         },
         {
@@ -1055,15 +1055,50 @@
   ]
 }
   </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://profiles.wustl.edu/en/persons/neel-shah/",
+        "https://www.doximity.com/pub/neel-shah-md-8cd98ac5",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788"
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head" data-chrome>
   <div class="head-row">
-    <a class="wordmark" href="/" data-nav="/">Neel Shah, MD, MSc</a>
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
     <nav class="keynav" aria-label="Primary">
       <ul data-copy="global.nav">
         <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
         <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
         <li><a href="/research/" data-nav="/research/" aria-current="page">Research</a></li>
         <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
@@ -1072,7 +1107,6 @@
     <div class="head-actions">
       <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
       <div class="morph" data-morph>
-        <!-- No JavaScript: the pill is a link to the page index in the footer. site.js swaps in the toggle. -->
         <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
         <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
         <div class="morph-panel" id="morph-panel" hidden>
@@ -1081,9 +1115,10 @@
             <nav aria-label="All pages">
               <ul class="morph-pages" data-copy="global.nav">
                 <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
                 <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
                 <li><a href="/research/" data-nav="/research/" aria-current="page">Research</a></li>
-                <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
                 <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
                 
                 <li><a href="/about/" data-nav="/about/">About</a></li>
@@ -1106,13 +1141,70 @@
 </header>
 
 <main id="main">
-  <section class="page-hero" aria-labelledby="research-h">
+  <section class="page-hero page-hero--lead" aria-labelledby="research-h">
     <div class="wrap">
       <h1 class="page-title" id="research-h" data-copy="research.h1">Research and publications</h1>
       <p class="profile-line" data-copy="research.profile"><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID <span class="nw">0000-0001-8873-6482</span></a></p>
-      <p class="intro" data-copy="research.intro">My research applies machine learning and large clinical datasets to critically ill children and adults, and tests where prediction models hold up and where they fail. Much of it is in children on ECMO (machine support for failing lungs or heart), using the international ELSO Registry, multicenter datasets and high-frequency bedside monitoring.</p>
+      <p class="intro" data-copy="research.intro">My research applies machine learning and large clinical datasets to critically ill children and adults, and tests where prediction models hold up and where they fail. Much of it is in children on ECMO (machine support for failing lungs or heart), using the international ELSO Registry, multicenter ICU datasets and <span class="nw">5-second</span> bedside monitoring. Work under way covers driving pressure (the pressure that stretches the lung with each breath) and bedside lung imaging with electrical impedance tomography.</p>
+    </div>
+  </section>
+
+  <nav class="topic-strip" data-topic-strip aria-label="On this page"><ol><li><a href="#clinical-ai">Clinical AI</a></li><li><a href="#registries">Registries and monitoring</a></li><li><a href="#physiology">ECMO and lung</a></li><li><a href="#papers">Other papers</a></li><li><a href="#grants">Grants</a></li></ol></nav>
+
+  <section class="section panel" id="selected" aria-labelledby="selected-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="selected-h" data-copy="research.list.order">Selected papers</h2>
+      </div>
+      <div class="block" id="clinical-ai">
+        <div class="block-head">
+          <h3 class="group-head" data-copy="research.list.order">Clinical AI and prediction models</h3>
+        </div>
+        <ol class="rows rows--compact">
+          <li class="paper" data-copy="research.list.order">
+            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.</p>
+            <p class="paper-cite"><strong>Shah N</strong>, Farhat A, Tweed J, et al. <span class="paper-title">Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation.</span> <cite>Journal of Clinical Medicine</cite>, 2020. First author.</p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/32842683/">PMID 32842683</a> <a class="doi" href="https://doi.org/10.3390/jcm9092718">DOI 10.3390/jcm9092718</a></p>
+          </li>
+          <li class="paper" data-copy="research.list.order">
+            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>Published ECMO mortality scores discriminated poorly in a cohort of 1,147 patients with <span class="nw">COVID-19</span>.</p>
+            <p class="paper-cite"><strong>Shah N</strong>, Xue B, Xu Z, et al. <span class="paper-title">Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international <span class="nw">COVID-19</span> cohort.</span> <cite>Artificial Organs</cite>, 2023. First author.</p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/37032544/">PMID 37032544</a> <a class="doi" href="https://doi.org/10.1111/aor.14542">DOI 10.1111/aor.14542</a></p>
+          </li>
+          <li class="paper" data-copy="research.list.order">
+            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review><span class="nw">Neuro-SPARK</span>, a <span class="nw">registry-based</span> risk score for neurologic injury on ECMO, had moderate discrimination (AUROC 0.63 and 0.64) and good calibration by Brier score.</p>
+            <p class="paper-cite"><strong>Shah N</strong>, Mathur S, Shanmugham P, et al. <span class="paper-title">Neurologic Statistical Prognostication and Risk Assessment for Kids on Extracorporeal Membrane Oxygenation-Neuro SPARK.</span> <cite>ASAIO Journal</cite>, 2024. First author.</p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/38557687/">PMID 38557687</a> <a class="doi" href="https://doi.org/10.1097/MAT.0000000000002106">DOI 10.1097/MAT.0000000000002106</a></p>
+          </li>
+          <li class="paper" data-copy="research.list.order">
+            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>ForecastECMO predicted which ICU patients with <span class="nw">COVID-19</span> would receive ECMO up to 48 hours ahead.</p>
+            <p class="paper-cite">Xue B, <strong>Shah N</strong>, Yang H, et al. <span class="paper-title">Multi-horizon predictive models for guiding extracorporeal resource allocation in critically ill <span class="nw">COVID-19</span> patients.</span> <cite>Journal of the American Medical Informatics Association</cite>, 2023. <span class="nw">Co-author</span>.</p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/36575995/">PMID 36575995</a> <a class="doi" href="https://doi.org/10.1093/jamia/ocac256">DOI 10.1093/jamia/ocac256</a></p>
+          </li>
+          <li class="paper" data-copy="research.list.order">
+            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review><span class="nw">PreEMPT-ECMO</span>, a <span class="nw">deep-learning</span> model, predicted ECMO use up to 96 hours ahead in 101,400 patients with <span class="nw">COVID-19</span> and beat standard <span class="nw">machine-learning</span> models.</p>
+            <p class="paper-cite">Zhu D, Xue B, <strong>Shah N</strong>, et al. <span class="paper-title"><span class="nw">Multi-modal</span> prediction of extracorporeal support—a resource intensive therapy, utilizing a large national database.</span> <cite>JAMIA Open</cite>, 2025. <span class="nw">Co-author</span>.</p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/39764170/">PMID 39764170</a> <a class="doi" href="https://doi.org/10.1093/jamiaopen/ooae158">DOI 10.1093/jamiaopen/ooae158</a></p>
+          </li>
+          <li class="paper" data-copy="research.list.order">
+            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>Across 186,540 admissions of critically ill children, a <span class="nw">kidney-injury</span> risk model discriminated poorly after recalibration (AUROC 0.65 to 0.78) and better once new features were added (AUROC 0.80 to 0.88).</p>
+            <p class="paper-cite">Dziorny AC, Drury S, Clark A, …, <strong>Shah N</strong>, et al. <span class="paper-title">External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data.</span> <cite>Critical Care Explorations</cite>, 2026. <span class="nw">Co-author</span>.</p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/42183744/">PMID 42183744</a> <a class="doi" href="https://doi.org/10.1097/CCE.0000000000001425">DOI 10.1097/CCE.0000000000001425</a></p>
+          </li>
+          <li class="paper" data-copy="research.list.order">
+            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>A review of machine learning and AI methods in pediatric critical care, their uses and their limits at the bedside.</p>
+            <p class="paper-cite"><strong>Shah N</strong>, Arshad A, Mazer MB, et al. <span class="paper-title">The use of machine learning and artificial intelligence within pediatric critical care.</span> <cite>Pediatric Research</cite>, 2023. First author.</p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/36376506/">PMID 36376506</a> <a class="doi" href="https://doi.org/10.1038/s41390-022-02380-6">DOI 10.1038/s41390-022-02380-6</a></p>
+          </li>
+        </ol>
+        <a class="more" href="/ai/">How I use these findings to evaluate AI</a>
+      </div>
+      <div class="block" id="registries">
+        <div class="block-head">
+          <h3 class="group-head" data-copy="research.list.order">Big data: registries and <span class="nw">high-frequency</span> monitoring</h3>
+        </div>
       <figure class="scale" aria-labelledby="scale-cap">
-        <figcaption id="scale-cap">Cohort sizes in the selected papers below, on a log scale</figcaption>
+        <figcaption id="scale-cap">How many patients each study included. Each step on the scale is ten times the last.</figcaption>
         <ol>
           <li><span class="scale-label"><b>186,540</b> ICU admissions</span><span class="scale-track" aria-hidden="true"><span class="scale-dot" style="--v: 85.415"></span></span></li>
           <li><span class="scale-label"><b>101,400</b> patients with <span class="nw">COVID-19</span></span><span class="scale-track" aria-hidden="true"><span class="scale-dot" style="--v: 80.121"></span></span></li>
@@ -1125,71 +1217,16 @@
         </ol>
         <div class="scale-axis" aria-hidden="true"><span></span><span class="scale-ticks"><span style="--x: 0.0%">10</span><span style="--x: 20.0%">100</span><span style="--x: 40.0%">1,000</span><span style="--x: 60.0%">10,000</span><span style="--x: 80.0%">100,000</span><span style="--x: 100.0%">1,000,000</span></span></div>
       </figure>
-      <p class="intro" data-copy="research.summary" data-review>With colleagues in computer science and informatics, I have built and tested machine-learning models that predict brain injury in children on ECMO and ECMO use in patients with <span class="nw">COVID-19</span>, and found that published ECMO mortality scores discriminated poorly in a new population. The data behind this work include the ELSO Registry, multicenter pediatric ICU datasets and <span class="nw">5-second</span> bedside monitoring, which shows what charted data miss. Published physiology studies cover early drops in blood carbon dioxide and high oxygen levels on veno-arterial ECMO; work under way covers driving pressure (the pressure that stretches the lung with each breath) and bedside lung imaging with electrical impedance tomography.</p>
-    </div>
-  </section>
-
-  <section class="section panel" id="selected" aria-labelledby="selected-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="selected-h" data-copy="research.list.order">Selected papers</h2>
-      </div>
-      <div class="block">
-        <div class="block-head">
-          <h3 class="group-head" data-copy="research.list.order">Clinical AI and prediction models</h3>
-        </div>
-        <ol class="rows">
-          <li class="paper" data-copy="research.list.order">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.</p>
-            <p class="paper-cite"><strong>Shah N</strong>, Farhat A, Tweed J, et al. <span class="paper-title">Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation.</span> <cite>Journal of Clinical Medicine</cite>, 2020. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/32842683/">PMID 32842683</a>; <a class="doi" href="https://doi.org/10.3390/jcm9092718">DOI 10.3390/jcm9092718</a></p>
-          </li>
-          <li class="paper" data-copy="research.list.order">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>Published ECMO mortality scores discriminated poorly in 1,147 patients with <span class="nw">COVID-19</span>.</p>
-            <p class="paper-cite"><strong>Shah N</strong>, Xue B, Xu Z, et al. <span class="paper-title">Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international <span class="nw">COVID-19</span> cohort.</span> <cite>Artificial Organs</cite>, 2023. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/37032544/">PMID 37032544</a>; <a class="doi" href="https://doi.org/10.1111/aor.14542">DOI 10.1111/aor.14542</a></p>
-          </li>
-          <li class="paper" data-copy="research.list.order">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review><span class="nw">Neuro-SPARK</span>, a <span class="nw">registry-based</span> risk score for neurologic injury on ECMO, had moderate discrimination and good calibration.</p>
-            <p class="paper-cite"><strong>Shah N</strong>, Mathur S, Shanmugham P, et al. <span class="paper-title">Neurologic Statistical Prognostication and Risk Assessment for Kids on Extracorporeal Membrane Oxygenation-Neuro SPARK.</span> <cite>ASAIO Journal</cite>, 2024. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/38557687/">PMID 38557687</a>; <a class="doi" href="https://doi.org/10.1097/MAT.0000000000002106">DOI 10.1097/MAT.0000000000002106</a></p>
-          </li>
-          <li class="paper" data-copy="research.list.order">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>ForecastECMO predicted which ICU patients with <span class="nw">COVID-19</span> would receive ECMO up to 48 hours ahead.</p>
-            <p class="paper-cite">Xue B, <strong>Shah N</strong>, Yang H, et al. <span class="paper-title">Multi-horizon predictive models for guiding extracorporeal resource allocation in critically ill <span class="nw">COVID-19</span> patients.</span> <cite>Journal of the American Medical Informatics Association</cite>, 2023. <span class="nw">Co-author</span>.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/36575995/">PMID 36575995</a>; <a class="doi" href="https://doi.org/10.1093/jamia/ocac256">DOI 10.1093/jamia/ocac256</a></p>
-          </li>
-          <li class="paper" data-copy="research.list.order">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review><span class="nw">PreEMPT-ECMO</span>, a <span class="nw">deep-learning</span> model, predicted ECMO use up to 96 hours ahead in 101,400 patients with <span class="nw">COVID-19</span> and beat standard <span class="nw">machine-learning</span> models.</p>
-            <p class="paper-cite">Zhu D, Xue B, <strong>Shah N</strong>, et al. <span class="paper-title"><span class="nw">Multi-modal</span> prediction of extracorporeal support—a resource intensive therapy, utilizing a large national database.</span> <cite>JAMIA Open</cite>, 2025. <span class="nw">Co-author</span>.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/39764170/">PMID 39764170</a>; <a class="doi" href="https://doi.org/10.1093/jamiaopen/ooae158">DOI 10.1093/jamiaopen/ooae158</a></p>
-          </li>
-          <li class="paper" data-copy="research.list.order">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>Across 186,540 admissions of critically ill children, a <span class="nw">kidney-injury</span> risk model discriminated poorly after recalibration (AUROC 0.65 to 0.78) and better once new features were added (AUROC 0.80 to 0.88).</p>
-            <p class="paper-cite">Dziorny AC, Drury S, Clark A, …, <strong>Shah N</strong>, et al. <span class="paper-title">External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data.</span> <cite>Critical Care Explorations</cite>, 2026. <span class="nw">Co-author</span>.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/42183744/">PMID 42183744</a>; <a class="doi" href="https://doi.org/10.1097/CCE.0000000000001425">DOI 10.1097/CCE.0000000000001425</a></p>
-          </li>
-          <li class="paper" data-copy="research.list.order">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>A review of machine learning and AI methods in pediatric critical care, their uses and their limits at the bedside.</p>
-            <p class="paper-cite"><strong>Shah N</strong>, Arshad A, Mazer MB, et al. <span class="paper-title">The use of machine learning and artificial intelligence within pediatric critical care.</span> <cite>Pediatric Research</cite>, 2023. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/36376506/">PMID 36376506</a>; <a class="doi" href="https://doi.org/10.1038/s41390-022-02380-6">DOI 10.1038/s41390-022-02380-6</a></p>
-          </li>
-        </ol>
-      </div>
-      <div class="block">
-        <div class="block-head">
-          <h3 class="group-head" data-copy="research.list.order">Big data: registries and <span class="nw">high-frequency</span> monitoring</h3>
-        </div>
-        <ol class="rows">
+        <ol class="rows rows--compact">
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review><span class="nw">Chart-interval</span> blood pressure <span class="nw">under-counts</span> brief <span class="nw">low-pressure</span> events in children on ECMO, which may limit the accuracy of <span class="nw">decision-support</span> tools and <span class="nw">machine-learning</span> models.</p>
             <p class="paper-cite"><strong>Shah N</strong>, Sanford E, Busch DR, et al. <span class="paper-title">EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO.</span> <cite>Information (Basel)</cite>, 2026. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/42039933/">PMID 42039933</a>; <a class="doi" href="https://doi.org/10.3390/info17020135">DOI 10.3390/info17020135</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/42039933/">PMID 42039933</a> <a class="doi" href="https://doi.org/10.3390/info17020135">DOI 10.3390/info17020135</a></p>
           </li>
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="research.list.order" data-review>In 7,270 children on ECMO, a PaCO<sub>2</sub> drop of more than 30% soon after starting was independently linked to neurologic complications (OR 1.25).</p>
             <p class="paper-cite"><strong>Shah N</strong>, Li X, Shanmugham P, et al. <span class="paper-title">Early Changes in Arterial Partial Pressure of Carbon Dioxide and Blood Pressure After Starting Extracorporeal Membrane Oxygenation in Children: Extracorporeal Life Support Organization Database Study of Neurologic Complications.</span> <cite>Pediatric Critical Care Medicine</cite>, 2023. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/36877009/">PMID 36877009</a>; <a class="doi" href="https://doi.org/10.1097/PCC.0000000000003216">DOI 10.1097/PCC.0000000000003216</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/36877009/">PMID 36877009</a> <a class="doi" href="https://doi.org/10.1097/PCC.0000000000003216">DOI 10.1097/PCC.0000000000003216</a></p>
           </li>
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="research.list.order" data-review>In 12,753 children on <span class="nw">V-A</span> ECMO, exposure to PaO<sub>2</sub> above 250 mmHg was associated with more neurologic complications (aOR 1.30), severe injury (aOR 1.28) and mortality (aOR 1.59).</p>
@@ -1199,29 +1236,29 @@
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="research.list.order" data-review>In 72 children on ECMO, total time with impaired cerebral autoregulation was not linked to brain injury, but impaired autoregulation was most common before ECMO and low blood pressure during those periods was associated with injury.</p>
             <p class="paper-cite">Sanford EL, Busch DR, <strong>Shah N</strong>, et al. <span class="paper-title">Impaired Cerebral Autoregulation in Pediatric Patients with ECMO: A Retrospective Analysis of ECMO Time Periods and Association with Neurologic Injury.</span> <cite>Neurocritical Care</cite>, 2026. <span class="nw">Co-author</span>.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/42151721/">PMID 42151721</a>; <a class="doi" href="https://doi.org/10.1007/s12028-026-02531-1">DOI 10.1007/s12028-026-02531-1</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/42151721/">PMID 42151721</a> <a class="doi" href="https://doi.org/10.1007/s12028-026-02531-1">DOI 10.1007/s12028-026-02531-1</a></p>
           </li>
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>A systematic review of 257 studies and a modified Delphi process produced 24 principles for sharing and harmonizing critical care data.</p>
             <p class="paper-cite">Armaignac DL, Heavner SF, Rausen M, …, <strong>Shah N</strong>, et al. <span class="paper-title">Guiding Principles for Data Sharing and Harmonization: Results of a Systematic Review and Modified Delphi From the Society of Critical Care Medicine Data Science Campaign.</span> <cite>Critical Care Medicine</cite>, 2025. <span class="nw">Co-author</span>.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/39982146/">PMID 39982146</a>; <a class="doi" href="https://doi.org/10.1097/CCM.0000000000006578">DOI 10.1097/CCM.0000000000006578</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/39982146/">PMID 39982146</a> <a class="doi" href="https://doi.org/10.1097/CCM.0000000000006578">DOI 10.1097/CCM.0000000000006578</a></p>
           </li>
         </ol>
       </div>
-      <div class="block">
+      <div class="block" id="physiology">
         <div class="block-head">
           <h3 class="group-head" data-copy="research.list.order">ECMO and lung physiology</h3>
         </div>
-        <ol class="rows">
+        <ol class="rows rows--compact">
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="research.list.order" data-review>A review arguing that swings in pulmonary blood flow and pressure during mechanical ventilation injure the lung’s small vessels, so <span class="nw">heart-lung</span> targets may help prevent <span class="nw">ventilator-induced</span> injury.</p>
             <p class="paper-cite"><strong>Shah N</strong>, Katira BH. <span class="paper-title">Role of cardiopulmonary interactions in development of ventilator-induced lung injury—Experimental evidence and clinical Implications.</span> <cite>Frontiers in Physiology</cite>, 2023. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/37534365/">PMID 37534365</a>; <a class="doi" href="https://doi.org/10.3389/fphys.2023.1228476">DOI 10.3389/fphys.2023.1228476</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/37534365/">PMID 37534365</a> <a class="doi" href="https://doi.org/10.3389/fphys.2023.1228476">DOI 10.3389/fphys.2023.1228476</a></p>
           </li>
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="research.list.order" data-review>A review finding that most ECMO prognostic scores rely on registry data and predict mortality, leaving a gap in tools that guide timing of cannulation.</p>
             <p class="paper-cite"><strong>Shah N</strong>, Said AS. <span class="paper-title">Extracorporeal Support Prognostication—Time to Move the Goal Posts?</span> <cite>Membranes</cite>, 2021. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/34357187/">PMID 34357187</a>; <a class="doi" href="https://doi.org/10.3390/membranes11070537">DOI 10.3390/membranes11070537</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/34357187/">PMID 34357187</a> <a class="doi" href="https://doi.org/10.3390/membranes11070537">DOI 10.3390/membranes11070537</a></p>
           </li>
         </ol>
       </div>
@@ -1234,26 +1271,26 @@
         <div class="block-head">
           <h2 data-copy="research.list.order">Other <span class="nw">peer-reviewed</span> papers</h2>
         </div>
-        <ol class="rows">
+        <ol class="rows rows--compact">
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="research.list.order" data-review>Among 14 children with <span class="nw">vasopressor-resistant</span> shock, 10 (71%) responded to angiotensin II with a lower vasoactive score or higher blood pressure; one had peripheral ischemia.</p>
             <p class="paper-cite">Dotolo N, Luecke C, Liviskie CJ, …, <strong>Shah N</strong>, et al. <span class="paper-title">Continuous Hemodynamic Response to Angiotensin II in Critically Ill Pediatric Patients: A Single Center Cohort Study.</span> <cite>Journal of Pediatric Pharmacology and Therapeutics</cite>, 2025. <span class="nw">Co-author</span>.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/41112332/">PMID 41112332</a>; <a class="doi" href="https://doi.org/10.5863/JPPT-24-00121">DOI 10.5863/JPPT-24-00121</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/41112332/">PMID 41112332</a> <a class="doi" href="https://doi.org/10.5863/JPPT-24-00121">DOI 10.5863/JPPT-24-00121</a></p>
           </li>
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="research.list.order" data-review>In a <span class="nw">41-child</span> US case series, <span class="nw">influenza-associated</span> necrotizing encephalopathy was often fatal (27% died, mostly from herniation) and left 63% of <span class="nw">90-day</span> survivors with at least moderate disability.</p>
             <p class="paper-cite">Silverman A, Walsh R, Santoro JD, …, <strong>Shah N</strong>, et al. <span class="paper-title">Influenza-Associated Acute Necrotizing Encephalopathy in US Children.</span> <cite>JAMA</cite>, 2025. <span class="nw">Co-author</span>.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/40736730/">PMID 40736730</a>; <a class="doi" href="https://doi.org/10.1001/jama.2025.11534">DOI 10.1001/jama.2025.11534</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/40736730/">PMID 40736730</a> <a class="doi" href="https://doi.org/10.1001/jama.2025.11534">DOI 10.1001/jama.2025.11534</a></p>
           </li>
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="research.list.order" data-review>A <span class="nw">Euro-ELSO</span> <span class="nw">working-group</span> review that lists modifiable factors in the first 24 hours of pediatric ECMO that may affect brain injury and are candidates for interventional trials.</p>
             <p class="paper-cite">Joram N, Thiagarajan RR, Bembea M, …, <strong>Shah N</strong>, et al. <span class="paper-title">Can we reduce the risk of neurological injury in critically ill children on initiation of ECLS? A narrative review of potential modifiable factors.</span> <cite>Perfusion</cite>, 2025. <span class="nw">Co-author</span>.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/40263906/">PMID 40263906</a>; <a class="doi" href="https://doi.org/10.1177/02676591251329555">DOI 10.1177/02676591251329555</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/40263906/">PMID 40263906</a> <a class="doi" href="https://doi.org/10.1177/02676591251329555">DOI 10.1177/02676591251329555</a></p>
           </li>
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="research.list.order" data-review>Across 149 children with cancer or <span class="nw">stem-cell</span> transplant on ECMO at 16 centers, <span class="nw">52-64</span>% survived to decannulation but only <span class="nw">36-42</span>% survived to hospital discharge; CPR before ECMO was linked to higher mortality.</p>
             <p class="paper-cite">Mowrer MC, Lima L, Nair R, …, <strong>Shah N</strong>, et al. <span class="paper-title">Pediatric Hematology and Oncology Patients on Extracorporeal Membrane Oxygenation: Outcomes in a Multicenter, Retrospective Cohort, <span class="nw">2009-2021</span>.</span> <cite>Pediatric Critical Care Medicine</cite>, 2024. <span class="nw">Co-author</span>.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/39028213/">PMID 39028213</a>; <a class="doi" href="https://doi.org/10.1097/PCC.0000000000003584">DOI 10.1097/PCC.0000000000003584</a></p>
+            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/39028213/">PMID 39028213</a> <a class="doi" href="https://doi.org/10.1097/PCC.0000000000003584">DOI 10.1097/PCC.0000000000003584</a></p>
           </li>
         </ol>
       </div>
@@ -1261,7 +1298,7 @@
         <div class="block-head">
           <h2 data-copy="research.list.order">Conference papers</h2>
         </div>
-        <ol class="rows">
+        <ol class="rows rows--compact">
           <li class="paper" data-copy="research.list.order">
             <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>A large language model helped build a causal network of factors in pediatric ECMO.</p>
             <p class="paper-cite">Mathur S, Singh R, Skinner M, …, <strong>Shah N</strong>, et al. <span class="paper-title"><span class="nw">LLM-Guided</span> Causal Bayesian Network Construction for Pediatric Patients on ECMO.</span> <cite>AIME 2025, Lecture Notes in Computer Science</cite>, 2025. <span class="nw">Co-author</span>.</p>
@@ -1302,6 +1339,16 @@
       </div>
     </div>
   </section>
+
+  <section class="close" id="inquiry" aria-labelledby="cta-h">
+    <div class="wrap close-grid">
+      <h2 id="cta-h" data-copy="home.inquiry.heading">Ask about a study, a model or a talk</h2>
+      <div>
+        <p data-copy="ai.cta">Say what you are working on and what you need. Do not send patient information.</p>
+        <a class="go" href="/contact/" data-copy="ai.cta">Send an inquiry</a>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site-foot" data-chrome>
@@ -1312,9 +1359,10 @@
         <ul class="foot-links" data-copy="global.nav">
           <li><a href="/" data-nav="/">Home</a></li>
           <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
           <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
           <li><a href="/research/" data-nav="/research/" aria-current="page">Research</a></li>
-          <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
           <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
           
           <li><a href="/about/" data-nav="/about/">About</a></li>

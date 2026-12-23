@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en" data-palette="olive" data-photo="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peer-to-Peer Overturn Rate Dashboard | Neel Shah, MD, MSc</title>
+  <meta name="description" content="How a children’s hospital can calculate its peer-to-peer overturn rate, with a working chart on invented data and the counting rules behind my dashboard.">
+  <link rel="canonical" href="https://neelshahmd.com/um-tools/peer-to-peer-dashboard/">
+  <link rel="alternate" type="text/markdown" href="https://neelshahmd.com/um-tools/peer-to-peer-dashboard/index.md">
+  <meta name="author" content="Neel Shah, MD, MSc">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Peer-to-Peer Overturn Rate Dashboard | Neel Shah, MD, MSc">
+  <meta property="og:description" content="How a children’s hospital can calculate its peer-to-peer overturn rate, with a working chart on invented data and the counting rules behind my dashboard.">
+  <meta property="og:url" content="https://neelshahmd.com/um-tools/peer-to-peer-dashboard/">
+  <meta property="og:image" content="https://neelshahmd.com/assets/og/og-olive-studio-tool.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Neel Shah, MD, MSc: name card with headshot.">
+  <meta property="og:site_name" content="Neel Shah, MD, MSc">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/um-tools.css">
+  <script src="/assets/site.js" defer></script>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+      .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://neelshahmd.com/um-tools/peer-to-peer-dashboard/#page",
+      "url": "https://neelshahmd.com/um-tools/peer-to-peer-dashboard/",
+      "name": "How to count a peer-to-peer overturn rate",
+      "description": "How a children’s hospital can calculate its peer-to-peer overturn rate, with a working chart on invented data and the counting rules behind my dashboard.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-23T00:42:38-06:00",
+      "isPartOf": {
+        "@id": "https://neelshahmd.com/#website"
+      },
+      "author": {
+        "@id": "https://neelshahmd.com/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://neelshahmd.com/um-tools/peer-to-peer-dashboard/#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://neelshahmd.com/um-tools/peer-to-peer-dashboard/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://neelshahmd.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "UM tools",
+          "item": "https://neelshahmd.com/um-tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Peer-to-peer dashboard",
+          "item": "https://neelshahmd.com/um-tools/peer-to-peer-dashboard/"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://www.doximity.com/pub/neel-shah-md-8cd98ac5",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-chrome>
+  <div class="head-row">
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
+    <nav class="keynav" aria-label="Primary">
+      <ul data-copy="global.nav">
+        <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/" aria-current="page">UM tools</a></li>
+        <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+        <li><a href="/research/" data-nav="/research/">Research</a></li>
+        <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
+      <div class="morph" data-morph>
+        <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
+        <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
+        <div class="morph-panel" id="morph-panel" hidden>
+          <span class="morph-bg" aria-hidden="true"></span>
+          <div class="morph-body">
+            <nav aria-label="All pages">
+              <ul class="morph-pages" data-copy="global.nav">
+                <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/" aria-current="page">UM tools</a></li>
+                <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+                <li><a href="/research/" data-nav="/research/">Research</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+                <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+                
+                <li><a href="/about/" data-nav="/about/">About</a></li>
+                <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+              </ul>
+            </nav>
+            <p class="morph-label" id="morph-profiles">Profiles</p>
+            <ul class="morph-profiles" aria-labelledby="morph-profiles" data-copy="global.sameAs">
+              <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+              <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+              <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="morph-scrim" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <section class="page-hero um-hero" aria-labelledby="p2p-h">
+    <div class="wrap">
+      <h1 class="page-title" id="p2p-h">How to count a <span class="nw">peer-to-peer</span> overturn rate</h1>
+      <p class="intro">Divide the calls that were overturned by the calls that were decided. Leave out calls that never took place, and report them beside the rate. Then say whether a partial overturn counts. A <span class="nw">peer-to-peer</span> is a call in which a hospital physician asks a health plan’s medical director to change a denial.<sup class="cite"><a href="#src-1">1</a></sup></p>
+    </div>
+  </section>
+
+  <section class="section panel" id="demo" aria-labelledby="demo-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="demo-h">The same calls give four different rates</h2>
+        <p class="lede">Each square below is one invented denial, meaning a stay that a <span class="nw">made-up</span> health plan refused to pay as billed. The calls never change. Only the counting rule does.</p>
+      </div>
+      <div class="um-story" data-pinned>
+        <ol class="um-captions">
+          <li class="is-here" data-den="all" data-partial="0">
+            <h3>Count every denial</h3>
+            <p class="um-rate" data-no-md>Invented data: 11 of 63, 17%</p>
+            <p>This is the share of all denials that a call reversed. It includes denials nobody asked to discuss.</p>
+          </li>
+          <li data-den="requested" data-partial="0">
+            <h3>Count the calls requested</h3>
+            <p class="um-rate" data-no-md>Invented data: 11 of 53, 21%</p>
+            <p>Leave out the 10 denials for which nobody requested a call. No outcome changed, but the rate rises.</p>
+          </li>
+          <li data-den="decided" data-partial="0">
+            <h3>Count the calls decided</h3>
+            <p class="um-rate" data-no-md>Invented data: 11 of 41, 27%</p>
+            <p>Leave out the 12 calls that were requested but never completed. The rate rises again, and still no outcome has changed.</p>
+          </li>
+          <li data-den="decided" data-partial="1">
+            <h3>Add the partial overturns</h3>
+            <p class="um-rate" data-no-md>Invented data: 14 of 41, 34%</p>
+            <p>Some calls win part of the request, such as payment as an observation stay instead of an inpatient stay. Counting those raises the rate, so print the rule next to the number.</p>
+          </li>
+        </ol>
+
+        <figure class="um-demo um-p2p" data-demo data-um-p2p data-den="all" data-partial="0" data-plan="All">
+          <figcaption data-demo-label><b>Invented data.</b> A random number generator gave every plan the same odds.</figcaption>
+          <div class="um-top">
+            <div class="um-controls" data-no-md>
+              <fieldset class="um-seg">
+                <legend>Divide by</legend>
+                <div class="um-opts">
+                  <label><input type="radio" name="um-den" value="all" checked autocomplete="off"><span>All denials</span></label>
+                  <label><input type="radio" name="um-den" value="requested" autocomplete="off"><span>Requested</span></label>
+                  <label><input type="radio" name="um-den" value="decided" autocomplete="off"><span>Decided</span></label>
+                </div>
+              </fieldset>
+              <fieldset class="um-seg">
+                <legend>Show</legend>
+                <div class="um-opts um-opts--plans">
+                  <label><input type="radio" name="um-plan" value="All" checked autocomplete="off"><span>All plans</span></label>
+                  <label><input type="radio" name="um-plan" value="A" aria-label="Plan A" autocomplete="off"><span><i>Plan </i>A</span></label>
+                  <label><input type="radio" name="um-plan" value="B" aria-label="Plan B" autocomplete="off"><span><i>Plan </i>B</span></label>
+                  <label><input type="radio" name="um-plan" value="C" aria-label="Plan C" autocomplete="off"><span><i>Plan </i>C</span></label>
+                  <label><input type="radio" name="um-plan" value="D" aria-label="Plan D" autocomplete="off"><span><i>Plan </i>D</span></label>
+                </div>
+              </fieldset>
+              <label class="um-check"><input type="checkbox" name="um-partial" autocomplete="off"><span>Count partial overturns</span></label>
+            </div>
+            <div class="um-big" aria-hidden="true">
+              <p class="um-num" data-big>17%</p>
+              <p class="um-sub"><span data-big-count>11 of 63</span> <span data-big-what>denials overturned</span></p>
+              <p class="um-inv">Invented data</p>
+            </div>
+          </div>
+          <div class="um-strips" data-build aria-hidden="true">
+<div class="um-strip" data-strip-plan="A"><span class="um-plan">Plan A</span><span class="um-cells" data-grow="x" style="--i:0"><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="p"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="r"></i><i class="r"></i></span><span class="um-read"><b data-pct>15%</b> <span data-count>4 of 26</span></span></div>
+<div class="um-strip" data-strip-plan="B"><span class="um-plan">Plan B</span><span class="um-cells" data-grow="x" style="--i:1"><i class="o"></i><i class="o"></i><i class="p"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="n"></i><i class="n"></i><i class="n"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i><i class="r"></i></span><span class="um-read"><b data-pct>11%</b> <span data-count>2 of 19</span></span></div>
+<div class="um-strip" data-strip-plan="C"><span class="um-plan">Plan C</span><span class="um-cells" data-grow="x" style="--i:2"><i class="o"></i><i class="o"></i><i class="o"></i><i class="p"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="u"></i><i class="n"></i><i class="n"></i><i class="r"></i><i class="r"></i></span><span class="um-read"><b data-pct>25%</b> <span data-count>3 of 12</span></span></div>
+<div class="um-strip" data-strip-plan="D"><span class="um-plan">Plan D</span><span class="um-cells" data-grow="x" style="--i:3"><i class="o"></i><i class="o"></i><i class="u"></i><i class="u"></i><i class="n"></i><i class="r"></i></span><span class="um-read"><b data-pct></b> <span data-count>2 of 6</span></span></div>
+<script type="application/json" data-um-data="p2p">{"min":8,"plans":{"All":{"overturned":11,"partly":3,"upheld":27,"not_completed":12,"never_requested":10},"A":{"overturned":4,"partly":1,"upheld":13,"not_completed":6,"never_requested":2},"B":{"overturned":2,"partly":1,"upheld":8,"not_completed":3,"never_requested":5},"C":{"overturned":3,"partly":1,"upheld":4,"not_completed":2,"never_requested":2},"D":{"overturned":2,"partly":0,"upheld":2,"not_completed":1,"never_requested":1}}}</script>
+          </div>
+          <ul class="um-key" aria-hidden="true">
+<li><i class="o"></i><span><b data-key="overturned">11</b> overturned</span></li>
+<li><i class="p"></i><span><b data-key="partly">3</b> partly overturned</span></li>
+<li><i class="u"></i><span><b data-key="upheld">27</b> upheld</span></li>
+<li><i class="n"></i><span><b data-key="not_completed">12</b> not completed</span></li>
+<li><i class="r"></i><span><b data-key="never_requested">10</b> never requested</span></li>
+          </ul>
+          <p class="um-note" data-no-md data-um-note>The line under a square means it counts as overturned. The band means it is in the total.</p>
+          <p class="visually-hidden" role="status" aria-live="polite" data-no-md data-um-live></p>
+          <noscript><p class="um-note">The controls need JavaScript. The chart shows the first rule; the table below has all four.</p></noscript>
+        </figure>
+      </div>
+
+      <div class="um-tablewrap" data-no-md>
+        <table class="um-table um-table--p2p">
+          <caption>Invented data. Overturned calls under each counting rule. A group with fewer than 8 cases shows a count and no percentage.</caption>
+          <thead><tr><td></td><th scope="col">All denials</th><th scope="col">Requested</th><th scope="col">Decided</th><th scope="col">Decided, partials counted</th></tr></thead>
+          <tbody>
+<tr><th scope="row">All plans</th><td><b>17%</b> <span>11 of 63</span></td><td><b>21%</b> <span>11 of 53</span></td><td><b>27%</b> <span>11 of 41</span></td><td><b>34%</b> <span>14 of 41</span></td></tr>
+<tr><th scope="row">Plan A</th><td><b>15%</b> <span>4 of 26</span></td><td><b>17%</b> <span>4 of 24</span></td><td><b>22%</b> <span>4 of 18</span></td><td><b>28%</b> <span>5 of 18</span></td></tr>
+<tr><th scope="row">Plan B</th><td><b>11%</b> <span>2 of 19</span></td><td><b>14%</b> <span>2 of 14</span></td><td><b>18%</b> <span>2 of 11</span></td><td><b>27%</b> <span>3 of 11</span></td></tr>
+<tr><th scope="row">Plan C</th><td><b>25%</b> <span>3 of 12</span></td><td><b>30%</b> <span>3 of 10</span></td><td><b>38%</b> <span>3 of 8</span></td><td><b>50%</b> <span>4 of 8</span></td></tr>
+<tr><th scope="row">Plan D</th><td><span>2 of 6</span></td><td><span>2 of 5</span></td><td><span>2 of 4</span></td><td><span>2 of 4</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="um-lesson">Every invented plan had the same odds, yet Plan A reads 22% and Plan C reads 38% of decided calls. Chance alone made that gap. Before you raise a pattern with a payer, look at how many decided calls stand behind it.</p>
+    </div>
+  </section>
+
+  <section class="section" id="rates" aria-labelledby="rates-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="rates-h">Three rates to keep apart</h2>
+        <p class="lede">One published guide calls these the pursuit rate, the overturn rate and the effective overturn rate.<sup class="cite"><a href="#src-2">2</a></sup> Naming each one by what it divides by is clearer.</p>
+      </div>
+      <ol class="rows">
+        <li><h3 class="row-lead">Share of denials taken to a call</h3><p class="row-text">Calls made, divided by all denials that could have had one. A low share means denials are going unchallenged.</p></li>
+        <li><h3 class="row-lead">Share of decided calls overturned</h3><p class="row-text">Calls overturned, divided by calls that ended in a decision. This describes the calls themselves. It can look good because only the strongest cases were taken to a call.</p></li>
+        <li><h3 class="row-lead">Share of all denials overturned</h3><p class="row-text">Calls overturned, divided by all denials. This describes the whole program, because a denial nobody challenged counts against it.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section panel" id="rules" aria-labelledby="rules-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="rules-h">How my dashboard handles the hard cases</h2>
+        <p class="lede">I built it in Excel. These rules decide what it prints.</p>
+      </div>
+      <ol class="rows">
+        <li><h3 class="row-lead">Calls that never took place are counted apart</h3><p class="row-text">My dashboard divides by decided calls. It shows the calls that were not completed as their own number.</p></li>
+        <li><h3 class="row-lead">Fewer than 8 decided calls: a count, no percentage</h3><p class="row-text">In the invented data above, Plan D has only 4 decided calls, so the chart shows “2 of 4” and no percentage. With 4 calls, one result moves the rate by 25 points.</p></li>
+        <li><h3 class="row-lead">Length of stay counts midnights, not hours</h3><p class="row-text">A <span class="nw">30-hour</span> stay that starts at 1 a.m. crosses one midnight. One that starts at 8 p.m. crosses two. Medicare’s benchmark for paying an inpatient stay is two midnights.<sup class="cite"><a href="#src-3">3</a></sup> That rule covers Medicare Part A, so for a child, first ask who the payer is.</p></li>
+        <li><h3 class="row-lead">Two reviews of one stay are both kept</h3><p class="row-text">One stay can have more than one real review. The dashboard compares several fields before it calls a row a duplicate.</p></li>
+        <li><h3 class="row-lead">Appeal notes survive the monthly update</h3><p class="row-text">Appeal status sits on its own tab, so pasting a new month of data never overwrites it.</p></li>
+        <li><h3 class="row-lead">A check tab looks for bad data</h3><p class="row-text">A Data Check tab comes with the charts. A review with no date, for example, is flagged.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="use" aria-label="How it is built and what it is for">
+    <div class="wrap">
+      <div class="split">
+        <h2>What it helps a hospital decide</h2>
+        <ul class="ruled-list">
+          <li>Which payer patterns to raise in contract talks</li>
+          <li>Where documentation or the choice of observation or inpatient status needs work</li>
+          <li>Which cases to appeal in writing</li>
+        </ul>
+      </div>
+      <div class="path-row um-after">
+        <h2>One place to paste, no <span class="nw">hand-typed</span> totals</h2>
+        <div class="path-body">
+          <p>A spreadsheet with a separate <span class="nw">hand-kept</span> tab for each payer is hard to keep right. Copies drift apart, and typed totals go out of date. This workbook is designed to take one export in one place, and formulas recalculate every tab, chart and rate.</p>
+          <p>It has no macros, no pivot tables and no links to other files, so it behaves the same on Mac, on Windows and in a browser.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section panel" id="vendors" aria-labelledby="vendors-h">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <h2 id="vendors-h">If you build AI for <span class="nw">peer-to-peer</span> work</h2>
+          <p class="lede split-lede">Settle these points before you quote an overturn rate or train on one. A model trained on the word “overturned” learns whatever counting rule the hospital used.</p>
+        </div>
+        <ul class="ruled-list">
+          <li>Which cases are in the total: all denials, calls requested or calls decided</li>
+          <li>Whether a partial overturn counts as a win</li>
+          <li>How many decided calls stand behind each rate</li>
+          <li>How calls that never took place are reported</li>
+          <li>Who recorded the outcome, and whether anyone checked it</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="next" aria-label="Contact and related pages">
+    <div class="wrap">
+      <div class="path-row">
+        <h2>Inquiries</h2>
+        <div class="path-body">
+          <p>If you want a second look at how your hospital or your product counts <span class="nw">peer-to-peer</span> outcomes, send a short note.</p>
+          <a class="go" href="/contact/">Send an inquiry</a>
+        </div>
+      </div>
+      <div class="path-row">
+        <h2>Related tools</h2>
+        <div class="path-body">
+          <p>A <span class="nw">peer-to-peer</span> rate counts cases. <a href="/um-tools/medicaid-drg-per-diem/">The payment comparison</a> counts what each stay is paid, by the day or by the case. <a href="/um-tools/">All three tools</a> are on one page, with the call scheduler.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sources" aria-labelledby="sources-h">
+    <div class="wrap split">
+      <h2 id="sources-h">Sources</h2>
+      <ol class="sources">
+        <li id="src-1">Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. <cite>The Hospitalist</cite>; April 1, 2024. <a href="https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/"><span class="nw">the-hospitalist</span>.org</a></li>
+        <li id="src-2"><span class="nw">Peer-to-Peer</span> Reviews for Medical Necessity Appeals: Key Strategies for Revenue Recovery. Brundage Group; February 17, 2025. <a href="https://brundagegroup.com/peer-to-peer-reviews-for-medical-necessity-appeals-key-strategies-for-revenue-recovery/">brundagegroup.com</a></li>
+        <li id="src-3">Fact Sheet: <span class="nw">Two-Midnight</span> Rule. Centers for Medicare &amp; Medicaid Services; March 2026. <a href="https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf">cms.gov</a></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot" data-chrome>
+  <div class="wrap">
+    <p class="foot-id" data-copy="global.descriptor.tool">Neel Shah, MD, MSc, pediatric intensivist, physician advisor and clinical AI researcher</p>
+    <div class="foot-grid">
+      <nav aria-label="Site index" id="site-index">
+        <ul class="foot-links" data-copy="global.nav">
+          <li><a href="/" data-nav="/">Home</a></li>
+          <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/" aria-current="page">UM tools</a></li>
+          <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+          <li><a href="/research/" data-nav="/research/">Research</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+          <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+          
+          <li><a href="/about/" data-nav="/about/">About</a></li>
+          <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="foot-links" data-copy="global.sameAs" aria-label="Profiles">
+        <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+        <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+        
+        <li><a href="https://www.doximity.com/pub/neel-shah-md-8cd98ac5" rel="me">Doximity</a></li>
+        <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+        <li><a href="https://x.com/ShahNeel" rel="me">X</a></li>
+        <li><a href="https://www.wikidata.org/wiki/Q98723788" rel="me">Wikidata</a></li>
+      </ul>
+      <p class="foot-notes"><span data-copy="global.footer.disclosure.tool">Advisory, speaking and <span class="nw">AI-validation</span> work offered on this site is my own and independent of my employers, and they do not endorse it.</span> <span data-copy="global.footer.demos">The utilization tools pages show my own methods with invented data and are for education only. They contain no employer, payer or patient data.</span> <span data-copy="global.footer.no-phi">Do not send patient information through this site.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/um-tools.js" defer></script>
+</body>
+</html>

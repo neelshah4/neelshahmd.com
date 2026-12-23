@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-palette="olive" data-photo="studio">
+<html lang="en" data-palette="olive" data-photo="studio" data-strip>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -24,12 +24,12 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/pages.css">
   <script src="/assets/site.js" defer></script>
   <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
       .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
@@ -57,7 +57,7 @@
       "isPartOf": {
         "@id": "https://neelshahmd.com/#website"
       },
-      "dateModified": "2026-12-07T17:33:59-06:00",
+      "dateModified": "2026-12-22T23:16:11-06:00",
       "mainEntity": {
         "@id": "https://neelshahmd.com/#person"
       }
@@ -205,10 +205,11 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-head" data-chrome>
   <div class="head-row">
-    <a class="wordmark" href="/" data-nav="/">Neel Shah, MD, MSc</a>
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
     <nav class="keynav" aria-label="Primary">
       <ul data-copy="global.nav">
         <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
         <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
         <li><a href="/research/" data-nav="/research/">Research</a></li>
         <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
@@ -217,7 +218,6 @@
     <div class="head-actions">
       <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
       <div class="morph" data-morph>
-        <!-- No JavaScript: the pill is a link to the page index in the footer. site.js swaps in the toggle. -->
         <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
         <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
         <div class="morph-panel" id="morph-panel" hidden>
@@ -226,9 +226,10 @@
             <nav aria-label="All pages">
               <ul class="morph-pages" data-copy="global.nav">
                 <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
                 <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
                 <li><a href="/research/" data-nav="/research/">Research</a></li>
-                <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
                 <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
                 
                 <li><a href="/about/" data-nav="/about/" aria-current="page">About</a></li>
@@ -251,57 +252,77 @@
 </header>
 
 <main id="main">
-  <!-- Opening: the 150-word bio, in third person, reads correctly to answer engines -->
-  <section class="page-hero" aria-labelledby="about-h">
+  <section class="page-hero page-hero--lead" aria-labelledby="about-h">
     <div class="wrap page-hero-grid">
       <div>
         <h1 class="page-title" id="about-h" data-copy="about.h1">About Neel Shah</h1>
-        <p class="bio" data-copy="about.bio.150" data-confirm>Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics in Pediatric Critical Care Medicine at Washington University in St. Louis. He is Lead Physician Advisor at St. Louis Children’s Hospital, where his work covers utilization management, observation versus inpatient status, <span class="nw">peer-to-peer</span> reviews, denials, and coding and clinical documentation integrity. He is board certified in general pediatrics, pediatric critical care medicine and clinical informatics, holds an MSc in biomedical informatics, and is faculty in the WashU AI for Health Institute. His research uses registry and bedside data to study brain injury in children on ECMO and to build and test prediction models, including where they fail. He has built 13 public teaching tools for critical care and four <span class="nw">open-source</span> AI plugins for Claude Code. He serves on ELSO’s Data Scientific Committee, SCCM’s Data Science Committee and ASAIO’s Publications Committee. He is open to advisory, speaking and <span class="nw">AI-validation</span> inquiries.</p>
+        <p class="bio" data-copy="about.bio.50" data-confirm>Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics at Washington University in St. Louis and Lead Physician Advisor at St. Louis Children’s Hospital. Board certified in clinical informatics, he studies brain injury and prediction models in children on ECMO and builds teaching and AI tools.</p>
       </div>
-      <div class="portrait" data-copy="about.headshot"><img class="photo photo-studio" src="/assets/headshot-studio-800.jpg" width="800" height="800" alt="Neel Shah, MD, MSc, in a navy suit, white shirt and navy tie, against a grey background."></div>
+      <div class="portrait" data-copy="about.headshot"><img class="photo photo-studio" src="/assets/headshot-studio-800.jpg" srcset="/assets/headshot-studio-208.jpg 208w, /assets/headshot-studio-416.jpg 416w, /assets/headshot-studio-480.jpg 480w, /assets/headshot-studio-800.jpg 800w" sizes="(max-width: 759px) 104px, 240px" width="800" height="800" alt="Neel Shah, MD, MSc, in a navy suit, white shirt and navy tie, against a grey background."></div>
     </div>
     <div class="wrap hero-foot">
-      <p class="meta">Short bio</p>
-      <p data-copy="about.bio.50" data-confirm>Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics at Washington University in St. Louis and Lead Physician Advisor at St. Louis Children’s Hospital. Board certified in clinical informatics, he studies brain injury and prediction models in children on ECMO and builds teaching and AI tools.</p>
+      <h2 class="bio-h">Full bio</h2>
+      <div class="bio-long" data-copy="about.bio.150" data-confirm>
+        <p>Neel Shah, MD, MSc, is a pediatric intensivist and Associate Professor of Pediatrics in Pediatric Critical Care Medicine at Washington University in St. Louis. He is Lead Physician Advisor at St. Louis Children’s Hospital, where his work covers utilization management, observation versus inpatient status, <span class="nw">peer-to-peer</span> reviews, denials, and coding and clinical documentation integrity. He is board certified in general pediatrics, pediatric critical care medicine and clinical informatics, holds an MSc in biomedical informatics, and is faculty in the WashU AI for Health Institute.</p>
+        <p>His research uses registry and bedside data to study brain injury in children on ECMO and to build and test prediction models, including where they fail.</p>
+        <p>He has built 13 public teaching tools for critical care and four <span class="nw">open-source</span> AI plugins for Claude Code. He serves on ELSO’s Data Scientific Committee, SCCM’s Data Science Committee and ASAIO’s Publications Committee. He is open to advisory, speaking and <span class="nw">AI-validation</span> inquiries.</p>
+      </div>
     </div>
   </section>
 
-  <!-- Credentials -->
+  <nav class="topic-strip" data-topic-strip aria-label="On this page"><ol><li><a href="#credentials">Credentials</a></li><li><a href="#which">Identity and profiles</a></li><li><a href="#disclosures">Disclosures</a></li></ol></nav>
+
   <section class="section panel" id="credentials" aria-labelledby="creds-h">
     <div class="wrap">
       <div class="section-head">
         <h2 id="creds-h" data-copy="about.credentials.heading">Credentials</h2>
       </div>
-      <table class="table table--4" data-copy="about.credentials.table">
-        <thead><tr><th scope="col">Type</th><th scope="col">Credential</th><th scope="col">Body</th><th scope="col" class="t-years">Years</th></tr></thead>
-        <tbody>
-          <tr><td class="t-type">Appointment</td><td class="t-main">Associate Professor of Pediatrics, Pediatric Critical Care Medicine (Clinician Track)</td><td class="t-sub">Washington University in St. Louis</td><td class="t-years">2026 to present</td></tr>
-          <tr><td class="t-type">Appointment</td><td class="t-main">Assistant Professor of Pediatrics, Pediatric Critical Care Medicine (Clinician Track)</td><td class="t-sub">Washington University in St. Louis</td><td class="t-years">2020 to 2026</td></tr>
-          <tr><td class="t-type">Appointment</td><td class="t-main">Lead Physician Advisor</td><td class="t-sub">St. Louis Children’s Hospital</td><td class="t-years">2026 to present</td></tr>
-          <tr><td class="t-type">Appointment</td><td class="t-main">Physician Advisor</td><td class="t-sub">St. Louis Children’s Hospital</td><td class="t-years">2025 to 2026</td></tr>
-          <tr><td class="t-type">Appointment</td><td class="t-main">Faculty, AI for Health Institute, Institute for Informatics</td><td class="t-sub">Washington University in St. Louis</td><td class="t-years">2023 to present</td></tr>
-          <tr><td class="t-type">Board</td><td class="t-main">Clinical Informatics</td><td class="t-sub">American Board of Preventive Medicine</td><td class="t-years">2025</td></tr>
-          <tr><td class="t-type">Board</td><td class="t-main">Pediatric Critical Care Medicine</td><td class="t-sub">American Board of Pediatrics</td><td class="t-years">2020</td></tr>
-          <tr><td class="t-type">Board</td><td class="t-main">General Pediatrics</td><td class="t-sub">American Board of Pediatrics</td><td class="t-years">2017</td></tr>
-          <tr><td class="t-type">Education</td><td class="t-main">MSc, Biomedical Informatics</td><td class="t-sub">Washington University in St. Louis</td><td class="t-years">2025</td></tr>
-          <tr><td class="t-type">Education</td><td class="t-main">Fellowship, Pediatric Critical Care Medicine</td><td class="t-sub">UT Southwestern Medical Center</td><td class="t-years">2017 to 2020</td></tr>
-          <tr><td class="t-type">Education</td><td class="t-main">Residency, Pediatrics</td><td class="t-sub">University at Buffalo</td><td class="t-years">2014 to 2017</td></tr>
-          <tr><td class="t-type">Education</td><td class="t-main">MD</td><td class="t-sub">St. George’s University</td><td class="t-years">2014</td></tr>
-          <tr><td class="t-type">Education</td><td class="t-main">Diploma of Higher Education</td><td class="t-sub">Northumbria University</td><td class="t-years">2010</td></tr>
-          <tr><td class="t-type">Education</td><td class="t-main">BSc (Honours)</td><td class="t-sub">McMaster University</td><td class="t-years">2009</td></tr>
-          <tr><td class="t-type">License</td><td class="t-main">Missouri</td><td class="t-sub">State medical license, active</td><td class="t-years">2019 to present</td></tr>
-          <tr><td class="t-type">Society</td><td class="t-main">Extracorporeal Life Support Organization (ELSO); Data Scientific Committee member</td><td class="t-sub">ELSO</td><td class="t-years">2021 to present; committee 2022 to present</td></tr>
-          <tr><td class="t-type">Society</td><td class="t-main">Society of Critical Care Medicine (SCCM); Data Science Committee member</td><td class="t-sub">SCCM</td><td class="t-years">2023 to present; committee 2025 to present</td></tr>
-          <tr><td class="t-type">Society</td><td class="t-main">Pediatric Acute Lung Injury and Sepsis Investigators (PALISI)</td><td class="t-sub">PALISI</td><td class="t-years">2023 to present</td></tr>
-          <tr><td class="t-type">Committee</td><td class="t-main">Publications Committee member</td><td class="t-sub">ASAIO</td><td class="t-years">2026 to present</td></tr>
-          <tr><td class="t-type">Trial role</td><td class="t-main">Endpoint adjudicator, TITRE trial (NCT05405426)</td><td class="t-sub">Multicenter trial, sponsor Boston Children’s Hospital</td><td class="t-years">2026</td></tr>
-          <tr data-review><td class="t-type">Honor</td><td class="t-main">Presidential Citation (to be presented)</td><td class="t-sub">Society of Critical Care Medicine</td><td class="t-years">2027</td></tr>
-        </tbody>
-      </table>
+      <div class="cred-groups" data-copy="about.credentials.table">
+        <div class="cred-group">
+          <h3>Appointments</h3>
+          <ul class="rows cred-list">
+            <li><span class="when">2026 to now</span> <span><b>Lead Physician Advisor</b> <span class="at">St. Louis Children’s Hospital</span></span></li>
+            <li><span class="when">2026 to now</span> <span><b>Associate Professor of Pediatrics, Pediatric Critical Care Medicine (Clinician Track)</b> <span class="at">Washington University in St. Louis</span></span></li>
+            <li><span class="when">2025 to 2026</span> <span><b>Physician Advisor</b> <span class="at">St. Louis Children’s Hospital</span></span></li>
+            <li><span class="when">2023 to now</span> <span><b>Faculty, AI for Health Institute, Institute for Informatics</b> <span class="at">Washington University in St. Louis</span></span></li>
+            <li><span class="when">2020 to 2026</span> <span><b>Assistant Professor of Pediatrics, Pediatric Critical Care Medicine (Clinician Track)</b> <span class="at">Washington University in St. Louis</span></span></li>
+          </ul>
+        </div>
+        <div class="cred-group">
+          <h3>Education</h3>
+          <ul class="rows cred-list">
+            <li><span class="when">2025</span> <span><b>MSc, Biomedical Informatics</b> <span class="at">Washington University in St. Louis</span></span></li>
+            <li><span class="when">2017 to 2020</span> <span><b>Fellowship, Pediatric Critical Care Medicine</b> <span class="at">UT Southwestern Medical Center</span></span></li>
+            <li><span class="when">2014 to 2017</span> <span><b>Residency, Pediatrics</b> <span class="at">University at Buffalo</span></span></li>
+            <li><span class="when">2014</span> <span><b>MD</b> <span class="at">St. George’s University</span></span></li>
+            <li><span class="when">2010</span> <span><b>Diploma of Higher Education</b> <span class="at">Northumbria University</span></span></li>
+            <li><span class="when">2009</span> <span><b>BSc (Honours)</b> <span class="at">McMaster University</span></span></li>
+          </ul>
+        </div>
+        <div class="cred-group">
+          <h3>Boards and license</h3>
+          <ul class="rows cred-list">
+            <li><span class="when">2025</span> <span><b>Board certified, Clinical Informatics</b> <span class="at">American Board of Preventive Medicine</span></span></li>
+            <li><span class="when">2020</span> <span><b>Board certified, Pediatric Critical Care Medicine</b> <span class="at">American Board of Pediatrics</span></span></li>
+            <li><span class="when">2019 to now</span> <span><b>Missouri medical license</b> <span class="at">Active</span></span></li>
+            <li><span class="when">2017</span> <span><b>Board certified, General Pediatrics</b> <span class="at">American Board of Pediatrics</span></span></li>
+          </ul>
+        </div>
+        <div class="cred-group">
+          <h3>Committees, societies and honors</h3>
+          <ul class="rows cred-list">
+            <li data-review><span class="when">2027</span> <span><b>Presidential Citation (to be presented)</b> <span class="at">Society of Critical Care Medicine</span></span></li>
+            <li><span class="when">2026 to now</span> <span><b>Publications Committee member</b> <span class="at">ASAIO</span></span></li>
+            <li><span class="when">2026</span> <span><b>Endpoint adjudicator, TITRE trial (NCT05405426)</b> <span class="at">Multicenter trial, sponsor Boston Children’s Hospital</span></span></li>
+            <li><span class="when">2025 to now</span> <span><b>Data Science Committee member</b> <span class="at">Society of Critical Care Medicine (SCCM); society member since 2023</span></span></li>
+            <li><span class="when">2023 to now</span> <span><b>Member</b> <span class="at">Pediatric Acute Lung Injury and Sepsis Investigators (PALISI)</span></span></li>
+            <li><span class="when">2022 to now</span> <span><b>Data Scientific Committee member</b> <span class="at">Extracorporeal Life Support Organization (ELSO); society member since 2021</span></span></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
-  <!-- Which Neel Shah, and profiles -->
   <section class="section" id="which" aria-label="Identity and profiles">
     <div class="wrap">
       <div class="path-row">
@@ -327,7 +348,6 @@
     </div>
   </section>
 
-  <!-- Disclosures -->
   <section class="section panel" id="disclosures" aria-labelledby="disc-h">
     <div class="wrap split">
       <h2 id="disc-h" data-copy="about.disclosures.heading">Disclosures</h2>
@@ -336,9 +356,20 @@
         <li>Washington University in St. Louis and St. Louis Children’s Hospital are named on this site only as my employers.</li>
         <li>I hold no outside roles and no equity in <span class="nw">health-AI</span> or utilization-management companies.</li>
         <li>The teaching tools are for education only and are not medical devices.</li>
+        <li>The utilization tools pages show my own methods with invented data. They contain no employer, payer or patient data.</li>
         <li>The AI plugins are open source under the MIT license, and the critical-care consult plugin is decision support for licensed clinicians.</li>
         <li>Nothing on this site is medical advice for a specific patient.</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="close" id="inquiry" aria-labelledby="cta-h">
+    <div class="wrap close-grid">
+      <h2 id="cta-h" data-copy="home.inquiry.heading">Ask about advisory work, AI validation or a talk</h2>
+      <div>
+        <p data-copy="home.inquiry.intro">Tell me who you are, what you run and what you need. Do not send patient information.</p>
+        <a class="go" href="/contact/" data-copy="home.inquiry.intro">Send an inquiry</a>
+      </div>
     </div>
   </section>
 </main>
@@ -351,9 +382,10 @@
         <ul class="foot-links" data-copy="global.nav">
           <li><a href="/" data-nav="/">Home</a></li>
           <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
           <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
           <li><a href="/research/" data-nav="/research/">Research</a></li>
-          <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
           <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
           
           <li><a href="/about/" data-nav="/about/" aria-current="page">About</a></li>

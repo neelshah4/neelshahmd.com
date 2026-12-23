@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Neel Shah, MD, MSc | Pediatric Critical Care and Clinical AI</title>
+  <title>Neel Shah, MD, MSc | Pediatric ICU, Physician Advisor, Clinical AI</title>
   <meta name="description" content="Neel Shah, MD, MSc, is a pediatric intensivist at Washington University in St. Louis, a physician advisor and a board-certified clinical informaticist.">
   <link rel="canonical" href="https://neelshahmd.com/">
   <link rel="alternate" type="text/markdown" href="https://neelshahmd.com/index.md">
   <meta name="author" content="Neel Shah, MD, MSc">
   <meta property="og:type" content="profile">
-  <meta property="og:title" content="Neel Shah, MD, MSc | Pediatric Critical Care and Clinical AI">
+  <meta property="og:title" content="Neel Shah, MD, MSc | Pediatric ICU, Physician Advisor, Clinical AI">
   <meta property="og:description" content="Neel Shah, MD, MSc, is a pediatric intensivist at Washington University in St. Louis, a physician advisor and a board-certified clinical informaticist.">
   <meta property="og:url" content="https://neelshahmd.com/">
   <meta property="og:image" content="https://neelshahmd.com/assets/og/og-olive-studio.png">
@@ -24,12 +24,12 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&display=swap">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/pages.css">
   <script src="/assets/site.js" defer></script>
   <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
       .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
@@ -53,11 +53,11 @@
       "@type": "ProfilePage",
       "@id": "https://neelshahmd.com/#profilepage",
       "url": "https://neelshahmd.com/",
-      "name": "Neel Shah, MD, MSc | Pediatric Critical Care and Clinical AI",
+      "name": "Neel Shah, MD, MSc | Pediatric ICU, Physician Advisor, Clinical AI",
       "isPartOf": {
         "@id": "https://neelshahmd.com/#website"
       },
-      "dateModified": "2026-12-07T17:33:59-06:00",
+      "dateModified": "2026-12-22T23:15:48-06:00",
       "mainEntity": {
         "@id": "https://neelshahmd.com/#person"
       }
@@ -209,6 +209,7 @@
     <nav class="keynav" aria-label="Primary">
       <ul data-copy="global.nav">
         <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
         <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
         <li><a href="/research/" data-nav="/research/">Research</a></li>
         <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
@@ -217,7 +218,6 @@
     <div class="head-actions">
       <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
       <div class="morph" data-morph>
-        <!-- No JavaScript: the pill is a link to the page index in the footer. site.js swaps in the toggle. -->
         <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
         <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
         <div class="morph-panel" id="morph-panel" hidden>
@@ -226,9 +226,10 @@
             <nav aria-label="All pages">
               <ul class="morph-pages" data-copy="global.nav">
                 <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
                 <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
                 <li><a href="/research/" data-nav="/research/">Research</a></li>
-                <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
                 <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
                 
                 <li><a href="/about/" data-nav="/about/">About</a></li>
@@ -251,161 +252,154 @@
 </header>
 
 <main id="main">
-  <!-- 1. Identity -->
-  <section class="hero" aria-labelledby="name">
+  <section class="hero hero--home" aria-labelledby="name">
     <div class="wrap hero-grid">
       <h1 class="name" id="name" data-copy="home.hero.name"><span class="ln"><span class="w">Neel</span> <span class="w">Shah,</span></span> <span class="ln">MD, MSc</span></h1>
-      <div class="portrait"><img class="photo photo-studio" src="/assets/headshot-studio-800.jpg" width="800" height="800" alt="Neel Shah, MD, MSc, in a navy suit, white shirt and navy tie, against a grey background."></div>
+      <div class="portrait"><img class="photo photo-studio" src="/assets/headshot-studio-800.jpg" srcset="/assets/headshot-studio-208.jpg 208w, /assets/headshot-studio-416.jpg 416w, /assets/headshot-studio-480.jpg 480w, /assets/headshot-studio-800.jpg 800w" sizes="(max-width: 759px) 142px, clamp(317px, 39vw, 560px)" width="800" height="800" alt="Neel Shah, MD, MSc, in a navy suit, white shirt and navy tie, against a grey background."></div>
       <p class="descriptor" data-copy="home.hero.descriptor">Pediatric intensivist, physician advisor and clinical AI researcher in St.&nbsp;Louis</p>
-      <div class="hero-foot">
-        <p class="positioning" data-copy="home.hero.positioning">I work at the bedside and in payer review, the two places clinical AI for children has to hold up.</p>
-        <div class="hero-side">
-          <ul class="roles" data-copy="home.hero.roles">
-            <li>Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis</li>
-            <li>Lead Physician Advisor, St. Louis Children’s Hospital</li>
-            <li>Board certified in Clinical Informatics, American Board of Preventive Medicine</li>
-          </ul>
-          <ul class="profile-links" aria-label="Profiles" data-copy="home.hero.profiles">
-            <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
-            <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
-            <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
-          </ul>
+      <div class="hero-offer">
+        <p class="positioning" data-copy="home.hero.positioning">I am open to advising children’s hospitals on patient status, denials and documentation, and to checking health AI against pediatric data and bedside practice.</p>
+        <div class="actions">
+          <a class="go" href="/advisory/" data-copy="home.paths.hospitals.link">Hospital advisory</a>
+          <a class="go" href="/ai/" data-copy="home.paths.ai.link">Clinical AI advisory</a>
         </div>
+      </div>
+      <div class="hero-foot">
+        <ul class="roles roles--row" data-copy="home.hero.roles">
+          <li><b>Associate Professor of Pediatrics</b> Pediatric Critical Care Medicine, Washington University in St. Louis</li>
+          <li><b>Lead Physician Advisor</b> St. Louis Children’s Hospital</li>
+          <li><b>Board certified, Clinical Informatics</b> American Board of Preventive Medicine</li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <!-- 2. Three paths -->
-  <section class="paths" aria-label="Paths">
-    <div class="wrap">
+  <section class="section panel" id="paths" aria-label="Two kinds of advisory work">
+    <div class="wrap pair-paths">
       <article class="path-row" id="hospitals">
         <h2 data-copy="home.paths.hospitals.heading">For children’s hospital leaders</h2>
-        <div class="path-body">
-          <p data-copy="home.paths.hospitals.body">As Lead Physician Advisor at St. Louis Children’s Hospital, I work on utilization management, observation versus inpatient status, <span class="nw">peer-to-peer</span> reviews, denials, and coding and documentation integrity. Outside that role, I am open to advising other children’s hospitals on these questions, including where AI can help.</p>
-          <a class="go" href="/advisory/" data-copy="home.paths.hospitals.link">Hospital advisory</a>
-        </div>
+        <p data-copy="home.paths.hospitals.body">I do this work as Lead Physician Advisor at St. Louis Children’s Hospital. Other children’s hospitals can ask me about:</p>
+        <ul class="ask">
+          <li>Observation or inpatient status</li>
+          <li>Denials, appeals and calls with health plans</li>
+          <li>Documentation that supports coding and payment</li>
+          <li>AI products sold for this work</li>
+        </ul>
+        <a class="more" href="/advisory/">What I would review</a>
       </article>
       <article class="path-row" id="ai">
         <h2 data-copy="home.paths.ai.heading">For <span class="nw">health-AI</span> companies</h2>
-        <div class="path-body">
-          <p data-copy="home.paths.ai.body">I am a pediatric intensivist, board certified in clinical informatics, and my published work tests where clinical prediction models fail. I am open to clinical validation, advisory-board and product-advice work on AI that reaches children’s care.</p>
-          <a class="go" href="/ai/" data-copy="home.paths.ai.link">Clinical AI advisory</a>
-        </div>
-      </article>
-      <article class="path-row" id="tools">
-        <h2 data-copy="home.paths.tools.heading">Open teaching and AI tools</h2>
-        <div class="path-body">
-          <p data-copy="home.paths.tools.body" data-confirm>Thirteen teaching tools for pediatric and adult critical care run as single web pages, with no install or account. Four <span class="nw">open-source</span> AI plugins for Claude Code, installed from one marketplace repository, include two that check the citations and numbers in a draft before it is shared.</p>
-          <a class="go" href="/tools/" data-copy="home.paths.tools.link">See the tools</a>
-        </div>
+        <p data-copy="home.paths.ai.body">My published work tests prediction models in critically ill children and adults and reports where they fail. Companies can ask me about:</p>
+        <ul class="ask">
+          <li>Review of a product’s clinical logic and output</li>
+          <li>Design of a validation study in children</li>
+          <li>AI for documentation or utilization review</li>
+          <li>An advisory-board seat</li>
+        </ul>
+        <a class="more" href="/ai/">How I evaluate a tool</a>
       </article>
     </div>
   </section>
 
-  <!-- 3. Proof -->
-  <section class="section panel" id="credentials" aria-labelledby="creds-h">
+  <section class="section seq--large" id="sequence" aria-labelledby="seq-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="creds-h" data-copy="home.proof.heading">Credentials</h2>
-      </div>
-      <table class="table" data-copy="home.proof.table">
-        <thead><tr><th scope="col">Credential</th><th scope="col">Body</th><th scope="col" class="t-year">Year</th></tr></thead>
-        <tbody>
-          <tr><td class="t-main">Associate Professor of Pediatrics, Pediatric Critical Care Medicine (on faculty since 2020)</td><td class="t-sub">Washington University in St. Louis</td><td class="t-year">2026</td></tr>
-          <tr><td class="t-main">Lead Physician Advisor (Physician Advisor since 2025)</td><td class="t-sub">St. Louis Children’s Hospital</td><td class="t-year">2026</td></tr>
-          <tr><td class="t-main">Faculty, AI for Health Institute</td><td class="t-sub">Washington University in St. Louis</td><td class="t-year">2023</td></tr>
-          <tr><td class="t-main">Board certification, Clinical Informatics</td><td class="t-sub">American Board of Preventive Medicine</td><td class="t-year">2025</td></tr>
-          <tr><td class="t-main">Board certification, Pediatric Critical Care Medicine</td><td class="t-sub">American Board of Pediatrics</td><td class="t-year">2020</td></tr>
-          <tr><td class="t-main">Board certification, General Pediatrics</td><td class="t-sub">American Board of Pediatrics</td><td class="t-year">2017</td></tr>
-          <tr><td class="t-main">MSc, Biomedical Informatics</td><td class="t-sub">Washington University in St. Louis</td><td class="t-year">2025</td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <!-- 4. How AI fits a utilization decision -->
-  <section class="section" id="sequence" aria-labelledby="seq-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="seq-h" data-copy="home.sequence.heading">How AI fits a utilization decision</h2>
-        <p class="lede" data-copy="home.sequence.lede" data-review>A generic sequence for one hospital stay; it describes no specific hospital, health plan or criteria.</p>
+        <h2 class="big-h" id="seq-h" data-copy="home.sequence.heading">How AI fits a utilization decision</h2>
+        <p class="lede" data-copy="home.sequence.lede" data-review>Utilization review asks whether a hospital stay is medically necessary at its level of care. These are the usual steps for one stay, not the rules of any one hospital or health plan.</p>
       </div>
       <ol class="seq-steps">
-        <li class="step" data-copy="home.sequence.step-1" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">The hospital requests approval.</p><p class="step-text">A hospital asks the health plan to approve an admission, a level of care or more days, and sends the clinical record.</p></li>
-        <li class="step" data-copy="home.sequence.step-2" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">A reviewer checks criteria.</p><p class="step-text">A reviewer compares the record with a criteria set such as InterQual or MCG, both of which have pediatric versions.</p></li>
-        <li class="step" data-copy="home.sequence.step-3" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">AI assists the review.</p><p class="step-text">Software can check the record against the posted criteria; its output is a draft for a person to verify.</p></li>
-        <li class="step is-decision" data-copy="home.sequence.step-4" data-review><span class="step-tick" aria-hidden="true"></span><div class="decision" data-mark><p class="step-label">A physician decides.</p><p class="step-text">A physician weighs the record and the criteria and decides whether the child needs this level of care; software should not decide alone.</p></div></li>
-        <li class="step" data-copy="home.sequence.step-5" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">Approval, denial or appeal.</p><p class="step-text">The plan approves or denies; a denial can go to a <span class="nw">peer-to-peer</span> call between physicians or to a written appeal.</p></li>
+        <li class="step" data-copy="home.sequence.step-1" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">The hospital requests approval.</p><p class="step-text">It sends the clinical record and asks the health plan to approve the stay.</p></li>
+        <li class="step" data-copy="home.sequence.step-2" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">A reviewer checks criteria.</p><p class="step-text">The record is compared with a criteria set such as InterQual or MCG. Both have pediatric versions.</p></li>
+        <li class="step" data-copy="home.sequence.step-3" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">AI assists the review.</p><p class="step-text">Software can check the record against the criteria. A person verifies what it drafts.</p></li>
+        <li class="step is-decision" data-copy="home.sequence.step-4" data-review><span class="step-tick" aria-hidden="true"></span><div class="decision" data-mark><p class="step-label">A physician decides.</p><p class="step-text">A physician weighs the record and the criteria and decides whether the child needs this level of care. Software should not decide alone.</p></div></li>
+        <li class="step" data-copy="home.sequence.step-5" data-review><span class="step-tick" aria-hidden="true"></span><p class="step-label">Approval, denial or appeal.</p><p class="step-text">A denial can go to a <span class="nw">peer-to-peer</span> call between physicians or to a written appeal. <a href="/um-tools/peer-to-peer-dashboard/">How to count the calls that reverse a denial</a></p></li>
       </ol>
     </div>
   </section>
 
-  <!-- 5. Selected work -->
-  <section class="section panel" id="work" aria-label="Research">
+  
+  <section class="section panel" id="um-band" data-um-band aria-labelledby="um-band-h">
     <div class="wrap">
-      <div class="block" id="research">
-        <div class="block-head">
-          <h2 data-copy="home.work.papers.heading">Research</h2>
-          <p class="lede-big" data-copy="home.work.papers.lede">Much of my research applies machine learning and large datasets to children on ECMO (machine support for failing lungs or heart).</p>
-        </div>
-        <ol class="rows">
-          <li class="paper" data-copy="home.work.papers">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.</p>
-            <p class="paper-cite"><span class="paper-title">Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation.</span> <cite>Journal of Clinical Medicine</cite>, 2020. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/32842683/">PMID 32842683</a>; <a class="doi" href="https://doi.org/10.3390/jcm9092718">DOI 10.3390/jcm9092718</a></p>
-          </li>
-          <li class="paper" data-copy="home.work.papers">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review><span class="nw">Chart-interval</span> blood pressure <span class="nw">under-counts</span> brief <span class="nw">low-pressure</span> events in children on ECMO, which may limit the accuracy of <span class="nw">decision-support</span> tools and <span class="nw">machine-learning</span> models.</p>
-            <p class="paper-cite"><span class="paper-title">EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO.</span> <cite>Information</cite>, 2026. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/42039933/">PMID 42039933</a>; <a class="doi" href="https://doi.org/10.3390/info17020135">DOI 10.3390/info17020135</a></p>
-          </li>
-          <li class="paper" data-copy="home.work.papers">
-            <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>Published ECMO mortality scores discriminated poorly in 1,147 patients with <span class="nw">COVID-19</span>.</p>
-            <p class="paper-cite"><span class="paper-title">Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international <span class="nw">COVID-19</span> cohort.</span> <cite>Artificial Organs</cite>, 2023. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/37032544/">PMID 37032544</a>; <a class="doi" href="https://doi.org/10.1111/aor.14542">DOI 10.1111/aor.14542</a></p>
-          </li>
-          <li class="paper" data-copy="home.work.papers">
-            <p class="row-lead paper-finding" data-copy="research.list.order" data-review>In 7,270 children on ECMO, a PaCO<sub>2</sub> drop of more than 30% soon after starting was independently linked to neurologic complications (OR 1.25).</p>
-            <p class="paper-cite"><span class="paper-title">Early Changes in Arterial Partial Pressure of Carbon Dioxide and Blood Pressure After Starting Extracorporeal Membrane Oxygenation in Children: Extracorporeal Life Support Organization Database Study of Neurologic Complications.</span> <cite>Pediatric Critical Care Medicine</cite>, 2023. First author.</p>
-            <p class="paper-ids"><a href="https://pubmed.ncbi.nlm.nih.gov/36877009/">PMID 36877009</a>; <a class="doi" href="https://doi.org/10.1097/PCC.0000000000003216">DOI 10.1097/PCC.0000000000003216</a></p>
-          </li>
-        </ol>
+      <div class="section-head">
+        <h2 id="um-band-h">Three tools I built for utilization management</h2>
+        <p class="lede">Each one answers a question a hospital has to settle. You can try all three with invented data.</p>
       </div>
+      <ul class="um3">
+        <li>
+          <figure data-build aria-hidden="true">
+            <svg viewBox="0 0 320 150" focusable="false">
+              <g data-grow="x" style="--i:0"><path class="um-ink" d="M0 14h24v24H0zM30 14h24v24H30zM60 14h24v24H60zM90 14h24v24H90z"/><path class="um-mid" d="M120 14h24v24h-24zM150 14h24v24h-24zM180 14h24v24h-24z"/><path class="um-pale" d="M210 14h24v24h-24zM240 14h24v24h-24z"/></g>
+              <g data-grow="x" style="--i:1"><path class="um-ink" d="M0 58h24v24H0zM30 58h24v24H30z"/><path class="um-mid" d="M60 58h24v24H60zM90 58h24v24H90zM120 58h24v24h-24z"/><path class="um-pale" d="M150 58h24v24h-24z"/></g>
+              <g data-grow="x" style="--i:2"><path class="um-ink" d="M0 102h24v24H0zM30 102h24v24H30zM60 102h24v24H60z"/><path class="um-mid" d="M90 102h24v24H90zM120 102h24v24h-24zM150 102h24v24h-24zM180 102h24v24h-24z"/><path class="um-pale" d="M210 102h24v24h-24zM240 102h24v24h-24zM270 102h24v24h-24z"/></g>
+            </svg>
+          </figure>
+          <div>
+            <h3><a href="/um-tools/peer-to-peer-dashboard/">Which denials did a call reverse?</a></h3>
+            <p>An Excel dashboard counts calls between hospital and <span class="nw">health-plan</span> physicians, and what each one changed.</p>
+          </div>
+        </li>
+        <li>
+          <figure data-build aria-hidden="true">
+            <svg viewBox="0 0 320 150" focusable="false">
+              <path class="um-mid" data-grow="y" style="--i:0" d="M0 128h38v22H0z"/><path class="um-mid" data-grow="y" style="--i:1" d="M46 108h38v42H46z"/><path class="um-mid" data-grow="y" style="--i:2" d="M92 88h38v62H92z"/><path class="um-mid" data-grow="y" style="--i:3" d="M138 68h38v82h-38z"/><path class="um-mid" data-grow="y" style="--i:4" d="M184 48h38v102h-38z"/><path class="um-mid" data-grow="y" style="--i:5" d="M230 28h38v122h-38z"/><path class="um-mid" data-grow="y" style="--i:6" d="M276 8h38v142h-38z"/>
+              <path class="um-ink" data-grow="x" style="--i:7" d="M0 75h320v6H0z"/>
+            </svg>
+          </figure>
+          <div>
+            <h3><a href="/um-tools/medicaid-drg-per-diem/">Daily rate or one payment per stay?</a></h3>
+            <p>An Excel dashboard compares both ways of paying for the same Medicaid stay.</p>
+          </div>
+        </li>
+        <li>
+          <figure data-build aria-hidden="true">
+            <svg viewBox="0 0 320 150" focusable="false">
+              <path class="um-pale" d="M0 14h58v122H0zM65 14h58v122H65zM131 14h58v122h-58zM196 14h58v122h-58zM262 14h58v122h-58z"/>
+              <path class="um-mid" d="M0 40h58v34H0zM65 86h58v24H65zM196 30h58v46h-58zM262 60h58v30h-58z"/>
+              <path class="um-red" data-grow="move" style="--i:1;--from-x:-131px;--from-y:0px" d="M131 48h58v30h-58z"/>
+            </svg>
+          </figure>
+          <div>
+            <h3><a href="/um-tools/#scheduler">Who takes the next call?</a></h3>
+            <p>A shared calendar finds the physician on duty. Built and tested with synthetic data.</p>
+          </div>
+        </li>
+      </ul>
+      <p class="meta um3-note">Invented data in all three drawings. <a href="/um-tools/">See the tools together</a></p>
+    </div>
+  </section>
+  
+
+  <section class="section" id="research" aria-labelledby="research-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="research-h" data-copy="home.work.papers.heading">Research</h2>
+        <p class="lede" data-copy="home.work.papers.lede">Much of it applies machine learning and large datasets to children on ECMO, the machine that takes over for failing lungs or heart.</p>
+      </div>
+      <p class="finding" data-copy="ai.papers.list" data-review>A neural network predicted brain injury on imaging in 174 children on ECMO better than logistic regression or clinician judgment.</p>
+      <p class="cite-line"><span class="paper-title">Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation.</span> <cite>Journal of Clinical Medicine</cite>, 2020. First author. <span class="ids"><a href="https://pubmed.ncbi.nlm.nih.gov/32842683/">PMID 32842683</a></span></p>
+      <ol class="rows finding-list">
+        <li class="paper" data-copy="home.work.papers">
+          <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>Blood pressure charted at routine intervals <span class="nw">under-counts</span> brief <span class="nw">low-pressure</span> events in children on ECMO.</p>
+          <p class="cite-line"><span class="paper-title">EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Implications for Clinical Decision Support and Model Validity in Pediatric ECMO.</span> <cite>Information</cite>, 2026. First author. <span class="ids"><a href="https://pubmed.ncbi.nlm.nih.gov/42039933/">PMID 42039933</a></span></p>
+        </li>
+        <li class="paper" data-copy="home.work.papers">
+          <p class="row-lead paper-finding" data-copy="ai.papers.list" data-review>Published ECMO mortality scores did poorly at telling survivors from <span class="nw">non-survivors</span> in a cohort of 1,147 patients with <span class="nw">COVID-19</span>.</p>
+          <p class="cite-line"><span class="paper-title">Validation of extracorporeal membrane oxygenation mortality prediction and severity of illness scores in an international <span class="nw">COVID-19</span> cohort.</span> <cite>Artificial Organs</cite>, 2023. First author. <span class="ids"><a href="https://pubmed.ncbi.nlm.nih.gov/37032544/">PMID 37032544</a></span></p>
+        </li>
+      </ol>
+      <a class="more" href="/research/">All papers and grants</a>
     </div>
   </section>
 
-  <section class="section" id="work-tools" aria-label="Tools">
-    <div class="wrap">
-      <div class="block" id="selected-tools">
-        <div class="block-head">
-          <h2 data-copy="home.work.tools.heading">Tools</h2>
-        </div>
-        <ol class="rows">
-          <li data-copy="home.work.tools">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/ventilator-fundamentals.html">Ventilator Fundamentals</a></h3>
-            <p class="row-text">Change lung stiffness and airway resistance and watch pressure, flow and volume respond, solved live from the equation of motion.</p>
-          </li>
-          <li data-copy="home.work.tools">
-            <h3 class="row-lead"><a href="https://neelshah4.github.io/neel-clinical-skills/tools/pediatric-aki-risk-tool.html">Pediatric AKI Risk Tool</a></h3>
-            <p class="row-text">Tracks the renal angina index day by day and moves a pretest risk of severe kidney injury to a posttest probability using NGAL and cystatin C.</p>
-          </li>
-          <li data-copy="home.work.tools">
-            <h3 class="row-lead"><a href="https://github.com/neelshah4/claude-citation-verification">Citation verification plugin</a></h3>
-            <p class="row-text">Checks every PMID, DOI, PMC, arXiv and NCT identifier in a draft against live registries and marks any it cannot confirm.</p>
-          </li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <section class="section panel" id="work-talks" aria-label="Speaking">
-    <div class="wrap">
+  <section class="section panel" id="speaking" aria-label="Speaking and teaching">
+    <div class="wrap talk-tool">
       <div class="block" id="talks">
-        <div class="block-head">
-          <h2 data-copy="home.work.talks.heading">Speaking</h2>
-        </div>
+        <h2 data-copy="home.work.talks.heading">Speaking</h2>
         <ol class="rows">
+          <li data-copy="home.work.talks">
+            <h3 class="row-lead">“Gas Exchange and Neurologic Outcomes on ECMO”</h3>
+            <p class="row-text">Pediatric Grand Rounds, West Virginia University, December 2026.</p>
+          </li>
           <li data-copy="home.work.talks">
             <h3 class="row-lead">“Latest AI Tools”</h3>
             <p class="row-text">ELSO 37th Annual Conference, Nashville, September 2026.</p>
@@ -415,64 +409,49 @@
             <p class="row-text">Department of Pediatrics Grand Rounds, Washington University in St. Louis, August 2026.</p>
           </li>
         </ol>
+        <a class="more" href="/speaking/">All talks and courses</a>
+      </div>
+      <div class="block" id="selected-tools">
+        <h2 data-copy="home.work.tools.heading">Teaching tools</h2>
+        <figure class="shot">
+          <picture>
+            <source media="(max-width: 899px)" srcset="/assets/tool-ventilator-phone-780.webp" width="780" height="549">
+            <img src="/assets/tool-ventilator-900.webp" srcset="/assets/tool-ventilator-900.webp 900w, /assets/tool-ventilator-1600.webp 1600w" sizes="(max-width: 1280px) 52vw, 680px" width="1600" height="840" loading="lazy" decoding="async" alt="Ventilator Fundamentals on screen: live traces of pressure and flow that rise and fall with each breath.">
+          </picture>
+          <figcaption>Ventilator Fundamentals, one of 13 critical-care teaching tools that run in a browser with no account.</figcaption>
+        </figure>
+        <a class="more" href="/tools/" data-copy="home.paths.tools.link">See the teaching tools and AI plugins</a>
       </div>
     </div>
   </section>
 
-  <!-- 6. Inquiry -->
-  <section class="section" id="inquiry" aria-labelledby="inq-h">
-    <div class="wrap inquiry-grid">
-      <div class="inquiry-head">
-        <h2 id="inq-h" data-copy="home.inquiry.heading">Inquiries</h2>
-        <p data-copy="home.inquiry.intro">I welcome inquiries about advisory work for children’s hospitals, clinical validation and advisory roles for <span class="nw">health-AI</span> companies, and speaking. Tell me who you are, what you run and what you need.</p>
+  <section class="section" id="credentials" aria-labelledby="creds-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="creds-h" data-copy="home.proof.heading">Credentials</h2>
       </div>
-      <form class="form" id="inquiry-form" action="https://api.web3forms.com/submit" method="POST" data-copy="home.inquiry.form">
-  <input type="hidden" name="access_key" value="23c64e74-f144-4ad1-b4aa-eb4fccacf18a">
-  <input type="hidden" name="redirect" value="https://neelshahmd.com/contact/thanks/">
-  <input type="hidden" name="subject" value="New inquiry from neelshahmd.com">
-  <input type="hidden" name="from_name" value="neelshahmd.com">
-  <input type="checkbox" name="botcheck" class="botcheck" style="display: none;" tabindex="-1" autocomplete="off">
-  <p class="no-phi" data-copy="home.inquiry.form">Do not send patient information.</p>
-  <div class="field pair">
-    <div>
-      <label for="f-name">Name and organization</label>
-      <span class="help" id="h-name">Your name, role and organization.</span>
-      <input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="h-name">
-    </div>
-    <div>
-      <label for="f-email">Email</label>
-      <span class="help" id="h-email">So I can reply.</span>
-      <input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="h-email">
-    </div>
-  </div>
-  <div class="field">
-    <label for="f-run">What you run</label>
-    <span class="help" id="h-run">A hospital program, a product, a research group or a meeting.</span>
-    <input id="f-run" name="what_you_run" type="text" required aria-describedby="h-run">
-  </div>
-  <div class="field">
-    <label for="f-need">What you need checked or advised</label>
-    <span class="help" id="h-need">For example: status or denials questions, a pediatric validation plan, an advisory board seat, a talk.</span>
-    <textarea id="f-need" name="need" rows="3" required aria-describedby="h-need"></textarea>
-  </div>
-  <div class="field">
-    <label for="f-time">Timeline <span class="opt">(optional)</span></label>
-    <span class="help" id="h-time">When you need an answer or a decision.</span>
-    <input id="f-time" name="timeline" type="text" aria-describedby="h-time">
-  </div>
-  <div class="field">
-    <label for="f-msg">Message <span class="opt">(optional)</span></label>
-    <span class="help" id="h-msg">Anything else I should know.</span>
-    <textarea id="f-msg" name="message" rows="5" aria-describedby="h-msg"></textarea>
-  </div>
-  <div class="submit-row">
-    <div class="h-captcha" data-captcha="true" data-theme="dark"></div>
-    <p class="form-msg" id="f-captcha-msg" aria-live="assertive"></p>
-    <button class="go" type="submit">Send inquiry</button>
-  </div>
-</form>
+      <ul class="rows free creds creds--row" data-copy="home.proof.table">
+        <li><span class="cred-year">2025</span> <span class="cred-name">MSc, Biomedical Informatics</span> <span class="cred-body">Washington University in St. Louis</span></li>
+        <li><span class="cred-year">2023</span> <span class="cred-name">Faculty, AI for Health Institute</span> <span class="cred-body">Washington University in St. Louis</span></li>
+        <li><span class="cred-year">2020</span> <span class="cred-name">Board certification, Pediatric Critical Care Medicine</span> <span class="cred-body">American Board of Pediatrics</span></li>
+        <li><span class="cred-year">2017</span> <span class="cred-name">Board certification, General Pediatrics</span> <span class="cred-body">American Board of Pediatrics</span></li>
+      </ul>
+      <a class="more" href="/about/">Full credentials and disclosures</a>
     </div>
   </section>
+
+  
+  <section class="close" id="inquiry" aria-labelledby="inq-h">
+    <div class="wrap close-grid">
+      <h2 id="inq-h" data-copy="home.inquiry.heading">Ask about advisory work, AI validation or a talk</h2>
+      <div>
+        <p data-copy="home.inquiry.intro">Tell me who you are, what you run and what you need. Do not send patient information.</p>
+        <a class="go" href="/contact/">Send an inquiry</a>
+      </div>
+    </div>
+  </section>
+  
+  
 </main>
 
 <footer class="site-foot" data-chrome>
@@ -483,9 +462,10 @@
         <ul class="foot-links" data-copy="global.nav">
           <li><a href="/" data-nav="/" aria-current="page">Home</a></li>
           <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
           <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
           <li><a href="/research/" data-nav="/research/">Research</a></li>
-          <li><a href="/tools/" data-nav="/tools/">Tools</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
           <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
           
           <li><a href="/about/" data-nav="/about/">About</a></li>
@@ -507,6 +487,5 @@
   </div>
 </footer>
 
-<script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>

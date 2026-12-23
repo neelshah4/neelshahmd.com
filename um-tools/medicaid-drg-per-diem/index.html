@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en" data-palette="olive" data-photo="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>APR-DRG vs Per Diem for One Stay | Neel Shah, MD, MSc</title>
+  <meta name="description" content="How to compare an APR-DRG case payment with a daily (per-diem) rate for the same hospital stay, with a working chart in invented units.">
+  <link rel="canonical" href="https://neelshahmd.com/um-tools/medicaid-drg-per-diem/">
+  <link rel="alternate" type="text/markdown" href="https://neelshahmd.com/um-tools/medicaid-drg-per-diem/index.md">
+  <meta name="author" content="Neel Shah, MD, MSc">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="APR-DRG vs Per Diem for One Stay | Neel Shah, MD, MSc">
+  <meta property="og:description" content="How to compare an APR-DRG case payment with a daily (per-diem) rate for the same hospital stay, with a working chart in invented units.">
+  <meta property="og:url" content="https://neelshahmd.com/um-tools/medicaid-drg-per-diem/">
+  <meta property="og:image" content="https://neelshahmd.com/assets/og/og-olive-studio-tool.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Neel Shah, MD, MSc: name card with headshot.">
+  <meta property="og:site_name" content="Neel Shah, MD, MSc">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/um-tools.css">
+  <script src="/assets/site.js" defer></script>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+      .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://neelshahmd.com/um-tools/medicaid-drg-per-diem/#page",
+      "url": "https://neelshahmd.com/um-tools/medicaid-drg-per-diem/",
+      "name": "One hospital stay, priced two ways",
+      "description": "How to compare an APR-DRG case payment with a daily (per-diem) rate for the same hospital stay, with a working chart in invented units.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-22T23:15:48-06:00",
+      "isPartOf": {
+        "@id": "https://neelshahmd.com/#website"
+      },
+      "author": {
+        "@id": "https://neelshahmd.com/#person"
+      },
+      "breadcrumb": {
+        "@id": "https://neelshahmd.com/um-tools/medicaid-drg-per-diem/#breadcrumbs"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://neelshahmd.com/um-tools/medicaid-drg-per-diem/#breadcrumbs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://neelshahmd.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "UM tools",
+          "item": "https://neelshahmd.com/um-tools/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "APR-DRG and per diem",
+          "item": "https://neelshahmd.com/um-tools/medicaid-drg-per-diem/"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://www.doximity.com/pub/neel-shah-md-8cd98ac5",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-chrome>
+  <div class="head-row">
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
+    <nav class="keynav" aria-label="Primary">
+      <ul data-copy="global.nav">
+        <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/" aria-current="page">UM tools</a></li>
+        <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+        <li><a href="/research/" data-nav="/research/">Research</a></li>
+        <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
+      <div class="morph" data-morph>
+        <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
+        <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
+        <div class="morph-panel" id="morph-panel" hidden>
+          <span class="morph-bg" aria-hidden="true"></span>
+          <div class="morph-body">
+            <nav aria-label="All pages">
+              <ul class="morph-pages" data-copy="global.nav">
+                <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/" aria-current="page">UM tools</a></li>
+                <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+                <li><a href="/research/" data-nav="/research/">Research</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+                <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+                
+                <li><a href="/about/" data-nav="/about/">About</a></li>
+                <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+              </ul>
+            </nav>
+            <p class="morph-label" id="morph-profiles">Profiles</p>
+            <ul class="morph-profiles" aria-labelledby="morph-profiles" data-copy="global.sameAs">
+              <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+              <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+              <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="morph-scrim" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <section class="page-hero um-hero" aria-labelledby="drg-h">
+    <div class="wrap">
+      <h1 class="page-title" id="drg-h">One hospital stay, priced two ways</h1>
+      <p class="intro">Multiply the daily rate by the days in the stay. Set that beside the single payment the case rate gives for the same stay. A daily rate, or per diem, pays more with each day. A case rate pays one set amount per discharge.<sup class="cite"><a href="#src-1">1</a></sup> An <span class="nw">APR-DRG</span> is one way to set that amount: it groups stays by diagnosis, treatment and how sick the patient is.<sup class="cite"><a href="#src-2">2</a></sup></p>
+    </div>
+  </section>
+
+  <section class="section panel" id="demo" aria-labelledby="demo-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="demo-h">A longer stay changes which rate pays more</h2>
+        <p class="lede">Choose how sick the child is, then drag the stay from 1 to 20 days. The case payment stays level while the daily total climbs past it.</p>
+      </div>
+      <figure class="um-demo um-drg" data-demo data-um-drg>
+        <figcaption data-demo-label><b>Invented data.</b> Amounts are in units, not dollars, and describe no real health plan.</figcaption>
+        <div class="um-drg-grid">
+          <div class="um-drg-side">
+            <div class="um-controls" data-no-md>
+              <fieldset class="um-seg">
+                <legend>Severity of illness, 1 to 4</legend>
+                <div class="um-opts um-opts--sev">
+                  <label><input type="radio" name="um-sev" value="1" autocomplete="off"><span>1 <em>Minor</em></span></label>
+                  <label><input type="radio" name="um-sev" value="2" checked autocomplete="off"><span>2 <em>Moderate</em></span></label>
+                  <label><input type="radio" name="um-sev" value="3" autocomplete="off"><span>3 <em>Major</em></span></label>
+                  <label><input type="radio" name="um-sev" value="4" autocomplete="off"><span>4 <em>Extreme</em></span></label>
+                </div>
+              </fieldset>
+            </div>
+            <div class="um-big" aria-hidden="true">
+              <p class="um-lead" data-drg-lead>The case rate pays</p>
+              <p class="um-num um-num--words" data-drg-big>200 units less</p>
+              <p class="um-sub" data-drg-sub>for 7 days at severity 2</p>
+              <dl class="um-sums">
+                <div><dt><i class="um-sw um-sw--day"></i>Daily rate</dt><dd data-drg-day>7 days × 100 = 700</dd></div>
+                <div><dt><i class="um-sw um-sw--case"></i>Case rate</dt><dd data-drg-case>500 for the whole stay</dd></div>
+              </dl>
+              <p class="um-inv">Invented data</p>
+            </div>
+          </div>
+          <div class="um-drg-main">
+            <div class="um-plot" data-build aria-hidden="true" data-plot style="--day:7;--case:500;--even:5">
+              <span class="um-yname">Units paid</span>
+<i class="um-col" style="--d:1"><b data-grow="y" style="--i:0.0"></b></i><i class="um-col" style="--d:2"><b data-grow="y" style="--i:0.2"></b></i><i class="um-col" style="--d:3"><b data-grow="y" style="--i:0.4"></b></i><i class="um-col" style="--d:4"><b data-grow="y" style="--i:0.6"></b></i><i class="um-col" style="--d:5"><b data-grow="y" style="--i:0.8"></b></i><i class="um-col" style="--d:6"><b data-grow="y" style="--i:1.0"></b></i><i class="um-col is-on" style="--d:7"><b data-grow="y" style="--i:1.2"></b></i><i class="um-col" style="--d:8"><b data-grow="y" style="--i:1.4"></b></i><i class="um-col" style="--d:9"><b data-grow="y" style="--i:1.6"></b></i><i class="um-col" style="--d:10"><b data-grow="y" style="--i:1.8"></b></i><i class="um-col" style="--d:11"><b data-grow="y" style="--i:2.0"></b></i><i class="um-col" style="--d:12"><b data-grow="y" style="--i:2.2"></b></i><i class="um-col" style="--d:13"><b data-grow="y" style="--i:2.4"></b></i><i class="um-col" style="--d:14"><b data-grow="y" style="--i:2.6"></b></i><i class="um-col" style="--d:15"><b data-grow="y" style="--i:2.8"></b></i><i class="um-col" style="--d:16"><b data-grow="y" style="--i:3.0"></b></i><i class="um-col" style="--d:17"><b data-grow="y" style="--i:3.2"></b></i><i class="um-col" style="--d:18"><b data-grow="y" style="--i:3.4"></b></i><i class="um-col" style="--d:19"><b data-grow="y" style="--i:3.6"></b></i><i class="um-col" style="--d:20"><b data-grow="y" style="--i:3.8"></b></i>
+<i class="um-case" data-case="1" style="--u:300"><b data-grow="x" style="--i:4.0"></b><span>300</span></i><i class="um-case is-on" data-case="2" style="--u:500"><b data-grow="x" style="--i:4.5"></b><span>500</span></i><i class="um-case" data-case="3" style="--u:900"><b data-grow="x" style="--i:5.0"></b><span>900</span></i><i class="um-case" data-case="4" style="--u:1600"><b data-grow="x" style="--i:5.5"></b><span>1600</span></i>
+<script type="application/json" data-um-data="drg">{"perDay":100,"maxDays":20,"case":{"1":300,"2":500,"3":900,"4":1600},"start":{"severity":2,"days":7},"breakEven":{"1":3,"2":5,"3":9,"4":16}}</script>
+              <i class="um-gap" data-gap></i>
+              <span class="um-even" data-even><b data-grow="rise" style="--i:8">Equal at day 5</b></span>
+            </div>
+            <div class="um-days" data-no-md>
+              <input type="range" id="um-days" min="1" max="20" step="1" value="7" autocomplete="off" aria-label="Length of stay" aria-valuetext="7 days">
+              <div class="um-ticks" aria-hidden="true"><span style="--d:1">1</span><span style="--d:5">5</span><span style="--d:10">10</span><span style="--d:15">15</span><span style="--d:20">20</span></div>
+              <label for="um-days">Length of stay, in days</label>
+            </div>
+          </div>
+        </div>
+        <p class="visually-hidden" role="status" aria-live="polite" data-no-md data-um-live></p>
+        <noscript><p class="um-note">The controls need JavaScript. The chart shows a <span class="nw">7-day</span> stay at severity 2; the table below has other stays.</p></noscript>
+      </figure>
+      <div class="um-tablewrap" data-no-md>
+        <table class="um-table um-table--drg">
+          <caption>Invented data, in units. How much more or less the case rate pays than the daily rate for the same stay.</caption>
+          <thead><tr><th scope="col">Severity</th><th scope="col">Case rate</th><th scope="col">Equal at</th><th scope="col">2 days</th><th scope="col">7 days</th><th scope="col">14 days</th><th scope="col">20 days</th></tr></thead>
+          <tbody>
+<tr><th scope="row">1, minor</th><td><b>300</b></td><td>day 3</td><td>100 more</td><td>400 less</td><td>1100 less</td><td>1700 less</td></tr>
+<tr><th scope="row">2, moderate</th><td><b>500</b></td><td>day 5</td><td>300 more</td><td>200 less</td><td>900 less</td><td>1500 less</td></tr>
+<tr><th scope="row">3, major</th><td><b>900</b></td><td>day 9</td><td>700 more</td><td>200 more</td><td>500 less</td><td>1100 less</td></tr>
+<tr><th scope="row">4, extreme</th><td><b>1600</b></td><td>day 16</td><td>1400 more</td><td>900 more</td><td>200 more</td><td>400 less</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="um-lesson">Real programs are less tidy. Many add payment for very costly stays and adjust for certain hospitals,<sup class="cite"><a href="#src-1">1</a></sup> and some pay less when a patient is transferred.<sup class="cite"><a href="#src-3">3</a></sup> The demo leaves those out.</p>
+    </div>
+  </section>
+
+  <section class="section" id="terms" aria-labelledby="terms-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="terms-h">What the terms mean</h2>
+      </div>
+      <ol class="rows">
+        <li><h3 class="row-lead"><span class="nw">APR-DRG</span></h3><p class="row-text">All Patient Refined Diagnosis Related Group. It puts each inpatient stay into a group of similar patients and was built to cover people outside Medicare, including newborns.<sup class="cite"><a href="#src-2">2</a></sup></p></li>
+        <li><h3 class="row-lead">Severity of illness (SOI), 1 to 4</h3><p class="row-text">Within each group, a stay is ranked minor, moderate, major or extreme. The rank draws on the main diagnosis, the other diagnoses recorded and age.<sup class="cite"><a href="#src-2">2</a></sup> A condition that never reaches the chart cannot raise it.</p></li>
+        <li><h3 class="row-lead">Per diem</h3><p class="row-text">One base rate, multiplied by the number of days in the hospital.<sup class="cite"><a href="#src-1">1</a></sup></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section panel" id="change" aria-labelledby="change-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="change-h">What changes when a payer moves to a case rate</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item"><h3>What does a denial cost?</h3><p>Under a daily rate, a denied day usually costs that day’s payment. Under a case rate, the larger risks are a denied admission or a lower severity level, because either can change the payment for the whole stay.</p></div>
+        <div class="faq-item"><h3>Does it still matter whether each extra day was needed?</h3><p>Yes. An extra day adds cost and holds a bed, and under a case rate it may add no payment. Rules for costly stays and transfers can also bring length of stay back into the sum.<sup class="cite"><a href="#src-3">3</a></sup> Check your own state’s rules and your own contract.</p></div>
+        <div class="faq-item"><h3>Which charts should documentation review sample?</h3><p>Choose them on clinical grounds, not by what the stay was paid. Include stays that gained under the case rate as well as stays that lost. The aim is a chart that shows how sick the child was.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="build" aria-label="How the dashboard works">
+    <div class="wrap">
+      <div class="path-row">
+        <h2>How my dashboard compares them</h2>
+        <div class="path-body">
+          <p>I built it in Excel. One finance extract is pasted in, and formulas compare the case payment expected for each stay with what the daily rate would have paid for that same stay. It shows the difference by payer, length of stay, severity, diagnosis group, unit and month. Finance, contracting, clinical documentation and utilization management each have their own tab.</p>
+        </div>
+      </div>
+      <div class="path-row">
+        <h2>How it checks itself</h2>
+        <div class="path-body">
+          <p>It checks its totals against the totals row in the extract. Each recalculation also tests the layout, the dates, the coverage and the capacity of the workbook. A new diagnosis group appears without anyone updating a list. It can produce a copy with case IDs in place of account numbers.</p>
+        </div>
+      </div>
+      <div class="split um-after">
+        <h2>What it helps a hospital decide</h2>
+        <ul class="ruled-list">
+          <li>Which kinds of stay gain or lose under a case rate</li>
+          <li>Where length of stay matters more than it did</li>
+          <li>What documentation review should sample</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section panel" id="next" aria-label="Contact and related pages">
+    <div class="wrap">
+      <div class="path-row">
+        <h2>Inquiries</h2>
+        <div class="path-body">
+          <p>If your payers are moving from daily rates to case rates, or you build software that estimates the effect, send a short note.</p>
+          <a class="go" href="/contact/">Send an inquiry</a>
+        </div>
+      </div>
+      <div class="path-row">
+        <h2>Related tools</h2>
+        <div class="path-body">
+          <p>This page counts payment. <a href="/um-tools/peer-to-peer-dashboard/">The <span class="nw">peer-to-peer</span> dashboard</a> counts how many denials a call reversed. <a href="/um-tools/">All three tools</a> are on one page, with the call scheduler.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="sources" aria-labelledby="sources-h">
+    <div class="wrap split">
+      <h2 id="sources-h">Sources</h2>
+      <ol class="sources">
+        <li id="src-1">Medicaid Inpatient Hospital Services <span class="nw">Fee-for-Service</span> Payment Policy. Medicaid and CHIP Payment and Access Commission (MACPAC); December 2018. <a href="https://www.macpac.gov/wp-content/uploads/2016/03/Medicaid-Inpatient-Hospital-Services-Fee-for-Service-Payment-Policy.pdf">macpac.gov</a></li>
+        <li id="src-2">Overview of Disease Severity Measures Disseminated with the Nationwide Inpatient Sample (NIS) and Kids’ Inpatient Database (KID). Agency for Healthcare Research and Quality. <a href="https://hcup-us.ahrq.gov/db/nation/nis/severity_overview.jsp"><span class="nw">hcup-us</span>.ahrq.gov</a></li>
+        <li id="src-3">Medicaid Inpatient Hospital Payment Method: <span class="nw">APR-DRG</span>, Frequently Asked Questions, questions 15 to 17 (an example of one program’s rules). District of Columbia Department of Health Care Finance; effective October 1, 2026. <a href="https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/documents/DC%20APR-DRG%20FAQ%20Eff%2010-01-2026%20DCI26003.pdf">dhcf.dc.gov</a></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot" data-chrome>
+  <div class="wrap">
+    <p class="foot-id" data-copy="global.descriptor.tool">Neel Shah, MD, MSc, pediatric intensivist, physician advisor and clinical AI researcher</p>
+    <div class="foot-grid">
+      <nav aria-label="Site index" id="site-index">
+        <ul class="foot-links" data-copy="global.nav">
+          <li><a href="/" data-nav="/">Home</a></li>
+          <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/" aria-current="page">UM tools</a></li>
+          <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+          <li><a href="/research/" data-nav="/research/">Research</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+          <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+          
+          <li><a href="/about/" data-nav="/about/">About</a></li>
+          <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="foot-links" data-copy="global.sameAs" aria-label="Profiles">
+        <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+        <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+        
+        <li><a href="https://www.doximity.com/pub/neel-shah-md-8cd98ac5" rel="me">Doximity</a></li>
+        <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+        <li><a href="https://x.com/ShahNeel" rel="me">X</a></li>
+        <li><a href="https://www.wikidata.org/wiki/Q98723788" rel="me">Wikidata</a></li>
+      </ul>
+      <p class="foot-notes"><span data-copy="global.footer.disclosure.tool">Advisory, speaking and <span class="nw">AI-validation</span> work offered on this site is my own and independent of my employers, and they do not endorse it.</span> <span data-copy="global.footer.demos">The utilization tools pages show my own methods with invented data and are for education only. They contain no employer, payer or patient data.</span> <span data-copy="global.footer.no-phi">Do not send patient information through this site.</span></p>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/um-tools.js" defer></script>
+</body>
+</html>
