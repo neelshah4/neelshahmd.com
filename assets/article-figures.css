@@ -11,7 +11,7 @@
 .art-fig--observation-status-ai-children .say {display:flex;align-items:baseline;gap:12px;margin:4px 0 11px}
 .art-fig--observation-status-ai-children .word {color:#1E231F;font-size:52px;line-height:.86;font-weight:700;font-stretch:82%;letter-spacing:-.01em}
 .art-fig--observation-status-ai-children .bar {position:relative;height:30px;color:#fff;font-size:15px;font-weight:700;line-height:1.15}
-.art-fig--observation-status-ai-children .bar > span {display:flex;align-items:center;padding:0 8px;white-space:nowrap}
+.art-fig--observation-status-ai-children .bar > span {display:block;align-content:center;padding:0 8px;white-space:nowrap}
 .art-fig--observation-status-ai-children .bar::before,.art-fig--observation-status-ai-children .bar::after {content:"";position:absolute;top:0;left:33.333%;width:1px;height:5px;background:#ECEDE6}
 .art-fig--observation-status-ai-children .bar::after {left:66.667%}
 .art-fig--observation-status-ai-children .in {background:#1E231F}
