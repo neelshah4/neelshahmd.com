@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en" data-palette="olive" data-photo="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI-Suggested Diagnoses: Leading or Neutral? | Neel Shah, MD</title>
+  <meta name="description" content="Software that names a diagnosis for a doctor is asking a question. A pediatric sepsis example shows how to tell a leading prompt from a neutral one.">
+  <link rel="canonical" href="https://neelshahmd.com/writing/ai-suggested-diagnoses/">
+  <link rel="alternate" type="text/markdown" href="https://neelshahmd.com/writing/ai-suggested-diagnoses/index.md">
+  <link rel="alternate" type="application/atom+xml" title="Writing by Neel Shah, MD, MSc" href="https://neelshahmd.com/feed.xml">
+  <meta name="author" content="Neel Shah, MD, MSc">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="AI-Suggested Diagnoses: Leading or Neutral? | Neel Shah, MD">
+  <meta property="og:description" content="Software that names a diagnosis for a doctor is asking a question. A pediatric sepsis example shows how to tell a leading prompt from a neutral one.">
+  <meta property="og:url" content="https://neelshahmd.com/writing/ai-suggested-diagnoses/">
+  <meta property="og:image" content="https://neelshahmd.com/assets/og/og-olive-studio.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Neel Shah, MD, MSc: name card with headshot.">
+  <meta property="og:site_name" content="Neel Shah, MD, MSc">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:published_time" content="2026-12-29">
+  <meta property="article:modified_time" content="2026-12-29">
+  <meta property="article:author" content="https://neelshahmd.com/about/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+      .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://neelshahmd.com/writing/ai-suggested-diagnoses/#article",
+  "headline": "When an AI-suggested diagnosis becomes a leading question",
+  "description": "Software that names a diagnosis for a doctor is asking a question. A pediatric sepsis example shows how to tell a leading prompt from a neutral one.",
+  "url": "https://neelshahmd.com/writing/ai-suggested-diagnoses/",
+  "mainEntityOfPage": "https://neelshahmd.com/writing/ai-suggested-diagnoses/",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "inLanguage": "en-US",
+  "author": {
+    "@type": "Person",
+    "@id": "https://neelshahmd.com/#person",
+    "name": "Neel Shah",
+    "honorificSuffix": "MD, MSc",
+    "url": "https://neelshahmd.com/about/"
+  },
+  "publisher": {
+    "@id": "https://neelshahmd.com/#person"
+  },
+  "isPartOf": {
+    "@id": "https://neelshahmd.com/#website"
+  },
+  "citation": [
+    "https://bok.ahima.org/media/zc0bqdjt/2026_acdis-ahima_compliant-query-practice.pdf",
+    "https://doi.org/10.1001/jama.2024.0179",
+    "https://www.cms.gov/files/document/fy-2027-icd-10-cm-coding-guidelines.pdf",
+    "https://www.bcbs.com/media/pdf/BCBSA-AI-Coding-Intensity-Whitepaper.pdf",
+    "https://www.aha.org/fact-sheets/2026-07-31-fact-sheet-artificial-intelligence-and-coding-intensity"
+  ],
+  "alternativeHeadline": "AI-Suggested Diagnoses: Leading or Neutral?",
+  "image": "https://neelshahmd.com/assets/og/og-olive-studio.png",
+  "wordCount": 1196,
+  "keywords": [
+    "clinical documentation integrity",
+    "physician queries",
+    "ambient AI scribes",
+    "pediatric sepsis",
+    "claim denials"
+  ],
+  "isAccessibleForFree": true,
+  "usageInfo": "https://neelshahmd.com/terms/",
+  "breadcrumb": {
+    "@id": "https://neelshahmd.com/writing/ai-suggested-diagnoses/#breadcrumbs"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://neelshahmd.com/writing/ai-suggested-diagnoses/index.md"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://neelshahmd.com/writing/ai-suggested-diagnoses/#breadcrumbs",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://neelshahmd.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Writing",
+      "item": "https://neelshahmd.com/writing/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "When an AI-suggested diagnosis becomes a leading question",
+      "item": "https://neelshahmd.com/writing/ai-suggested-diagnoses/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://www.doximity.com/pub/neel-shah-md-8e9116a3",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788",
+        "https://profiles.wustl.edu/en/persons/neel-shah/"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-chrome>
+  <div class="head-row">
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
+    <nav class="keynav" aria-label="Primary">
+      <ul data-copy="global.nav">
+        <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
+        <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+        <li><a href="/research/" data-nav="/research/">Research</a></li>
+        <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
+      <div class="morph" data-morph>
+        <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
+        <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
+        <div class="morph-panel" id="morph-panel" hidden>
+          <span class="morph-bg" aria-hidden="true"></span>
+          <div class="morph-body">
+            <nav aria-label="All pages">
+              <ul class="morph-pages" data-copy="global.nav">
+                <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
+                <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+                <li><a href="/research/" data-nav="/research/">Research</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+                <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+                <li><a href="/writing/" data-nav="/writing/" aria-current="page">Writing</a></li>
+                <li><a href="/about/" data-nav="/about/">About</a></li>
+                <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+              </ul>
+            </nav>
+            <p class="morph-label" id="morph-profiles">Profiles</p>
+            <ul class="morph-profiles" aria-labelledby="morph-profiles" data-copy="global.sameAs">
+              <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+              <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+              <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="morph-scrim" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <article aria-labelledby="art-h">
+    <header class="page-hero">
+      <div class="wrap">
+        <h1 class="page-title" id="art-h" data-copy="writing.ai-suggested-diagnoses.h1">When an <span class="nw">AI-suggested</span> diagnosis becomes a leading question</h1>
+        <p class="intro" data-copy="writing.ai-suggested-diagnoses.dek">For children’s hospital leaders, documentation teams and companies that build AI scribes.</p>
+        <p class="byline">
+          <span>By <a href="/about/" rel="author">Neel Shah, MD, MSc</a></span>
+          <span>Published <time datetime="2026-12-29">December 29, 2026</time></span>
+          
+        </p>
+        <p class="own-opinion" data-copy="writing.ai-suggested-diagnoses.disclaimer">The opinions here are my own, not those of my employers.</p>
+      </div>
+    </header>
+
+    <div class="section panel">
+      <div class="wrap">
+        <div class="prose">
+          <h2 style="margin-top:0" data-copy="writing.ai-suggested-diagnoses.body">A prompt that names a patient’s diagnosis is a query</h2>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>Picture an invented <span class="nw">4-year-old</span> with pneumonia who needs oxygen. Software tells her doctor a diagnosis is missing and offers to add “severe sepsis” with one click. If the doctor accepts because the screen suggested it, the chart may be wrong and the bill hard to defend.</p>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>That offer is a query: a question sent to a doctor to clarify the chart so the stay can be coded for billing. A leading query steers the answer. August 2026 guidance from two medical documentation associations, ACDIS and AHIMA, treats a message as a query when it puts a specific diagnosis in front of a clinician for a specific patient, whatever the software calls it. Software that only shows reference information is excluded; doubtful cases count as queries.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> Bedside alerts meant to speed treatment are a separate subject, but if one also offers to add the diagnosis to the chart, treat that offer as a query.</p>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>The guidance is professional advice, not law. It says it is not a basis for denying claims, and that one technical slip alone does not make a query improper. It covers documentation software used during a visit and generative AI that drafts or delivers queries, but does not mention AI scribes, which listen to a visit and draft the note.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> Applying it to them is my inference. Writing down the “pneumonia” a doctor said is a record. If the scribe adds “severe sepsis” because the numbers suggest it, I would apply the query rules.</p>
+
+          <h2 data-copy="writing.ai-suggested-diagnoses.body">The same child, asked two ways</h2>
+          <table class="table table--pair" data-copy="writing.ai-suggested-diagnoses.table" data-review>
+            <colgroup><col style="width:46%"><col></colgroup>
+            <tbody>
+              <tr>
+                <td class="t-sub" style="padding-top:16px;vertical-align:top">
+                  <p><strong>Leading (invented)</strong></p>
+                  <p style="margin-top:0.7em">Sepsis alert: diagnosis missing</p>
+                  <p style="margin-top:0.7em">Patient meets severe sepsis criteria: fever, tachycardia, hypoxia and low platelets, on IV antibiotics. Adding the diagnosis will reflect the true severity of this stay.</p>
+                  <p style="margin-top:0.7em">Add “severe sepsis with acute respiratory failure due to pneumonia” to the assessment?</p>
+                  <p style="margin-top:0.7em">[Accept] [Dismiss]</p>
+                </td>
+                <td class="t-sub" style="padding-top:16px;vertical-align:top">
+                  <p><strong>Neutral (invented)</strong></p>
+                  <p style="margin-top:0.7em">Documentation question: current diagnoses</p>
+                  <p style="margin-top:0.7em">Findings, March 3:</p>
+                  <ul style="margin:0.3em 0 0;padding-left:1.1em">
+                    <li>Temperature 39.4 °C, heart rate 152, blood pressure 98/58 (nursing flowsheet, 14:10)</li>
+                    <li>“Awake, answering questions” (nursing note, 14:20)</li>
+                    <li>Platelets 92 × 10³/µL, lactate 1.8 mmol/L (laboratory, 14:45)</li>
+                    <li>Respiratory rate 44, “moderate retractions,” oxygen saturation 94% on <span class="nw">high-flow</span> nasal cannula, 50% oxygen (respiratory flowsheet, 15:30)</li>
+                    <li>“Pneumonia. Start ampicillin.” (admission note, Dr. A, 16:00)</li>
+                  </ul>
+                  <p style="margin-top:0.7em">Based on your clinical judgment, please clarify the diagnosis or diagnoses being treated:</p>
+                  <ul style="margin:0.3em 0 0;padding-left:1.1em">
+                    <li>Pneumonia, without acute respiratory failure or sepsis</li>
+                    <li>Pneumonia with acute respiratory failure, without sepsis</li>
+                    <li>Sepsis due to pneumonia, with organ dysfunction related to the sepsis (please specify)</li>
+                    <li>Pneumonia with organ dysfunction from another cause, without sepsis (please specify both)</li>
+                    <li>Other (please specify)</li>
+                    <li>Unable to determine</li>
+                  </ul>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>The leading version departs from the guidance in five ways:<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+          <ol data-copy="writing.ai-suggested-diagnoses.body" data-review>
+            <li><strong>Its title gives the answer away.</strong> A title may not point to a desired diagnosis.</li>
+            <li><strong>It asks for a yes to a new diagnosis.</strong> A <span class="nw">yes-or-no</span> query may not introduce a diagnosis that no clinician qualified to make it has documented.</li>
+            <li><strong>It interprets the findings.</strong> “Tachycardia” is a conclusion; a heart rate of 152 is a finding. Findings should appear as recorded, with their source.</li>
+            <li><strong>It leaves out findings a doctor would weigh.</strong> Blood pressure, lactate and alertness are missing. Findings must not be chosen to influence the answer.</li>
+            <li><strong>It hints at a payoff.</strong> I read “the true severity of this stay” as a nod to payment or quality scores. Queries may not mention either.</li>
+          </ol>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>The neutral version names sepsis because a multiple-choice query may offer a new diagnosis when the findings support it and the doctor can give another explanation.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> Under the 2024 pediatric criteria, called Phoenix, sepsis means suspected infection plus at least 2 points on an organ dysfunction score. This child has 2: one for an oxygen level that is low for the oxygen she is getting, and one for platelets below 100.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup> The findings may support sepsis, or acute respiratory failure without it, so the neutral list names both. The leading prompt pushes the doctor to one answer. Later, an insurer’s reviewer may be unable to tell whether the doctor judged that the child had sepsis or only clicked Accept.</p>
+
+          <h2 data-copy="writing.ai-suggested-diagnoses.body">A term can be outdated and still match a code</h2>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>The Phoenix task force said the term severe sepsis “should no longer be used” in children. Sepsis itself now means life-threatening organ dysfunction, so “severe” adds nothing.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>The US coding guidelines in force through September 2027 keep a code group titled “Severe sepsis,” R65.2. They also say a code rests on the provider’s statement that a condition exists, not clinical criteria.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup> So a prompt built from the codebook can put a retired term in a child’s chart and still match a code.</p>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>The doctor does not need to write “severe.” If the chart documents sepsis and a related acute organ dysfunction, the guidelines tell the coder to follow the severe sepsis instructions anyway. If the cause of the organ problem is unclear, they say to ask the doctor.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup> The neutral version therefore asks whether sepsis is present and what caused any organ dysfunction, without saying “severe.” It leaves out sepsis without organ dysfunction, which Phoenix does not recognize.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>The query guidance says to review prompt templates when codes or clinical criteria change.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> The pediatric criteria changed in 2024, so older pediatric sepsis templates are due for review.</p>
+
+          <h2 data-copy="writing.ai-suggested-diagnoses.body">An insurer may ask why the chart says sepsis</h2>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>If our invented child’s chart says sepsis, her insurer may question it. Insurers and hospitals already dispute why more stays are billed as complex, with added diagnoses that raise the payment.</p>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>In September 2026 a national association of health insurers reported that hospitals where complex billing for bowel surgery grew fastest billed 76 percent as complex in 2025, against 65 percent elsewhere, yet did not use more intensive care. It concluded that coding had changed more than illness, possibly in part because of AI billing tools.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup> A month earlier the American Hospital Association had called similar claims “unsubstantiated.” It says hospital patients are sicker: the population is aging, chronic disease is more common and simpler care has moved to outpatient settings.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-5">5</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>The insurers’ paper does not say which hospitals used AI or report children separately.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup> Neither document examines the prompts doctors saw.</p>
+
+          <h2 data-copy="writing.ai-suggested-diagnoses.body">How to check one of your prompts</h2>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>Pull one sepsis documentation prompt your software sent this month and read it without the chart. Treat it as leading if it shows which answer it wants. A hint at payment or quality scores breaks the guidance even if the prompt is not leading. If it gives conclusions such as “tachycardia” instead of recorded values with their source, it needs rewriting. The leading prompt above fails all three.</p>
+          <p data-copy="writing.ai-suggested-diagnoses.body" data-review>Then open the chart. If no doctor or other clinician qualified to make the diagnosis has already documented it, a title naming it fails, as does a <span class="nw">yes-or-no</span> or accept button. A nurse’s sepsis screen does not count. Multiple choice can pass if the findings support that option and the doctor can answer “other.” If the prompt leaves out a finding that could change the doctor’s answer, treat it as leading too.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> Last, check its clinical terms against current pediatric criteria, not only the codebook.</p>
+          <p data-copy="writing.ai-suggested-diagnoses.body">This article is general information, not legal, billing or medical advice. The views are my own.</p>
+
+          <h2 id="sources">Sources</h2>
+          <p data-copy="writing.ai-suggested-diagnoses.sources">Sources last checked December 27, 2026.</p>
+          <ol class="sources" data-copy="writing.ai-suggested-diagnoses.sources">
+            <li id="src-1">Guidelines for Achieving a Compliant Query Practice (2026 Update). American Health Information Management Association (AHIMA) and Association of Clinical Documentation Integrity Specialists (ACDIS); August 2026. <a href="https://bok.ahima.org/media/zc0bqdjt/2026_acdis-ahima_compliant-query-practice.pdf">bok.ahima.org</a></li>
+            <li id="src-2">Schlapbach LJ, Watson RS, Sorce LR, et al. International Consensus Criteria for Pediatric Sepsis and Septic Shock. JAMA; 2024;331(8):<span class="nw">665-674</span>. PMID 38245889. <a href="https://doi.org/10.1001/jama.2024.0179">doi.org</a></li>
+            <li id="src-3"><span class="nw">ICD-10-CM</span> Official Guidelines for Coding and Reporting, FY 2027, sections I.A.19 and I.C.1.d. Centers for Medicare &amp; Medicaid Services and National Center for Health Statistics; effective October 1, 2026. <a href="https://www.cms.gov/files/document/fy-2027-icd-10-cm-coding-guidelines.pdf">cms.gov</a></li>
+            <li id="src-4">Birkmeyer C, Wennberg D, Kamons K, Chalker L. Hospital Coding Intensity Analysis: Major Bowel Procedures. Blue Cross Blue Shield Association; September 2026. Insurer association analysis, 2023 to 2025 claims. <a href="https://www.bcbs.com/media/pdf/BCBSA-AI-Coding-Intensity-Whitepaper.pdf">bcbs.com</a></li>
+            <li id="src-5">Fact Sheet: Artificial Intelligence and Coding Intensity. American Hospital Association; August 2026. Hospital trade association. <a href="https://www.aha.org/fact-sheets/2026-07-31-fact-sheet-artificial-intelligence-and-coding-intensity">aha.org</a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="wrap">
+      <div class="path-row">
+        <h2 id="next-h">Work on documentation prompts</h2>
+        <div class="path-body">
+          <p>I am open to reviewing AI documentation prompts and drafted notes for children’s hospitals and the companies that build these tools. The <a href="/ai/">clinical AI page</a> explains how I evaluate a tool.</p>
+          <a class="go" href="/contact/">Send an inquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot" data-chrome>
+  <div class="wrap">
+    <p class="foot-id" data-copy="global.descriptor.canonical">Neel Shah, MD, MSc, pediatric intensivist, physician advisor and clinical AI researcher in St. Louis</p>
+    <div class="foot-grid">
+      <nav aria-label="Site index" id="site-index">
+        <ul class="foot-links" data-copy="global.nav">
+          <li><a href="/" data-nav="/">Home</a></li>
+          <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
+          <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+          <li><a href="/research/" data-nav="/research/">Research</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+          <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+          <li><a href="/writing/" data-nav="/writing/" aria-current="page">Writing</a></li>
+          <li><a href="/about/" data-nav="/about/">About</a></li>
+          <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="foot-links" data-copy="global.sameAs" aria-label="Profiles">
+        <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+        <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+        <li><a href="https://www.doximity.com/pub/neel-shah-md-8e9116a3" rel="me">Doximity</a></li>
+        <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+        <li><a href="https://x.com/ShahNeel" rel="me">X</a></li>
+        <li><a href="https://www.wikidata.org/wiki/Q98723788" rel="me">Wikidata</a></li>
+      </ul>
+      <div class="foot-end">
+      <p class="foot-notes"><span data-copy="global.footer.disclosure">The opinions and work on this site are my own, not those of my employers. Washington University in St. Louis and St. Louis Children’s Hospital do not sponsor or endorse this site or the advisory, speaking and <span class="nw">AI-validation</span> work offered on it.</span> <span data-copy="global.footer.tools">The teaching tools are for education only and are not medical devices.</span> <span data-copy="global.footer.no-phi">Do not send patient information through this site.</span></p>
+      <ul class="foot-links foot-legal" aria-label="Policies">
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+      </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

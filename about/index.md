@@ -3,7 +3,7 @@ title: "About Neel Shah, MD, MSc | Pediatric Intensivist"
 description: "Neel Shah, MD, MSc: credentials, appointments, boards, education and profile links for the pediatric intensivist at Washington University in St. Louis."
 canonical: "https://neelshahmd.com/about/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-22T23:16:11-06:00"
+date_modified: "2026-12-29T21:39:08-06:00"
 ---
 
 # About Neel Shah
@@ -62,8 +62,7 @@ This site belongs to Neel Shah, MD, MSc, a pediatric critical care physician at 
 - [ORCID](https://orcid.org/0000-0001-8873-6482)
 - [LinkedIn](https://www.linkedin.com/in/drneelshah)
 - [GitHub](https://github.com/neelshah4)
-- [WashU research profile](https://profiles.wustl.edu/en/persons/neel-shah/)
-- [Doximity](https://www.doximity.com/pub/neel-shah-md-8cd98ac5)
+- [Doximity](https://www.doximity.com/pub/neel-shah-md-8e9116a3)
 - [ResearchGate](https://www.researchgate.net/profile/Neel-Shah-40)
 - [X](https://x.com/ShahNeel)
 - [Wikidata](https://www.wikidata.org/wiki/Q98723788)
@@ -71,7 +70,7 @@ This site belongs to Neel Shah, MD, MSc, a pediatric critical care physician at 
 
 ## Disclosures
 
-- Advisory, speaking and AI-validation work offered on this site is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital, and neither institution endorses it.
+- The opinions and work on this site are my own, not those of my employers. Washington University in St. Louis and St. Louis Children’s Hospital do not sponsor or endorse this site or the advisory, speaking and AI-validation work offered on it.
 - Washington University in St. Louis and St. Louis Children’s Hospital are named on this site only as my employers.
 - I hold no outside roles and no equity in health-AI or utilization-management companies.
 - The teaching tools are for education only and are not medical devices.

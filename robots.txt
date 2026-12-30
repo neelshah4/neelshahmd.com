@@ -45,6 +45,10 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
+# Common Crawl: the open web archive many models are trained on
+User-agent: CCBot
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 

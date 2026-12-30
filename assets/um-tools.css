@@ -70,8 +70,10 @@
 .um-key .r { background: linear-gradient(var(--panel-muted), var(--panel-muted)) center / 100% 3px no-repeat; }
 .um-cells .o::after, .um-p2p[data-partial="1"] .p::after { opacity: 1; }
 .um-p2p[data-den="requested"] .r, .um-p2p[data-den="decided"] :is(.r, .n) { background-color: transparent; }
-.um-p2p[data-den="requested"] .um-cells .r::before, .um-p2p[data-den="decided"] .um-cells :is(.r, .n)::before { opacity: 0.45; }
-.um-p2p:not([data-plan="All"]) .um-strip:not(.is-on) .um-cells { opacity: 0.35; }
+.um-p2p[data-den="requested"] .um-cells .r::before, .um-p2p[data-den="decided"] .um-cells :is(.r, .n)::before { opacity: 0.72; }
+.um-p2p:not([data-plan="All"]) .um-strip:not(.is-on) .um-cells { opacity: 0.55; }
+.um-p2p:not([data-plan="All"]) .um-strip:not(.is-on) .um-cells :is(.r, .n)::before { opacity: 1; border-color: var(--panel-ink); }
+.um-p2p:not([data-plan="All"]) .um-strip:not(.is-on) .um-cells .r::before { background: var(--panel-ink); }
 .um-p2p:not([data-plan="All"]) .um-strip:not(.is-on) :is(.um-plan, .um-read, .um-read b) { color: var(--panel-muted); font-weight: 400; }
 .um-cells { transition: opacity 420ms var(--ease); }
 .um-read { display: flex; justify-content: flex-end; align-items: baseline; gap: 8px; white-space: nowrap; font-size: var(--fs-small); font-variant-numeric: tabular-nums; }
@@ -107,11 +109,11 @@
 .um-plot { position: relative; height: 430px; margin-right: var(--axis); border-bottom: 2px solid var(--panel-ink); container-type: size; }
 .um-yname { position: absolute; right: calc(var(--axis) * -1); top: -4px; width: var(--axis); padding-left: 12px; font-size: var(--fs-small); line-height: 1.2; color: var(--panel-muted); }
 .um-col { position: absolute; bottom: 0; left: calc((var(--d) - 1) * 5%); width: 5%; height: calc(var(--d) * 4.6%); padding-inline: 1.5px; }
-.um-col b { display: block; height: 100%; background: color-mix(in srgb, var(--panel-rule) 72%, var(--panel)); }
-.um-col.is-past b { background: color-mix(in srgb, var(--panel-muted) 62%, var(--panel)); }
-.um-col.is-on b { background: var(--panel-ink); }
+.um-col b { display: block; height: 100%; background: color-mix(in srgb, var(--panel-rule) 40%, var(--panel)); box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--panel-muted) 74%, var(--panel)); }
+.um-col.is-past b { background: color-mix(in srgb, var(--panel-muted) 74%, var(--panel)); box-shadow: none; }
+.um-col.is-on b { background: var(--panel-ink); box-shadow: none; }
 .um-case { position: absolute; left: 0; right: 0; bottom: calc(var(--u) * 0.046%); height: 0; }
-.um-case b { position: absolute; left: 0; right: 0; top: -0.5px; height: 1px; background: color-mix(in srgb, var(--panel-muted) 60%, var(--panel)); }
+.um-case b { position: absolute; left: 0; right: 0; top: -0.5px; height: 1px; background: color-mix(in srgb, var(--panel-muted) 80%, var(--panel)); }
 .um-case span { position: absolute; left: 100%; top: 0; padding-left: 12px; translate: 0 -50%; font-size: var(--fs-small); font-style: normal; line-height: 1; color: var(--panel-muted); font-variant-numeric: tabular-nums; }
 .um-case.is-on { z-index: 2; }
 .um-case.is-on b { top: -2px; height: 4px; background: var(--panel-ink); box-shadow: 0 0 0 2px var(--panel); }

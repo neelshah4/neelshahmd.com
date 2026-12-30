@@ -1,9 +1,9 @@
 ---
-title: "Neel Shah, MD, MSc | Pediatric ICU, Physician Advisor, Clinical AI"
+title: "Neel Shah, MD, MSc | Pediatric ICU, Physician Advisor, AI"
 description: "Neel Shah, MD, MSc, is a pediatric intensivist at Washington University in St. Louis, a physician advisor and a board-certified clinical informaticist."
 canonical: "https://neelshahmd.com/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-22T23:15:48-06:00"
+date_modified: "2026-12-27T17:29:07-06:00"
 ---
 
 # Neel Shah, MD, MSc

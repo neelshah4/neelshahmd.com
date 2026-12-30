@@ -145,7 +145,7 @@ Medicaid covers nearly 4 in 10 US children.[6]
 
 Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.[5] The rule depends on who pays, so ask that first. Medicare’s two-midnight rule covers payment under Medicare Part A.[7]
 
-[Compare a daily rate with one payment per stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)
+[Which status rule applies to a child](https://neelshahmd.com/writing/observation-status-ai-children/) [Compare a daily rate with one payment per stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)
 
 What I would review
 
@@ -888,20 +888,623 @@ First author.
 4. **“Extubation Readiness Tests: Evaluating CPAP Versus CPAP With Pressure Support in Pediatric Patients”**
    *Critical Care Medicine* 48(1), 2020.
 
-## Abstract and program reviewer
+## Reviewer
 
-1. **Machine Learning for Healthcare**
+1. **Manuscripts for 16 journals**
+   Artificial Organs, ASAIO Journal, BMC Medical Informatics and Decision Making, BMC Pediatrics, BMJ Digital Health & AI, CHEST, Critical Care, European Journal of Pediatrics, Journal of Clinical Monitoring and Computing, Journal of Critical Care, Journal of Evidence-Based Medicine, Neurocritical Care, Pediatric Critical Care Medicine, Pediatric Pulmonology, Pediatric Research and Respiratory Care
+2. **Machine Learning for Healthcare**
    2022 to 2024
-2. **ELSO Annual Conference**
+3. **ELSO Annual Conference**
    Since 2023
-3. **AMIA Clinical Informatics Conference**
+4. **AMIA Clinical Informatics Conference**
    Since 2025
-4. **Society of Critical Care Medicine Annual Congress**
+5. **Society of Critical Care Medicine Annual Congress**
    Since 2025
 
 ## Invite me to speak
 
 Name the meeting, the audience and the date, and what you want them to leave with.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+---
+
+Source: https://neelshahmd.com/writing/
+
+# Writing
+
+Short, sourced articles for children’s hospital leaders on hospital status, payer review and clinical AI.
+
+1. [When an AI-suggested diagnosis becomes a leading question](https://neelshahmd.com/writing/ai-suggested-diagnoses/)
+   Published December 29, 2026
+   Software that names a diagnosis for a doctor is asking a question. A pediatric sepsis example shows how to tell a leading prompt from a neutral one.
+2. [What to ask for besides the AUROC](https://neelshahmd.com/writing/beyond-auroc/)
+   Published December 29, 2026
+   A model can rank patients well and still raise mostly false alarms. What AUPRC, calibration and positive predictive value add to one AUROC.
+3. [Daily rate or DRG? Start with your longest stays](https://neelshahmd.com/writing/daily-rate-or-drg-long-stays/)
+   Published December 29, 2026
+   Moving from a daily rate to a DRG? Read the outlier rule first, then price your children’s hospital’s longest stays under both methods.
+4. [Same child, new state: observation status and AI](https://neelshahmd.com/writing/observation-status-ai-children/)
+   Published December 29, 2026
+   The same three-day stay can be inpatient in one state and observation in another. Ask an AI vendor whose Medicaid rule its tool applies.
+5. [Prior-authorization AI for children: five tests before you trust it](https://neelshahmd.com/writing/pediatric-prior-authorization-ai/)
+   Published December 29, 2026
+   Children are a blind spot in prior-authorization AI. What oversight and research miss, and five tests to run before a hospital trusts a tool.
+6. [When a 90% peer-to-peer win rate is also 45%](https://neelshahmd.com/writing/peer-to-peer-win-rate/)
+   Published December 29, 2026
+   A 90% peer-to-peer win rate can mean 45% of denials reversed, and a high rate can be a warning. Two rates a children’s hospital should ask for.
+
+---
+
+Source: https://neelshahmd.com/writing/ai-suggested-diagnoses/
+
+# When an AI-suggested diagnosis becomes a leading question
+
+For children’s hospital leaders, documentation teams and companies that build AI scribes.
+
+By [Neel Shah, MD, MSc](https://neelshahmd.com/about/) Published December 29, 2026
+
+The opinions here are my own, not those of my employers.
+
+## A prompt that names a patient’s diagnosis is a query
+
+Picture an invented 4-year-old with pneumonia who needs oxygen. Software tells her doctor a diagnosis is missing and offers to add “severe sepsis” with one click. If the doctor accepts because the screen suggested it, the chart may be wrong and the bill hard to defend.
+
+That offer is a query: a question sent to a doctor to clarify the chart so the stay can be coded for billing. A leading query steers the answer. August 2026 guidance from two medical documentation associations, ACDIS and AHIMA, treats a message as a query when it puts a specific diagnosis in front of a clinician for a specific patient, whatever the software calls it. Software that only shows reference information is excluded; doubtful cases count as queries.[1] Bedside alerts meant to speed treatment are a separate subject, but if one also offers to add the diagnosis to the chart, treat that offer as a query.
+
+The guidance is professional advice, not law. It says it is not a basis for denying claims, and that one technical slip alone does not make a query improper. It covers documentation software used during a visit and generative AI that drafts or delivers queries, but does not mention AI scribes, which listen to a visit and draft the note.[1] Applying it to them is my inference. Writing down the “pneumonia” a doctor said is a record. If the scribe adds “severe sepsis” because the numbers suggest it, I would apply the query rules.
+
+## The same child, asked two ways
+
+**Leading (invented)**
+
+Sepsis alert: diagnosis missing
+
+Patient meets severe sepsis criteria: fever, tachycardia, hypoxia and low platelets, on IV antibiotics. Adding the diagnosis will reflect the true severity of this stay.
+
+Add “severe sepsis with acute respiratory failure due to pneumonia” to the assessment?
+
+\[Accept\] \[Dismiss\]
+
+**Neutral (invented)**
+
+Documentation question: current diagnoses
+
+Findings, March 3:
+
+- Temperature 39.4 °C, heart rate 152, blood pressure 98/58 (nursing flowsheet, 14:10)
+- “Awake, answering questions” (nursing note, 14:20)
+- Platelets 92 × 10³/µL, lactate 1.8 mmol/L (laboratory, 14:45)
+- Respiratory rate 44, “moderate retractions,” oxygen saturation 94% on high-flow nasal cannula, 50% oxygen (respiratory flowsheet, 15:30)
+- “Pneumonia. Start ampicillin.” (admission note, Dr. A, 16:00)
+
+Based on your clinical judgment, please clarify the diagnosis or diagnoses being treated:
+
+- Pneumonia, without acute respiratory failure or sepsis
+- Pneumonia with acute respiratory failure, without sepsis
+- Sepsis due to pneumonia, with organ dysfunction related to the sepsis (please specify)
+- Pneumonia with organ dysfunction from another cause, without sepsis (please specify both)
+- Other (please specify)
+- Unable to determine
+
+The leading version departs from the guidance in five ways:[1]
+
+1. **Its title gives the answer away.** A title may not point to a desired diagnosis.
+2. **It asks for a yes to a new diagnosis.** A yes-or-no query may not introduce a diagnosis that no clinician qualified to make it has documented.
+3. **It interprets the findings.** “Tachycardia” is a conclusion; a heart rate of 152 is a finding. Findings should appear as recorded, with their source.
+4. **It leaves out findings a doctor would weigh.** Blood pressure, lactate and alertness are missing. Findings must not be chosen to influence the answer.
+5. **It hints at a payoff.** I read “the true severity of this stay” as a nod to payment or quality scores. Queries may not mention either.
+
+The neutral version names sepsis because a multiple-choice query may offer a new diagnosis when the findings support it and the doctor can give another explanation.[1] Under the 2024 pediatric criteria, called Phoenix, sepsis means suspected infection plus at least 2 points on an organ dysfunction score. This child has 2: one for an oxygen level that is low for the oxygen she is getting, and one for platelets below 100.[2] The findings may support sepsis, or acute respiratory failure without it, so the neutral list names both. The leading prompt pushes the doctor to one answer. Later, an insurer’s reviewer may be unable to tell whether the doctor judged that the child had sepsis or only clicked Accept.
+
+## A term can be outdated and still match a code
+
+The Phoenix task force said the term severe sepsis “should no longer be used” in children. Sepsis itself now means life-threatening organ dysfunction, so “severe” adds nothing.[2]
+
+The US coding guidelines in force through September 2027 keep a code group titled “Severe sepsis,” R65.2. They also say a code rests on the provider’s statement that a condition exists, not clinical criteria.[3] So a prompt built from the codebook can put a retired term in a child’s chart and still match a code.
+
+The doctor does not need to write “severe.” If the chart documents sepsis and a related acute organ dysfunction, the guidelines tell the coder to follow the severe sepsis instructions anyway. If the cause of the organ problem is unclear, they say to ask the doctor.[3] The neutral version therefore asks whether sepsis is present and what caused any organ dysfunction, without saying “severe.” It leaves out sepsis without organ dysfunction, which Phoenix does not recognize.[2]
+
+The query guidance says to review prompt templates when codes or clinical criteria change.[1] The pediatric criteria changed in 2024, so older pediatric sepsis templates are due for review.
+
+## An insurer may ask why the chart says sepsis
+
+If our invented child’s chart says sepsis, her insurer may question it. Insurers and hospitals already dispute why more stays are billed as complex, with added diagnoses that raise the payment.
+
+In September 2026 a national association of health insurers reported that hospitals where complex billing for bowel surgery grew fastest billed 76 percent as complex in 2025, against 65 percent elsewhere, yet did not use more intensive care. It concluded that coding had changed more than illness, possibly in part because of AI billing tools.[4] A month earlier the American Hospital Association had called similar claims “unsubstantiated.” It says hospital patients are sicker: the population is aging, chronic disease is more common and simpler care has moved to outpatient settings.[5]
+
+The insurers’ paper does not say which hospitals used AI or report children separately.[4] Neither document examines the prompts doctors saw.
+
+## How to check one of your prompts
+
+Pull one sepsis documentation prompt your software sent this month and read it without the chart. Treat it as leading if it shows which answer it wants. A hint at payment or quality scores breaks the guidance even if the prompt is not leading. If it gives conclusions such as “tachycardia” instead of recorded values with their source, it needs rewriting. The leading prompt above fails all three.
+
+Then open the chart. If no doctor or other clinician qualified to make the diagnosis has already documented it, a title naming it fails, as does a yes-or-no or accept button. A nurse’s sepsis screen does not count. Multiple choice can pass if the findings support that option and the doctor can answer “other.” If the prompt leaves out a finding that could change the doctor’s answer, treat it as leading too.[1] Last, check its clinical terms against current pediatric criteria, not only the codebook.
+
+This article is general information, not legal, billing or medical advice. The views are my own.
+
+## Sources
+
+Sources last checked December 27, 2026.
+
+1. Guidelines for Achieving a Compliant Query Practice (2026 Update). American Health Information Management Association (AHIMA) and Association of Clinical Documentation Integrity Specialists (ACDIS); August 2026. [bok.ahima.org](https://bok.ahima.org/media/zc0bqdjt/2026_acdis-ahima_compliant-query-practice.pdf)
+2. Schlapbach LJ, Watson RS, Sorce LR, et al. International Consensus Criteria for Pediatric Sepsis and Septic Shock. JAMA; 2024;331(8):665-674. PMID 38245889. [doi.org](https://doi.org/10.1001/jama.2024.0179)
+3. ICD-10-CM Official Guidelines for Coding and Reporting, FY 2027, sections I.A.19 and I.C.1.d. Centers for Medicare & Medicaid Services and National Center for Health Statistics; effective October 1, 2026. [cms.gov](https://www.cms.gov/files/document/fy-2027-icd-10-cm-coding-guidelines.pdf)
+4. Birkmeyer C, Wennberg D, Kamons K, Chalker L. Hospital Coding Intensity Analysis: Major Bowel Procedures. Blue Cross Blue Shield Association; September 2026. Insurer association analysis, 2023 to 2025 claims. [bcbs.com](https://www.bcbs.com/media/pdf/BCBSA-AI-Coding-Intensity-Whitepaper.pdf)
+5. Fact Sheet: Artificial Intelligence and Coding Intensity. American Hospital Association; August 2026. Hospital trade association. [aha.org](https://www.aha.org/fact-sheets/2026-07-31-fact-sheet-artificial-intelligence-and-coding-intensity)
+
+## Work on documentation prompts
+
+I am open to reviewing AI documentation prompts and drafted notes for children’s hospitals and the companies that build these tools. The [clinical AI page](https://neelshahmd.com/ai/) explains how I evaluate a tool.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+---
+
+Source: https://neelshahmd.com/writing/beyond-auroc/
+
+# What to ask for besides the AUROC
+
+For hospital leaders and clinicians reading a performance slide for a prediction model.
+
+By [Neel Shah, MD, MSc](https://neelshahmd.com/about/) Published December 29, 2026
+
+The opinions here are my own, not those of my employers.
+
+## How can a score near 0.9 come with mostly false alarms?
+
+In a 2026 study of adults at four US health systems, an updated Epic sepsis model scored 0.82 to 0.92 on the AUROC, a measure of how well a model ranks patients, where 1.0 is perfect. At the cutoff examined (the score that triggers a flag), only 13 to 26 percent of the hospital visits it flagged met the study’s definition of sepsis.[1] The rest were false alarms.
+
+The AUROC (area under the receiver operating characteristic curve) is the chance that a model scores a randomly chosen patient who has the outcome above one who does not.[2] So ask for three more numbers at the cutoff you would use: sensitivity (the share of cases caught), how often an alert is right, and alerts per day. If the model gives percentage risks, ask whether they are accurate.
+
+## How many alerts are right?
+
+The share of flagged patients who have the outcome, 13 to 26 percent here, is the positive predictive value, or PPV. It holds only at the measured cutoff. To compare the systems, the researchers set each cutoff to catch 60 percent of the sepsis visits analyzed, missing 40 percent; a hospital may alert at a different score.[1]
+
+At those PPVs, staff must check about four to eight patients per true case (1 divided by the PPV), counting each visit once. But the model rescored patients every 15 minutes. When scores above the cutoff were counted separately, one in 21 to 35 was followed by sepsis within 12 hours.[1]
+
+A higher AUROC did not guarantee a higher PPV. The system with an AUROC of 0.92 had a PPV of 20 percent; one with 0.85 had 26 percent. Sepsis was rarer at the first: 1.8 percent of visits, against 6.4.[1]
+
+The model beat its earlier version at every system. But each system had tuned it on its own past patients, so an untuned copy may perform differently. The analysis also left out 10 to 30 percent of sepsis visits, because sepsis came before the first usable score.[1]
+
+## Why does a rare outcome mean more false alarms?
+
+In this invented example, one model runs in two 1,000-patient units. It flags 80 percent of patients with the outcome (its sensitivity) and stays silent for 90 percent of those without it (its specificity). Only the prevalence, the share of patients with the outcome, differs.
+
+| Invented numbers | Unit A, 20% prevalence | Unit B, 2% prevalence |
+| --- | --- | --- |
+| Patients with the outcome | 200 | 20 |
+| True alerts | 160 | 16 |
+| Missed cases | 40 | 4 |
+| False alerts | 80 | 98 |
+| PPV (invented) | 160 of 240, or 67% | 16 of 114, or 14% |
+| Patients checked per true case | 1.5 | About 7 |
+| AUROC\* (invented) | 0.93 | 0.93 |
+| AUPRC\* (invented) | 0.82 | 0.43 |
+
+\*Assumes scores with and without the outcome form two equally wide bell curves.
+
+The model ranks patients equally well in both. Unit B has fewer cases to find and more patients who can trigger false alerts.
+
+Prevalence is not the only cause. The lowest PPV in the sepsis study, 13 percent, came from the system with the second-highest sepsis rate, 4.1 percent. There the model had its lowest specificity, wrongly flagging the largest share of visits without sepsis.[1]
+
+So a PPV recalculated for your prevalence is only a rough estimate. I took the sensitivity and specificity from the system where sepsis was rarest and recalculated the PPV for the 4.1 percent system. The estimate was about 39 percent; the real PPV was 13. The authors advise hospitals to test the model on their own patients first.[1]
+
+## What does AUPRC add when the outcome is rare?
+
+When patients without the outcome far outnumber those with it, the classes are unbalanced. The precision-recall curve plots PPV (precision) against sensitivity (recall) at every cutoff, and the AUPRC is the area under it,[3] roughly the average PPV.
+
+A model that scores at random has a PPV, and so an AUPRC, equal to the prevalence: 0.02 in Unit B, where 0.43 is far above chance. The AUROC’s baseline is always 0.5.[3]
+
+A 2025 pediatric critical care article recommends AUPRC alongside the AUROC when the outcome is rare, because the curve shows the PPV available at each sensitivity.[4]
+
+Like PPV, AUPRC moves with prevalence,[3] so do not compare AUPRCs from hospitals whose outcome rates differ. When cases are very few, small changes in the model’s results can shift it.[4]
+
+## Experts disagree about AUPRC
+
+Because they disagree, treat AUPRC as an optional extra, after sensitivity, PPV and alerts per day at your cutoff.
+
+A 2015 paper on early warning scores, which did not discuss AUPRC, argued that the AUROC can mislead when deterioration is rare. It asked for sensitivity plus at least one of PPV, patients checked per case or alert rate.[2]
+
+A 2025 guidance paper rejects that criticism and advises against AUPRC, because it mixes how well a model predicts with how useful it is, without properly weighing a missed case against a false alarm. It recommends the AUROC, a calibration plot (predicted against actual risk), a plot of predicted risks in patients with and without the outcome, and net benefit, which counts true alerts and subtracts a penalty for each false one. The guidance counts sensitivity and PPV as optional, though it calls PPV practical.[5] Sensitivity and PPV may be easier to act on, because they show what a hospital will miss and how often alerts are false, but they do not replace net benefit.
+
+A 2024 machine-learning paper showed that AUPRC is not generally better for unbalanced classes and can favor groups where the outcome is more common. It supports AUPRC when false alarms cost much more than missed cases and fairness between groups is not at issue. When missed cases cost more, it supports the AUROC.[6]
+
+## Are the percentages right?
+
+Calibration asks whether predicted risks match what happens. Of 100 patients given a 20 percent risk, about 20 should have the outcome. A model built where the outcome is common may overestimate risk where it is rarer.[7] The AUROC cannot reveal this: halve every predicted risk and it is unchanged.
+
+## What to ask a vendor or author for
+
+Read cutoff results (item 3), calibration (item 6) and net benefit (item 7) together. Which matters most may depend on your use of the model.
+
+1. **AUROC:** the value and its 95 percent confidence interval (the margin of uncertainty), in patients not used to train or tune the model.
+2. **Patients:** ages, outcome definition and outcome rate.
+3. **Cutoff:** sensitivity, specificity, PPV and negative predictive value (the share of unflagged patients without the outcome) at the alert score, measured on our own patients before alerts go live. Until then, a rough estimate: PPV recalculated for our prevalence.
+4. **Timing:** hours of warning before clinicians acted, and whether results count visits or alerts.
+5. **Workload:** alerts per day per 100 patients.
+6. **Calibration:** a plot of predicted against observed risk, in patients like ours.
+7. **Net benefit:** a decision curve, comparing the model with acting on every patient, or none, across cutoffs we would consider.
+8. **AUPRC, if shown:** the prevalence, the number of cases, a 95 percent confidence interval and the full curve.
+
+This article is general information, not medical advice. The views are my own.
+
+## Sources
+
+Sources last checked December 27, 2026.
+
+1. Wong A, Currey D, Schwinne M, et al. Multicenter Prospective Validation of an Updated Proprietary Sepsis Prediction Model. JAMA Network Open; 2026;9(2):e260181. PMID 41758510. [doi.org](https://doi.org/10.1001/jamanetworkopen.2026.0181)
+2. Romero-Brufau S, Huddleston JM, Escobar GJ, Liebow M. Why the C-statistic is not informative to evaluate early warning scores and what metrics to use. Critical Care; 2015;19(1):285. PMID 26268570. [doi.org](https://doi.org/10.1186/s13054-015-0999-1)
+3. Saito T, Rehmsmeier M. The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. PLOS One; 2015;10(3):e0118432. PMID 25738806. [doi.org](https://doi.org/10.1371/journal.pone.0118432)
+4. Martin B, Bennett TD, DeWitt PE, Russell S, Sanchez-Pinto LN. Use of the Area Under the Precision-Recall Curve to Evaluate Prediction Models of Rare Critical Illness Events. Pediatric Critical Care Medicine; 2025;26(6):e855-e859. PMID 40304543. [doi.org](https://doi.org/10.1097/PCC.0000000000003752)
+5. Van Calster B, Collins GS, Vickers AJ, et al. Evaluation of performance measures in predictive artificial intelligence models to support medical decisions: overview and guidance. The Lancet Digital Health; 2025;7(12):100916. PMID 41391983. [doi.org](https://doi.org/10.1016/j.landig.2025.100916)
+6. McDermott MBA, Zhang H, Hansen LH, Angelotti G, Gallifant J. A Closer Look at AUROC and AUPRC under Class Imbalance. Advances in Neural Information Processing Systems 37 (NeurIPS 2024). DOI 10.52202/079017-1400. [proceedings.neurips.cc](https://proceedings.neurips.cc/paper_files/paper/2024/hash/4df3510ad02a86d69dc32388d91606f8-Abstract-Conference.html)
+7. Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW. Calibration: the Achilles heel of predictive analytics. BMC Medicine; 2019;17(1):230. PMID 31842878. [doi.org](https://doi.org/10.1186/s12916-019-1466-7)
+
+## Work on AI performance questions
+
+I am open to advising children’s hospital leaders and health-AI companies on how to judge a model’s results. The [advisory page](https://neelshahmd.com/advisory/) explains the topics I cover.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+---
+
+Source: https://neelshahmd.com/writing/daily-rate-or-drg-long-stays/
+
+# Daily rate or DRG? Start with your longest stays
+
+For children’s hospital finance and physician leaders facing a change in how they are paid.
+
+By [Neel Shah, MD, MSc](https://neelshahmd.com/about/) Published December 29, 2026
+
+The opinions here are my own, not those of my employers.
+
+## What should you read first?
+
+If a payer wants to move your hospital from a daily rate to a DRG, read its outlier rule first, then test that rule on your longest stays. A daily rate, or per diem, pays for each day in the hospital. A DRG (diagnosis-related group) pays one amount for the whole stay, set by diagnosis, major procedures and, in some systems, how sick the child is.[1] An outlier rule adds payment when a stay is unusually costly.[2] For a child who stays two months, that rule can matter more than the DRG amount.
+
+## Among children with complex conditions, long stays hold most of the cost
+
+One study of 44 children’s hospitals in 2013 and 2014 looked only at children with medical complexity, meaning serious chronic conditions that often affect several organ systems. Stays of 10 days or more were 14.9 percent of their admissions and 61.8 percent of their hospital costs.[3] The study left out newborn intensive care and cancer care, and its data are over ten years old, so run the same count on your stays.
+
+## One long stay, paid three ways
+
+In this invented example, a child stays 60 days, the payer approves every day, and care costs $400,000. The daily rate is $4,000 and the DRG payment is $120,000. The outlier threshold is the DRG payment plus $75,000, and the rule pays 80 percent of any cost above it.
+
+| Payment method | Payment |
+| --- | --- |
+| Daily rate | Invented stay: 60 days × $4,000 = $240,000 ($160,000 below cost). |
+| DRG, no outlier rule | Invented stay: $120,000 ($280,000 below cost). |
+| DRG with the outlier rule | Invented stay: the rule adds 80 percent of the $205,000 above the $195,000 threshold, or $164,000, for a total of $284,000 ($116,000 below cost). |
+
+The outlier rule moves the DRG from the lowest payment to the highest. Other rates could change the order.
+
+## How much do outlier rules differ?
+
+Here are three published state Medicaid rules. If the payer is a health plan, get its contract’s outlier clause, which may be called stop-loss and may count billed charges instead of cost.[4]
+
+| Program | What the outlier rule says |
+| --- | --- |
+| Washington, guide in effect October 1, 2026[1] | The threshold is the DRG payment plus $45,000. The state sorts stays into four severity levels and pays 80 percent of cost above the threshold for the lower two and 95 percent for the upper two. Payment cannot exceed the billed amount.[5] |
+| Ohio, discharges from January 10, 2026 | The threshold is the DRG payment before add-ons, plus $50,000 for newborn and tracheostomy groups or $75,000 for others. The state pays 80 percent of cost above it, but the total cannot exceed covered billed charges.[6] |
+| Texas, last amended March 25, 2025 | The threshold is 1.5 times the DRG payment or a separate dollar floor, whichever is higher. For patients under 21, the state pays children’s hospitals 60 percent of cost above it. A separate test pays 60 percent of the DRG’s average daily amount for each day beyond a limit set for that DRG, but the total cannot exceed the stay’s cost. If both apply, the state pays the higher.[7] |
+
+Under Washington’s terms for sicker patients, the threshold for the invented 60-day stay falls to $165,000, and 95 percent of the $235,000 above it is $223,250. The total rises from $284,000 to $343,250. In a real offer, a richer outlier rule may come with a lower base rate, the dollar amount from which each DRG payment is calculated. Texas subtracts expected outlier payments before it sets the base rate for children’s hospitals,[7] so ask what a new outlier rule would do to yours.
+
+Suppose a second invented stay costs $50,000 and its DRG payment is $20,000. Washington’s threshold would be $65,000, so the hospital loses $30,000 and gets no outlier payment.
+
+Check how the payer measures cost. Washington and Ohio multiply the hospital’s covered charges by its ratio of costs to charges.[1,6] Washington may also review whether an outlier patient needed to stay that long.[1] For each long stay with denied days, work out the loss under the daily rate and the DRG.
+
+## In one study, long publicly insured stays were underpaid more often
+
+A study of 15 children’s hospitals in 2018 called a stay underpaid when its estimated cost exceeded the payment. Among publicly insured children, stays of 8 days or more had about 11 times the odds of underpayment of 1-day stays (odds ratio 11.34).[8] Because underpayment was common (51.2 percent of publicly insured admissions), the difference in actual likelihood is smaller than 11 times.
+
+The authors wrote that fixed DRG payments and reinsurance, such as stop-loss, may have contributed. They reported no results by payment method and had no data on the type of Medicaid plan, so the study does not show that DRGs cause the losses. It also found that children with complex chronic conditions were less likely to be underpaid,[8] so price a complex child’s stay before assuming it loses money.
+
+## What building a payment dashboard taught me
+
+I built a dashboard that compares each stay’s expected DRG payment with what the daily rate would have paid. You can [try it on one invented stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/).
+
+**Count midnights, not hours.** Washington’s guide counts calendar days from admission to discharge and subtracts one,[1] which is the number of midnights. A stay from 1 a.m. Monday to 11 p.m. Tuesday lasts 46 hours but counts as 1 day, so a report built on hours can be wrong. Then subtract days the payer did not approve.
+
+**Look at the spread as well as the average.** A few very costly stays can drive the total. In ten invented stays, the DRG pays $5,000 more than the daily rate on nine and $100,000 less on the tenth, an average of $5,500 less per stay.
+
+## What to pull before the next payer meeting
+
+1. **The outlier rule.** Find the threshold, the share of cost paid above it, how cost is estimated, whether it also pays for days beyond a set limit, any cap and the date it took effect. Check whether your daily rate varies by unit or service and has its own outlier clause.
+2. **Your longest stays.** Start with every stay of 10 days or more in the last full year, longest first. Add your costliest shorter stays, because most outlier tests above count cost, not days. List each stay’s DRG and severity level, midnights, approved days, covered charges, estimated cost, payer and actual payment.
+3. **Both prices for each stay.** Have coders recheck the longest stays before you trust the DRG price, because stays paid by the day may be missing diagnoses.[9] Compare both prices with cost, and mark the stays that lose more under the DRG. If a marked stay crosses the threshold, ask about the threshold and the share of cost paid. If not, a higher share adds nothing, so ask about the threshold and the DRG payment.
+4. **The net change for that payer.** Price all its stays both ways.
+
+This article is general information, not legal, billing or medical advice. The invented examples leave out add-on payments, and rules change, so check the current manual and contract. The views are my own.
+
+## Sources
+
+Sources last checked December 27, 2026.
+
+1. Inpatient Hospital Services Billing Guide, definitions, “High outliers (DRG)” and “DRG outliers”. Washington State Health Care Authority; October 1, 2026. [hca.wa.gov](https://www.hca.wa.gov/assets/billers-and-providers/inpatient-hospital-bg-20261001.pdf)
+2. Medicaid Inpatient Hospital Services Fee-for-Service Payment Policy. Medicaid and CHIP Payment and Access Commission (MACPAC); December 2018. [macpac.gov](https://www.macpac.gov/wp-content/uploads/2016/03/Medicaid-Inpatient-Hospital-Services-Fee-for-Service-Payment-Policy.pdf)
+3. Gold JM, Hall M, Shah SS, et al. Long length of hospital stay in children with medical complexity. Journal of Hospital Medicine; 2016;11(11):750-756. PMID 27378587. [doi.org](https://doi.org/10.1002/jhm.2633)
+4. Hospital Price Transparency: Guidance on Encoding Outlier Contracting Clauses in a Hospital’s Machine-Readable File. Centers for Medicare & Medicaid Services; June 26, 2026. [cms.gov](https://www.cms.gov/files/document/encoding-outlier-contracting-clauses-hospital-machine-readable-file-508.pdf)
+5. Washington Administrative Code 182-550-3000, Payment method, subsection (6). Washington State Legislature. [app.leg.wa.gov](https://app.leg.wa.gov/wac/default.aspx?cite=182-550-3000)
+6. Ohio Administrative Code, Rule 5160-2-65, Inpatient hospital reimbursement, paragraphs (D) and (I). Effective January 10, 2026. [codes.ohio.gov](https://codes.ohio.gov/assets/laws/administrative-code/authenticated/5160/0/2/5160-2-65_20260110.pdf)
+7. 1 Texas Administrative Code § 355.8052, Inpatient Hospital Reimbursement, “Day and cost outlier adjustments”. Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/regulations/texas/1-Tex-Admin-Code-SS-355-8052)
+8. VonAchen P, Gaur D, Wickremasinghe W, et al. Assessment of Underpayment for Inpatient Care at Children’s Hospitals. JAMA Pediatrics; 2021;175(9):972-974. PMID 34047755. [doi.org](https://doi.org/10.1001/jamapediatrics.2021.1133)
+9. Hospital Payment Modernization Issue Paper: Documentation and Coding Improvements, revised draft. State of Connecticut; December 9, 2014. [portal.ct.gov](https://portal.ct.gov/dss/-/media/departments-and-agencies/dss/medicaid-hospital-reimbursement/ct_hpm_issue_paper_-_codingimprovements_20141209.pdf?rev=221147683a654ae7bc11f02a3bd38a9b)
+
+## Work on a payment change
+
+If your payers are moving from daily rates to DRGs, or you build software that estimates the effect, send a short note. The [advisory page](https://neelshahmd.com/advisory/) explains the other topics I cover.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+---
+
+Source: https://neelshahmd.com/writing/observation-status-ai-children/
+
+# Same child, new state: observation status and AI
+
+For children’s hospital leaders whose patients are mostly on Medicaid.
+
+By [Neel Shah, MD, MSc](https://neelshahmd.com/about/) Published December 29, 2026
+
+The opinions here are my own, not those of my employers.
+
+## One stay, two state rules
+
+A child on Medicaid is admitted with respiratory failure, needs high-flow oxygen and goes home three days later. The hospital usually has to bill the stay either as inpatient or as observation, an outpatient label for a patient still in a hospital bed. Judged on time alone, the stay qualifies as inpatient where Medicaid expects observation to end within 24 hours, and can be classified as observation where the limit is 72 hours.[1] The child, the illness and the treatment are the same; only the state differs.
+
+The example comes from a national review of state Medicaid policies published in December 2026. The review found that Medicaid expects observation to end within 24 hours in 16 states, within 48 hours in 22 states and Washington, DC, and within 72 hours in three. California and Hawaii have no observation policy, and the other seven vary or set no upper limit.[1] Time is only part of the answer: a payer can also test how sick the child was.
+
+The label affects how the hospital is paid. Observation is also common: among children’s hospital stays for common short-stay conditions in six states, 37 percent were observation from 2012 to 2019.[2]
+
+The label deserves extra attention where hospitals use AI tools to help set status, as one medical center has reported doing for adults.[3] A tool can read the chart correctly and still give the wrong answer, because it applied another state’s rule. A tool trained on past decisions may have learned other places’ rules, and the screen might not tell you.
+
+So before asking a vendor about accuracy, ask whose rule the tool applies.
+
+## What changes at the state line
+
+The published rules below differ in how long observation can last, when the clock starts and what counts as sick enough to admit. A health plan that runs Medicaid coverage in the same state may use different ones. In states that contract with such plans, 90 percent of children on Medicaid in 2023, not counting those who qualify through a disability, were enrolled in one.[4] Indiana’s manuals, for example, cover only fee-for-service patients, whose care the state pays for directly.[5,6]
+
+| Medicaid program | What the rule says |
+| --- | --- |
+| Federal Medicaid definition[7] | An inpatient is formally admitted and stays, or is expected to stay, 24 hours or more. |
+| Alabama[8] | Observation can be billed for 23 hours or less and, apart from maternity patients, only after an emergency room visit. |
+| South Dakota[9] | An inpatient stay must last at least 24 hours from the inpatient order, with listed exceptions. Emergency department and observation hours do not count. |
+| North Carolina[10] | After 30 hours of observation, the physician must discharge the patient or order inpatient status for payment to continue. |
+| New York[11] | Generally follows Medicare’s two-midnight rule: admit when the patient is expected to need hospital care across at least two midnights. Exceptions apply. |
+| Indiana, fee-for-service[5] | Observation can last up to 72 hours when the patient has not met admission criteria but the physician believes leaving would be a serious risk. |
+
+A tool that knows only the time limit could get a stay wrong. Indiana allows the longer observation only when a patient has not met its admission criteria, the state’s written test of how sick a patient must be.[5] For a child in fee-for-service Medicaid there, the manual asks for at least one item from its lists, which include intensive care, breathing trouble severe enough to incapacitate, intravenous medicine or fluids, and vital signs checked at least every two hours.[6] So the child in the opening example, if sick enough to meet one, could be inpatient in Indiana too.
+
+From January 1, 2027, Indiana will hold some fee-for-service inpatient claims with emergency room services for stays of 72 hours or less and review whether they should have been observation. Reviewers will also use InterQual, a licensed national set of admission criteria.[12]
+
+## Settle the payer and the rule before opening the software
+
+First, find who pays: the state’s Medicaid program, a private company running a Medicaid plan, or a commercial insurer. If the child crossed a state line for care, check which state’s program that is.
+
+Second, get that payer’s written rule. Note its date, its time limit, the event that starts the clock, and the set and version of admission criteria it uses.
+
+Third, if a private company runs the plan, find the admission criteria named in your hospital’s contract with it and in its provider manual. Federal rules bar the plan’s separate contract with the state from defining medically necessary services more narrowly than the state’s Medicaid program does.[13] If the plan’s test looks tighter, ask your contracting team or counsel. The plan may answer that status is a payment question, settled by your contract.
+
+## Five questions for the vendor
+
+1. **Whose rule does the tool apply?** Ask to see the rule it holds for your state’s Medicaid program and for each Medicaid plan you bill, with its criteria set (such as InterQual or MCG), version and last update. Then have the vendor run one stay under two payers’ rules, to see whether the answer changes when it should. If the tool holds no payer’s rule and only scores how sick the patient is, ask who applies the rule afterward and who chose the cutoff.
+2. **What was it trained to predict?** The status a hospital assigned, the status a payer paid and a physician reviewer’s decision are three different targets. In one study of children’s hospitals, observation ranged from 0 to 67 percent of a hospital’s stays in 2019, after adjustment for patient differences.[14] That range alone does not show how much comes from hospital habit and how much from state or payer rules. A model trained on assigned status may copy both as if they were facts about the child’s illness.
+3. **How did it perform in children, at hospitals that did not supply its training data?** A 2025 study of one commercial tool covered 630 patients at a single medical center, excluded everyone under 18 and judged the tool against the status recorded at discharge.[3]
+4. **Are its percentages accurate?** When the tool says 80 percent likely to be inpatient, about 80 of 100 such stays should be inpatient. This is called calibration, and it can fail when a model moves to a new setting.[15] Ask for it to be checked on children’s stays judged under your rule. If the tool gives only a score or a label, ask what share of children’s stays at each level turned out to be inpatient.
+5. **Who makes the decision?** The tool should show the chart evidence and the rule it used, then leave the decision to a physician. When a Medicaid plan denies or reduces a requested service, federal rules require a person with appropriate expertise to decide.[13]
+
+Start testing on your own patients only once the vendor can show your payers’ rules, results in children at outside hospitals and a physician making the final decision.
+
+This article is general information, not legal, billing or medical advice. State rules change, so check the current manual. The views are my own.
+
+## Sources
+
+Sources last checked December 27, 2026.
+
+1. Yoon AS, Allard BC, Jurgens V, et al. Observation Status Under Medicaid: Wide State Variation Carries Consequences For Pediatric Care. Health Affairs Forefront; December 22, 2026. [doi.org](https://doi.org/10.1377/forefront.20261218.507547)
+2. Tian Y, Macy ML, Hockenberry JM, et al. Rising Use of Observation Status for Pediatric Populations in Six States, 2012-2019. Academic Pediatrics; 2026;26(5):103335. PMID 42107595. [doi.org](https://doi.org/10.1016/j.acap.2026.103335)
+3. Watson LE, Light RA, Shaver C. Ability of artificial intelligence to correctly predict inpatient versus observation hospital discharge status. Proceedings (Baylor University Medical Center); 2025;38(5):662-665. PMID 40821473. [doi.org](https://doi.org/10.1080/08998280.2025.2524877)
+4. 10 Things to Know About Medicaid Managed Care. KFF; March 23, 2026. [kff.org](https://www.kff.org/medicaid/10-things-to-know-about-medicaid-managed-care/)
+5. Outpatient Facility Services, provider reference module, version 8.0. Indiana Health Coverage Programs; October 20, 2025. [in.gov](https://www.in.gov/medicaid/providers/files/modules/outpatient-facility-services.pdf)
+6. Inpatient Hospital Services, provider reference module, version 7.6. Indiana Health Coverage Programs; November 17, 2026. [in.gov](https://www.in.gov/medicaid/providers/files/modules/inpatient-hospital-services.pdf)
+7. 42 CFR § 440.2, Specific definitions. Code of Federal Regulations, October 1, 2025 edition. [govinfo.gov](https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/xml/CFR-2025-title42-vol4-sec440-2.xml)
+8. Alabama Administrative Code, chapter 560-X-7, Hospitals, rules .15, .16 and .17. Alabama Medicaid Agency. [admincode.alaleg.gov](https://admincode.alaleg.gov/api/chapter/560-X-7)
+9. Billing and Policy Manual: Inpatient Hospital Services. South Dakota Medicaid; updated November 2026. [dss.sd.gov](https://dss.sd.gov/docs/medicaid/providers/billingmanuals/Institutional/Inpatient_Hospital_Services.pdf)
+10. Clinical Coverage Policy 2A-1: Acute Inpatient Hospital Services, section 3.2.1 and Attachment B. NC Medicaid; amended January 1, 2026. [medicaid.ncdhhs.gov](https://medicaid.ncdhhs.gov/2a-1-acute-inpatient-hospital-services/download?attachment)
+11. Inpatient Policy Guidelines, version 2026-1. New York State Medicaid Program; April 30, 2026. [emedny.org](https://www.emedny.org/ProviderManuals/Inpatient/PDFS/Inpatient_Policy_Guidelines.pdf)
+12. New emergency inpatient medical review process implemented for short-stay inpatient admissions, bulletin BT2026190. Indiana Health Coverage Programs; November 17, 2026. [in.gov](https://www.in.gov/medicaid/providers/files/bulletins/BT2026190.pdf)
+13. 42 CFR § 438.210, Coverage and authorization of services. Code of Federal Regulations, October 1, 2025 edition. [govinfo.gov](https://www.govinfo.gov/content/pkg/CFR-2025-title42-vol4/xml/CFR-2025-title42-vol4-sec438-210.xml)
+14. Tian Y, Hall M, Ingram ME, et al. Trends and Variation in the Use of Observation Stays at Children’s Hospitals. Journal of Hospital Medicine; 2021;16(11):645-651. PMID 34328847. [doi.org](https://doi.org/10.12788/jhm.3622)
+15. Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW. Calibration: the Achilles heel of predictive analytics. BMC Medicine; 2019;17(1):230. PMID 31842878. [doi.org](https://doi.org/10.1186/s12916-019-1466-7)
+
+## Work on status questions
+
+I am open to advising children’s hospital leaders on status, denials and the AI tools used for them. The [advisory page](https://neelshahmd.com/advisory/) explains the topics I cover. When a status dispute goes to a call with the health plan, [see how to count the result](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/).
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+---
+
+Source: https://neelshahmd.com/writing/pediatric-prior-authorization-ai/
+
+# Prior-authorization AI for children: five tests before you trust it
+
+For children’s hospital leaders and the companies that build these tools.
+
+By [Neel Shah, MD, MSc](https://neelshahmd.com/about/) Published December 29, 2026
+
+The opinions here are my own, not those of my employers.
+
+## Why are children a blind spot?
+
+Some insurers now use AI to help review requests for care.[1] I found no published test that reports how well it judges real requests for children. Prior authorization is an insurer’s approval before care. The main question is medical necessity: whether a patient needs the care a doctor requested. Insurers also review care under way,[1] such as hospital stays, and the same tests apply.
+
+A 2026 review of 16 studies of AI in prior authorization found that most reported little by patient subgroup; it describes no results for children.[2] In a 2026 preprint (not peer reviewed), a company testing its own tool left patients 21 and younger out of its age comparison because there were too few.[3] Another preprint tested whether AI could submit genetic-test requests and stop when a record was flawed or did not support the test.[4] Its patients were computer-generated children, about 3 to 15 years old in the study’s published code.[5] I may have missed studies.
+
+In 2024 the federal Government Accountability Office examined Medicaid prior authorization in five states. None reviewed children’s data separately from adults’.[6] In 2026 the Centers for Medicare & Medicaid Services (CMS) suggested states consider doing so.[7]
+
+In an invented example, a tool is wrong on 4 percent of 900 adult requests and 20 percent of 100 children’s. Its overall error rate, 5.6 percent, hides that it is wrong on one in five requests for children.
+
+## Which five tests should you run?
+
+Keep real cases in a system approved for patient data, and repeat the tests when the software or criteria change. Tests 1 to 4 fit both the tools hospitals use to prepare requests and the tools insurers use to review them. Ask insurers to run them and share results. Run test 5 regardless.
+
+### 1. Check the summary against the chart
+
+AI can write the summary an insurer’s reviewer reads,[1] so a fact it drops may never be seen. At one children’s hospital in 2025, 50 clinicians checked 129 AI-written summaries of their own patients’ stays. They found omissions in 24 percent, inaccuracies in 41 percent and invented content in 21 percent, but rated the likely harm as low.[8] The study did not cover insurance decisions.
+
+Pull 30 decided requests for children at random. Have a clinician who has not seen the AI output list the facts each decision depends on. Count what the tool dropped, got wrong or invented. If any error would change a decision, do not use the tool until the vendor fixes the cause and it passes on 30 new cases. Even with no errors in 30, the true rate could still be as high as 1 in 10 (95 percent confidence).
+
+### 2. Change one fact and run the case again
+
+Take an invented child in the hospital with pneumonia, on two liters of oxygen. One chart says she uses that much at home, another that she has never needed oxygen, and a third does not say. The tool should treat the first two differently and ask about the third.
+
+Then keep a heart rate of 145 and change the birth date and weight. In healthy children the median is about 145 at one month and 113 by two years,[9] so the tool should read 145 as fast at two years but not at one month.
+
+Count how often the tool carries on despite a missing or conflicting fact, and how often it stops when nothing is wrong. In the genetic-testing preprint, researchers planted several kinds of problem. In one setup, the best model stopped for the right reason in at most 37 percent of flawed cases. In another, with different access and instructions, one model caught 91 percent of the problems but also stopped on every clean record.[4] So test the setup you will use, clean cases included.
+
+People miss problems too, so have a colleague do your test cases without AI, and compare.
+
+### 3. Split the results by age and complexity
+
+Ask the vendor for error rates by age group and in children with several chronic conditions, alongside adult rates and case counts. If it has only one overall figure, treat the tool as untested in children.
+
+MACPAC, the commission that advises Congress on Medicaid, heard from states and plans that their tools do not deny requests on medical grounds.[10] Such a tool can still approve wrongly or cause delay, so ask how often it wrongly approves, wrongly denies or sends a case to a human reviewer without need.
+
+Then ask who decided the right answer. A plan’s past decisions can include mistakes the tool has copied; a pediatric reviewer who has not seen the tool’s answer is a better yardstick. Many tools apply written criteria,[10] and at least one published set has separate adult and pediatric versions.[11] Ask which set and version the tool used for each child, and have the reviewer judge whether it fit the child and was applied correctly.
+
+### 4. See whether it applies the children’s rule
+
+Medicaid covers more for patients under 21 than for adults, through Early and Periodic Screening, Diagnostic, and Treatment (EPSDT). The standard is whether care is needed to “correct or ameliorate” the child’s condition, which includes keeping it from getting worse. CMS says each case must be decided individually: a set number of therapy visits may trigger a review but not act as a cap. States should ensure software follows this rule.[12]
+
+Try two Medicaid cases: one whose chart explains why a child needs more therapy visits than usual, and one where therapy maintains function without improving it. A hospital’s tool should state the reason in the request; an insurer’s tool fails if it recommends denial for visit count or lack of improvement. If it passes the case to a human reviewer, it should show the chart’s reason and the children’s standard.
+
+### 5. Trace each denial to a person
+
+Pick ten denials of children’s requests based on medical necessity, not missing paperwork. Ask the plan who decided each one, with what expertise, what they read and whether AI took part. The private plans that run much of Medicaid must already have denials made by someone with appropriate expertise.[13] If a plan cannot name that person, tell the state Medicaid agency, and appeal any denial you think is wrong before the deadline. The family can request the records and criteria behind such a denial for free.[14]
+
+In June 2026 MACPAC recommended that CMS clarify that automation alone may not deny care, and that states require plans to disclose its use. The recommendations are not yet binding. Some states already require human review of commercial plans’ denials, but details vary.[10] Check your state’s law, then ask that your health-plan contracts require disclosure of automation and human review of every medical-necessity denial.
+
+## What do we still not know?
+
+I found no study showing AI raises denial rates. A 2026 paper reported that none had compared rates with and without AI,[15] and MACPAC found no Medicaid data.[10]
+
+To help close that gap, record each child’s age, plan, decision, appeal result and any disclosed AI use.
+
+This article is general information, not legal, billing or medical advice. The views are my own.
+
+## Sources
+
+Sources last checked December 27, 2026.
+
+1. Mello MM, Trotsyuk A, Djiberou Mahamadou AJ, Char D. Toward Responsible AI in Health Insurance Decision-Making (policy brief). Stanford Institute for Human-Centered AI; February 2026. [hai.stanford.edu](https://hai.stanford.edu/assets/files/hai-policy-brief-toward-responsible-ai-in-health-insurance.pdf)
+2. Mousavi T, Tohme Shaya F, Cooke CE. Artificial intelligence in prior authorization and coverage decisions: A systematic review of methods, evidence gaps, and future implications for patient access. Journal of Managed Care & Specialty Pharmacy; 2026;32(9):1135-1153. PMID 42640127. [doi.org](https://doi.org/10.18553/jmcp.2026.32.9.1135)
+3. Selvaraj SP, Mahmoud K, Iravane A. Anterior’s Approach to Fairness Evaluation of Automated Prior Authorization System. arXiv (preprint, written by the vendor), 2603.14631; March 15, 2026. [arxiv.org](https://arxiv.org/abs/2603.14631)
+4. Nie M, Chung W, Waxler J, et al. Hard to Halt: Automation Bias in Agent-Driven Sequencing Prior Authorization Workflows. medRxiv (preprint), version 3; December 2, 2026 (first posted June 18, 2026). PMID 42369474. [doi.org](https://doi.org/10.64898/2026.06.16.26355782)
+5. Source code for the study in source 4: synthetic patient generator (groundtruth.py). GitHub; read December 27, 2026. [github.com](https://raw.githubusercontent.com/stormliucong/wes-wgs-pa-app/main/scripts/1_data_generation/groundtruth.py)
+6. Medicaid: Managed Care Plans’ Prior Authorization Decisions for Children Need Additional Oversight (GAO-24-106532). U.S. Government Accountability Office; April 2024. [gao.gov](https://files.gao.gov/reports/GAO-24-106532/index.html)
+7. Medicaid and CHIP Managed Care Monitoring and Oversight (CMCS Informational Bulletin). Centers for Medicare & Medicaid Services; March 12, 2026. [medicaid.gov](https://www.medicaid.gov/federal-policy-guidance/downloads/cib03112026.pdf)
+8. Kim JE, Hron JD, Kats DJ, et al. A Real-World Evaluation of Large Language Model-Generated Hospital Courses in Pediatrics. Hospital Pediatrics; 2026;16(12):1050-1057. PMID 42686199. [doi.org](https://doi.org/10.1542/hpeds.2026-009216)
+9. Fleming S, Thompson M, Stevens R, et al. Normal ranges of heart rate and respiratory rate in children from birth to 18 years of age: a systematic review of observational studies. Lancet; 2011;377(9770):1011-1018. PMID 21411136. [doi.org](https://doi.org/10.1016/S0140-6736(10)62226-X)
+10. Automation in Medicaid Prior Authorization, chapter 2 of the June 2026 report to Congress. Medicaid and CHIP Payment and Access Commission; 2026. [macpac.gov](https://www.macpac.gov/wp-content/uploads/2026/07/Chapter-2-Automation-in-Medicaid-Prior-Authorization.pdf)
+11. InterQual Criteria (publisher’s product brochure). Change Healthcare; 2021. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/InterQual_Criteria._Download.pdf)
+12. Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) Guide for States: Coverage in the Medicaid Benefit for Children, sections III and V, and the appendix. Centers for Medicare & Medicaid Services; May 2026. [medicaid.gov](https://www.medicaid.gov/medicaid/benefits/downloads/epsdt-coverage-guide.pdf)
+13. 42 CFR § 438.210, Coverage and authorization of services, paragraph (b)(3). Electronic Code of Federal Regulations. [ecfr.gov](https://www.ecfr.gov/current/title-42/section-438.210)
+14. 42 CFR § 438.404, Timely and adequate notice of adverse benefit determination, paragraph (b)(2). Code of Federal Regulations, 2024 edition. [govinfo.gov](https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/xml/CFR-2024-title42-vol4-sec438-404.xml)
+15. Mello MM, Trotsyuk AA, Mahamadou AJD, Char D. The AI Arms Race In Health Insurance Utilization Review: Promises Of Efficiency And Risks Of Supercharged Flaws. Health Affairs; 2026;45(1):6-13. PMID 41494115. [doi.org](https://doi.org/10.1377/hlthaff.2025.00897)
+
+## Test a prior-authorization tool
+
+I am open to advising children’s hospital leaders on denials and the AI tools used for them. The [advisory page](https://neelshahmd.com/advisory/) explains the topics I cover. When a denial goes to a call with the health plan, [see how to count the result](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/).
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+---
+
+Source: https://neelshahmd.com/writing/peer-to-peer-win-rate/
+
+# When a 90% peer-to-peer win rate is also 45%
+
+For children’s hospital executives and physician advisors who are shown a single win rate.
+
+By [Neel Shah, MD, MSc](https://neelshahmd.com/about/) Published December 29, 2026
+
+The opinions here are my own, not those of my employers.
+
+## The same 45 wins make two different rates
+
+Suppose a hospital receives 100 denials that it could dispute by phone. It challenges 50 and gets 45 reversed, so it wins 90 percent of its calls and 45 percent of its denials.[1] If your report shows only the 90 percent, you cannot see the 50 denials nobody challenged.
+
+The calls are known as peer-to-peers: a hospital doctor asks an insurer’s doctor to reverse a denial, which is a refusal to pay for care. Medicaid plans may also offer the call earlier, when they intend to deny.[2] The example is hypothetical and comes from a company that hospitals pay to make these calls. In it, a second hospital challenges 95 of its 100 denials and wins 71.[1]
+
+| The company’s example[1] | Wins per call made | Wins per denial received |
+| --- | --- | --- |
+| First hypothetical hospital | 45 of 50, or 90%[1] | 45 of 100, or 45%[1] |
+| Second hypothetical hospital | 71 of 95, or 75%[1] | 71 of 100, or 71%[1] |
+
+Wins per call alone ranks the first hospital higher, although the second gets 26 more denials reversed.
+
+## Show both rates, with their counts
+
+Wins per call tells you how the calls went. Wins per denial tells you what share your team reversed of all the denials open to a call, including those nobody called about.
+
+Some denials are correct, so 100 percent is the wrong goal. A low figure is a reason to review the denials your team accepted.
+
+Before comparing pediatric figures, check what each rate is a share of. One children’s health system reported winning 75 percent of its peer-to-peers.[3] A denials manager at another children’s hospital reported winning 65 to 70 percent of appealed denials.[4] A pediatric project at a community hospital reported that 76 percent of denials were reversed, by call or in writing.[5] The three cannot be ranked: the first is a share of calls, the second a share of appeals, which may include calls, and the third a share of denials, reversed by either route.
+
+Write down the counting rules, including whether a partial reversal is a win. If some calls come before a denial is issued, count intended and issued denials together or report the two separately. Count a call as made only if it ended in a decision, and show unfinished calls separately. The dashboard I built counts calls this way. You can [try the counting rules on invented data](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/). Neither rate is final: a denial upheld on a call is sometimes reversed by written appeal.[4]
+
+## A high win rate can be a warning
+
+Say your team wins nine calls in ten. It may be calling only on its surest cases, which the second rate can show. If it challenged nearly all the denials open to a call and still won nine in ten, picking easy cases explains little, and you should ask why those denials were issued. The first review may have been poor, or your records may have left something out.
+
+A federal inspector general’s report shows how hard a high rate is to read. In June 2024, 19 companies that sell Medicare Advantage, the private version of Medicare, reversed 95 percent of the skilled nursing facility denials that were appealed (2,313 of 2,445). Only 18 percent of 13,458 denials were appealed, so these may have been the strongest cases. The inspector general still said the rate indicates that some patients were first denied care they needed, but added that these data alone cannot show how many denials were wrong. It also said providers may be adding documents on appeal that the first request left out.[6] These were formal Medicare appeals, so 95 percent is no target for a children’s hospital’s calls.
+
+The rate alone cannot say which cause you have, and the repairs differ. Raise wrong first decisions with the insurer, and missing facts with the people who write notes and send records.
+
+One question after each win helps separate the two: what did the insurer’s doctor learn on the call that was not in the records already sent? Take an invented infant with bronchiolitis, a viral lung infection, who already needed oxygen when the records went out. If the records said so, the first review failed; if not, the records did. Sometimes neither failed: the patient got sicker later, the doctors judged the same facts differently, or a skilled caller made the difference.
+
+## A win rate does not carry over to unchallenged denials
+
+Applying the 90 percent rate to the 50 denials nobody challenged would suggest 45 missed wins. That assumes the two groups are alike, although someone chose which denials to challenge. A team that picks its strongest cases will win less often on the rest, while one that skips cases because no doctor was free may be leaving strong ones behind.
+
+In the company’s example, assume the second hospital made the same 50 calls as the first, won the same 45, and then called on 45 more denials. It won 26 of those, or 58 percent, far below the 90 percent on the first 50.[1]
+
+Software needs the same caution. A 2025 study at one health system built a model to find denials that its physician advisors, the doctors who review disputes, had accepted but could have won. It learned from 2,225 denials that had been appealed, about 80 percent of them won. It was tested on other appealed denials, but the main text reports no test on accepted ones, the cases it was meant to find, and does not say whether patients included children. After the model went into use, monthly appeals doubled and reversals nearly doubled, but a Medicare rule change and process changes came at the same time, so the model’s share of the gain is unknown.[7] If a vendor quotes you a predicted win rate, ask whether anyone checked it on cases your team would have let go.
+
+To check your own denials, have an uninvolved physician advisor review a random sample of unchallenged ones and mark which deserved a call.
+
+## What should you ask your team for?
+
+Ask for one page on one set of denials, with the counts:
+
+1. **Wins per call made,** counting only calls that ended in a decision.
+2. **Wins per denial received,** beside it: denials reversed on the call, as a share of every denial, issued or intended, that was open to one.
+3. **Denials open to a call but without a completed one,** with the reason: a decision to accept, a missed deadline, no doctor available, an unfinished call, or sent straight to written appeal. Count denials that the insurer’s rules closed to a call separately.
+4. **Final outcomes after written appeal** for the denials that calls did not reverse, with total denials per 100 admissions.
+5. **Wins sorted by cause:** the first review missed a fact, the records left one out, the patient’s condition changed, or the doctors judged the same facts differently.
+
+If only wins per call is high, start with the third and fourth lines. If both rates are high, start with the fifth, because those denials might have been prevented.
+
+This article is general information, not legal, billing or medical advice. The views are my own.
+
+## Sources
+
+Sources last checked December 27, 2026.
+
+1. Thompson L. Are You Avoiding Unavoidable Denials? Brundage Group (company blog; the company sells peer-to-peer services). [brundagegroup.com](https://brundagegroup.com/are-you-avoiding-unavoidable-denials/)
+2. Prior Authorization in Medicaid. Issue brief. Medicaid and CHIP Payment and Access Commission (MACPAC); August 2024. [macpac.gov](https://www.macpac.gov/wp-content/uploads/2024/08/Prior-Authorization-in-Medicaid.pdf)
+3. Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. The Hospitalist; April 1, 2024. [the-hospitalist.org](https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/)
+4. Miller J. How to Fight Denials. Clinician.com; May 1, 2023. Trade press interview. [clinician.com](https://www.clinician.com/articles/how-to-fight-denials)
+5. Lind C, Gay J, Naguib M, Patel A, Johnson DP. Making It Count: A Quality Improvement Project to Improve Pediatric Hospital Billing at a Community Hospital. Hospital Pediatrics; 2026;16(11):e860-e866. PMID 42702391. Only the abstract is relied on here. [doi.org](https://doi.org/10.1542/hpeds.2026-009324)
+6. Medicare Advantage Organizations Overturned Nearly All Appealed Prior Authorization Denials for Skilled Nursing Facility Admission, Raising Concerns About Initial Denials, OEI-09-24-00331. Office of Inspector General, U.S. Department of Health and Human Services; June 2026. [oig.hhs.gov](https://oig.hhs.gov/documents/audit/11694/OEI-09-24-00331.pdf)
+7. Owolabi T. Transforming appeal decisions: machine learning triage for hospital admission denials. JAMIA Open; 2025;8(1):ooaf016. PMID 40008183. [doi.org](https://doi.org/10.1093/jamiaopen/ooaf016)
+
+## Work on denial reporting
+
+I am open to advising children’s hospital leaders on denials, peer-to-peer programs and the AI tools used for them. The [advisory page](https://neelshahmd.com/advisory/) explains the topics I cover.
 
 [Send an inquiry](https://neelshahmd.com/contact/)
 
@@ -965,8 +1568,7 @@ This site belongs to Neel Shah, MD, MSc, a pediatric critical care physician at 
 - [ORCID](https://orcid.org/0000-0001-8873-6482)
 - [LinkedIn](https://www.linkedin.com/in/drneelshah)
 - [GitHub](https://github.com/neelshah4)
-- [WashU research profile](https://profiles.wustl.edu/en/persons/neel-shah/)
-- [Doximity](https://www.doximity.com/pub/neel-shah-md-8cd98ac5)
+- [Doximity](https://www.doximity.com/pub/neel-shah-md-8e9116a3)
 - [ResearchGate](https://www.researchgate.net/profile/Neel-Shah-40)
 - [X](https://x.com/ShahNeel)
 - [Wikidata](https://www.wikidata.org/wiki/Q98723788)
@@ -974,7 +1576,7 @@ This site belongs to Neel Shah, MD, MSc, a pediatric critical care physician at 
 
 ## Disclosures
 
-- Advisory, speaking and AI-validation work offered on this site is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital, and neither institution endorses it.
+- The opinions and work on this site are my own, not those of my employers. Washington University in St. Louis and St. Louis Children’s Hospital do not sponsor or endorse this site or the advisory, speaking and AI-validation work offered on it.
 - Washington University in St. Louis and St. Louis Children’s Hospital are named on this site only as my employers.
 - I hold no outside roles and no equity in health-AI or utilization-management companies.
 - The teaching tools are for education only and are not medical devices.
@@ -1001,3 +1603,101 @@ Send a short note about advisory work for a children’s hospital, clinical vali
 - Board certified in Clinical Informatics, American Board of Preventive Medicine
 
 [Inquiry form](https://neelshahmd.com/contact/). Do not send patient information.
+
+---
+
+Source: https://neelshahmd.com/privacy/
+
+# Privacy policy
+
+This site shows no ads and sells no data. It collects personal details only when you send an inquiry.
+
+In effect from December 27, 2026
+
+## Who runs this site
+
+I do: Neel Shah, MD, MSc, a physician in St. Louis, Missouri. This is my own site. It does not belong to my employers.
+
+## What you send me
+
+The [inquiry form](https://neelshahmd.com/contact/) asks for your name and organization, your email address, what you run, what you need and, if you wish, your timeline. I use these details to read and answer your inquiry, and for nothing else unless you agree.
+
+**Do not send patient information.** The form is not built to protect it.
+
+## Who else handles an inquiry
+
+- **Web3Forms** receives the form and emails it to me. It may also record your IP address, browser type, the time and the page you came from. It uses outside companies for hosting and spam checks, and the spam checks may receive your IP and email address. Some of these companies are outside the United States. See the [Web3Forms privacy policy](https://web3forms.com/privacy).
+- **hCaptcha** checks that a person, not a program, is sending the form. It loads only when you start to fill in the form. It then receives your IP address and information about your browser and how you use the page. See the [hCaptcha privacy policy](https://www.hcaptcha.com/privacy).
+- **My email provider** stores the message once it reaches me.
+
+## What is recorded when you only read
+
+GitHub hosts this site and logs each visitor’s IP address for security. See [GitHub’s note on data collection](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages).
+
+I use no visitor analytics.
+
+## Cookies
+
+My own pages set no cookies. When you start to fill in the inquiry form, hCaptcha and the network that delivers it may set security cookies to tell people from bots. You can block them in your browser, but the form may then not send.
+
+Because no advertising or tracking cookies are used, there is no cookie banner. The site behaves the same way whether or not your browser sends a Do Not Track signal. No advertising network collects information about you here.
+
+## How long inquiries are kept
+
+Web3Forms deletes stored inquiries after three years unless I delete them sooner. I keep the email for as long as I need it to answer you and to keep a record of any work we do.
+
+## See, correct or delete what you sent
+
+Reply to any email I have sent you, or use the [inquiry form](https://neelshahmd.com/contact/), and tell me what you want done. I may need to confirm that the request comes from you. This applies wherever you live.
+
+## Children
+
+This site is written for professionals. I do not knowingly collect information from children.
+
+## Links and changes
+
+Other sites linked from here, including my teaching tools and professional profiles, have their own policies. If this policy changes, I will post the new version on this page with a new date.
+
+---
+
+Source: https://neelshahmd.com/terms/
+
+# Terms of use
+
+This site describes my professional work. It does not give medical care or medical advice.
+
+In effect from December 29, 2026
+
+By using this site, you agree to these terms. If you do not agree, please do not use it.
+
+## No medical advice
+
+Everything here is general information for professionals. Reading it, using a tool or sending an inquiry does not make you or your child my patient. Ask your own clinician about any medical question. **In an emergency, call 911 or your local emergency number.**
+
+## No legal, billing or coverage advice
+
+Payment and coverage rules differ by state, health plan and date. Check the current rule before you act on anything you read here.
+
+## Teaching tools and demos
+
+The teaching tools are for education only. They are not medical devices, and they must not be used to decide care for a patient. The utilization management demos use invented data and describe no real hospital, health plan or patient.
+
+## Inquiries
+
+An inquiry does not create a contract or a consulting, professional or confidential relationship. Any work starts only after a written agreement. Do not send patient information or anything confidential.
+
+## My opinions
+
+The opinions on this site are my own, not those of my employers. My employers do not sponsor or endorse this site.
+
+## Using this content
+
+Unless a page says otherwise, I own the text and design of this site. You may link to it and quote short passages with credit. Search engines and AI systems may read, index, summarize and train on the pages of this site; when an answer uses one, please name me and link to it. Please ask before you republish a whole page. Papers belong to their publishers, and the teaching tools carry their own license where they are hosted.
+
+## Accuracy, links and responsibility
+
+I work to keep this site correct, but it may contain errors or go out of date. It is provided as it is, without warranties. To the extent the law allows, I am not responsible for losses that come from using it, or for the content of other sites linked from here.
+
+## Changes and privacy
+
+If these terms change, I will post the new version on this page with a new date. The [privacy policy](https://neelshahmd.com/privacy/) explains what the site collects.

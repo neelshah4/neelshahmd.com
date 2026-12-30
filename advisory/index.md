@@ -1,5 +1,5 @@
 ---
-title: "Pediatric Physician Advisor: Status, Denials | Neel Shah, MD"
+title: "Pediatric Physician Advisor: Status, Denials | Neel Shah"
 description: "Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome."
 canonical: "https://neelshahmd.com/advisory/"
 author: "Neel Shah, MD, MSc"
@@ -30,7 +30,7 @@ Medicaid covers nearly 4 in 10 US children.[6]
 
 Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.[5] The rule depends on who pays, so ask that first. Medicare’s two-midnight rule covers payment under Medicare Part A.[7]
 
-[Compare a daily rate with one payment per stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)
+[Which status rule applies to a child](https://neelshahmd.com/writing/observation-status-ai-children/) [Compare a daily rate with one payment per stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)
 
 What I would review
 

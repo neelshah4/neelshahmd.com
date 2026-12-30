@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en" data-palette="olive" data-photo="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What to ask for besides the AUROC | Neel Shah, MD</title>
+  <meta name="description" content="A model can rank patients well and still raise mostly false alarms. What AUPRC, calibration and positive predictive value add to one AUROC.">
+  <link rel="canonical" href="https://neelshahmd.com/writing/beyond-auroc/">
+  <link rel="alternate" type="text/markdown" href="https://neelshahmd.com/writing/beyond-auroc/index.md">
+  <link rel="alternate" type="application/atom+xml" title="Writing by Neel Shah, MD, MSc" href="https://neelshahmd.com/feed.xml">
+  <meta name="author" content="Neel Shah, MD, MSc">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="What to ask for besides the AUROC | Neel Shah, MD">
+  <meta property="og:description" content="A model can rank patients well and still raise mostly false alarms. What AUPRC, calibration and positive predictive value add to one AUROC.">
+  <meta property="og:url" content="https://neelshahmd.com/writing/beyond-auroc/">
+  <meta property="og:image" content="https://neelshahmd.com/assets/og/og-olive-studio.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Neel Shah, MD, MSc: name card with headshot.">
+  <meta property="og:site_name" content="Neel Shah, MD, MSc">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:published_time" content="2026-12-29">
+  <meta property="article:modified_time" content="2026-12-29">
+  <meta property="article:author" content="https://neelshahmd.com/about/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+      .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://neelshahmd.com/writing/beyond-auroc/#article",
+  "headline": "What to ask for besides the AUROC",
+  "description": "A model can rank patients well and still raise mostly false alarms. What AUPRC, calibration and positive predictive value add to one AUROC.",
+  "url": "https://neelshahmd.com/writing/beyond-auroc/",
+  "mainEntityOfPage": "https://neelshahmd.com/writing/beyond-auroc/",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "inLanguage": "en-US",
+  "author": {
+    "@type": "Person",
+    "@id": "https://neelshahmd.com/#person",
+    "name": "Neel Shah",
+    "honorificSuffix": "MD, MSc",
+    "url": "https://neelshahmd.com/about/"
+  },
+  "publisher": {
+    "@id": "https://neelshahmd.com/#person"
+  },
+  "isPartOf": {
+    "@id": "https://neelshahmd.com/#website"
+  },
+  "citation": [
+    "https://doi.org/10.1001/jamanetworkopen.2026.0181",
+    "https://doi.org/10.1186/s13054-015-0999-1",
+    "https://doi.org/10.1371/journal.pone.0118432",
+    "https://doi.org/10.1097/PCC.0000000000003752",
+    "https://doi.org/10.1016/j.landig.2025.100916",
+    "https://proceedings.neurips.cc/paper_files/paper/2024/hash/4df3510ad02a86d69dc32388d91606f8-Abstract-Conference.html",
+    "https://doi.org/10.1186/s12916-019-1466-7"
+  ],
+  "alternativeHeadline": "What to ask for besides the AUROC",
+  "image": "https://neelshahmd.com/assets/og/og-olive-studio.png",
+  "wordCount": 1200,
+  "keywords": [
+    "AUROC",
+    "AUPRC",
+    "calibration",
+    "positive predictive value",
+    "clinical prediction models",
+    "class imbalance"
+  ],
+  "isAccessibleForFree": true,
+  "usageInfo": "https://neelshahmd.com/terms/",
+  "breadcrumb": {
+    "@id": "https://neelshahmd.com/writing/beyond-auroc/#breadcrumbs"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://neelshahmd.com/writing/beyond-auroc/index.md"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://neelshahmd.com/writing/beyond-auroc/#breadcrumbs",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://neelshahmd.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Writing",
+      "item": "https://neelshahmd.com/writing/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "What to ask for besides the AUROC",
+      "item": "https://neelshahmd.com/writing/beyond-auroc/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://www.doximity.com/pub/neel-shah-md-8e9116a3",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788",
+        "https://profiles.wustl.edu/en/persons/neel-shah/"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-chrome>
+  <div class="head-row">
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
+    <nav class="keynav" aria-label="Primary">
+      <ul data-copy="global.nav">
+        <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
+        <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+        <li><a href="/research/" data-nav="/research/">Research</a></li>
+        <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
+      <div class="morph" data-morph>
+        <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
+        <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
+        <div class="morph-panel" id="morph-panel" hidden>
+          <span class="morph-bg" aria-hidden="true"></span>
+          <div class="morph-body">
+            <nav aria-label="All pages">
+              <ul class="morph-pages" data-copy="global.nav">
+                <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
+                <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+                <li><a href="/research/" data-nav="/research/">Research</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+                <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+                <li><a href="/writing/" data-nav="/writing/" aria-current="page">Writing</a></li>
+                <li><a href="/about/" data-nav="/about/">About</a></li>
+                <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+              </ul>
+            </nav>
+            <p class="morph-label" id="morph-profiles">Profiles</p>
+            <ul class="morph-profiles" aria-labelledby="morph-profiles" data-copy="global.sameAs">
+              <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+              <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+              <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="morph-scrim" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <article aria-labelledby="art-h">
+    <header class="page-hero">
+      <div class="wrap">
+        <h1 class="page-title" id="art-h" data-copy="writing.beyond-auroc.h1">What to ask for besides the AUROC</h1>
+        <p class="intro" data-copy="writing.beyond-auroc.dek">For hospital leaders and clinicians reading a performance slide for a prediction model.</p>
+        <p class="byline">
+          <span>By <a href="/about/" rel="author">Neel Shah, MD, MSc</a></span>
+          <span>Published <time datetime="2026-12-29">December 29, 2026</time></span>
+          
+        </p>
+        <p class="own-opinion" data-copy="writing.beyond-auroc.disclaimer">The opinions here are my own, not those of my employers.</p>
+      </div>
+    </header>
+
+    <div class="section panel">
+      <div class="wrap">
+        <div class="prose">
+          <h2 style="margin-top:0" data-copy="writing.beyond-auroc.body">How can a score near 0.9 come with mostly false alarms?</h2>
+          <p data-copy="writing.beyond-auroc.body" data-review>In a 2026 study of adults at four US health systems, an updated Epic sepsis model scored 0.82 to 0.92 on the AUROC, a measure of how well a model ranks patients, where 1.0 is perfect. At the cutoff examined (the score that triggers a flag), only 13 to 26 percent of the hospital visits it flagged met the study’s definition of sepsis.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> The rest were false alarms.</p>
+          <p data-copy="writing.beyond-auroc.body" data-review>The AUROC (area under the receiver operating characteristic curve) is the chance that a model scores a randomly chosen patient who has the outcome above one who does not.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup> So ask for three more numbers at the cutoff you would use: sensitivity (the share of cases caught), how often an alert is right, and alerts per day. If the model gives percentage risks, ask whether they are accurate.</p>
+
+          <h2 data-copy="writing.beyond-auroc.body">How many alerts are right?</h2>
+          <p data-copy="writing.beyond-auroc.body" data-review>The share of flagged patients who have the outcome, 13 to 26 percent here, is the positive predictive value, or PPV. It holds only at the measured cutoff. To compare the systems, the researchers set each cutoff to catch 60 percent of the sepsis visits analyzed, missing 40 percent; a hospital may alert at a different score.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.beyond-auroc.body" data-review>At those PPVs, staff must check about four to eight patients per true case (1 divided by the PPV), counting each visit once. But the model rescored patients every 15 minutes. When scores above the cutoff were counted separately, one in 21 to 35 was followed by sepsis within 12 hours.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.beyond-auroc.body" data-review>A higher AUROC did not guarantee a higher PPV. The system with an AUROC of 0.92 had a PPV of 20 percent; one with 0.85 had 26 percent. Sepsis was rarer at the first: 1.8 percent of visits, against 6.4.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.beyond-auroc.body" data-review>The model beat its earlier version at every system. But each system had tuned it on its own past patients, so an untuned copy may perform differently. The analysis also left out 10 to 30 percent of sepsis visits, because sepsis came before the first usable score.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+
+          <h2 data-copy="writing.beyond-auroc.body">Why does a rare outcome mean more false alarms?</h2>
+          <p data-copy="writing.beyond-auroc.body">In this invented example, one model runs in two 1,<span class="nw">000-patient</span> units. It flags 80 percent of patients with the outcome (its sensitivity) and stays silent for 90 percent of those without it (its specificity). Only the prevalence, the share of patients with the outcome, differs.</p>
+          <table class="table table--compare" data-copy="writing.beyond-auroc.table" data-review>
+            <thead><tr><th scope="col" style="width:40%">Invented numbers</th><th scope="col">Unit A, 20% prevalence</th><th scope="col">Unit B, 2% prevalence</th></tr></thead>
+            <tbody>
+              <tr><td class="t-main">Patients with the outcome</td><td class="t-sub">200</td><td class="t-sub">20</td></tr>
+              <tr><td class="t-main">True alerts</td><td class="t-sub">160</td><td class="t-sub">16</td></tr>
+              <tr><td class="t-main">Missed cases</td><td class="t-sub">40</td><td class="t-sub">4</td></tr>
+              <tr><td class="t-main">False alerts</td><td class="t-sub">80</td><td class="t-sub">98</td></tr>
+              <tr><td class="t-main">PPV (invented)</td><td class="t-sub">160 of 240, or 67%</td><td class="t-sub">16 of 114, or 14%</td></tr>
+              <tr><td class="t-main">Patients checked per true case</td><td class="t-sub">1.5</td><td class="t-sub">About 7</td></tr>
+              <tr><td class="t-main">AUROC* (invented)</td><td class="t-sub">0.93</td><td class="t-sub">0.93</td></tr>
+              <tr><td class="t-main">AUPRC* (invented)</td><td class="t-sub">0.82</td><td class="t-sub">0.43</td></tr>
+            </tbody>
+          </table>
+          <p data-copy="writing.beyond-auroc.body">*Assumes scores with and without the outcome form two equally wide bell curves.</p>
+          <p data-copy="writing.beyond-auroc.body">The model ranks patients equally well in both. Unit B has fewer cases to find and more patients who can trigger false alerts.</p>
+          <p data-copy="writing.beyond-auroc.body" data-review>Prevalence is not the only cause. The lowest PPV in the sepsis study, 13 percent, came from the system with the second-highest sepsis rate, 4.1 percent. There the model had its lowest specificity, wrongly flagging the largest share of visits without sepsis.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.beyond-auroc.body" data-review>So a PPV recalculated for your prevalence is only a rough estimate. I took the sensitivity and specificity from the system where sepsis was rarest and recalculated the PPV for the 4.1 percent system. The estimate was about 39 percent; the real PPV was 13. The authors advise hospitals to test the model on their own patients first.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+
+          <h2 data-copy="writing.beyond-auroc.body">What does AUPRC add when the outcome is rare?</h2>
+          <p data-copy="writing.beyond-auroc.body" data-review>When patients without the outcome far outnumber those with it, the classes are unbalanced. The precision-recall curve plots PPV (precision) against sensitivity (recall) at every cutoff, and the AUPRC is the area under it,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup> roughly the average PPV.</p>
+          <p data-copy="writing.beyond-auroc.body" data-review>A model that scores at random has a PPV, and so an AUPRC, equal to the prevalence: 0.02 in Unit B, where 0.43 is far above chance. The AUROC’s baseline is always 0.5.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.beyond-auroc.body" data-review>A 2025 pediatric critical care article recommends AUPRC alongside the AUROC when the outcome is rare, because the curve shows the PPV available at each sensitivity.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.beyond-auroc.body" data-review>Like PPV, AUPRC moves with prevalence,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup> so do not compare AUPRCs from hospitals whose outcome rates differ. When cases are very few, small changes in the model’s results can shift it.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup></p>
+
+          <h2 data-copy="writing.beyond-auroc.body">Experts disagree about AUPRC</h2>
+          <p data-copy="writing.beyond-auroc.body" data-review>Because they disagree, treat AUPRC as an optional extra, after sensitivity, PPV and alerts per day at your cutoff.</p>
+          <p data-copy="writing.beyond-auroc.body" data-review>A 2015 paper on early warning scores, which did not discuss AUPRC, argued that the AUROC can mislead when deterioration is rare. It asked for sensitivity plus at least one of PPV, patients checked per case or alert rate.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.beyond-auroc.body" data-review>A 2025 guidance paper rejects that criticism and advises against AUPRC, because it mixes how well a model predicts with how useful it is, without properly weighing a missed case against a false alarm. It recommends the AUROC, a calibration plot (predicted against actual risk), a plot of predicted risks in patients with and without the outcome, and net benefit, which counts true alerts and subtracts a penalty for each false one. The guidance counts sensitivity and PPV as optional, though it calls PPV practical.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-5">5</a><span class="visually-hidden">]</span></sup> Sensitivity and PPV may be easier to act on, because they show what a hospital will miss and how often alerts are false, but they do not replace net benefit.</p>
+          <p data-copy="writing.beyond-auroc.body" data-review>A 2024 machine-learning paper showed that AUPRC is not generally better for unbalanced classes and can favor groups where the outcome is more common. It supports AUPRC when false alarms cost much more than missed cases and fairness between groups is not at issue. When missed cases cost more, it supports the AUROC.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-6">6</a><span class="visually-hidden">]</span></sup></p>
+
+          <h2 data-copy="writing.beyond-auroc.body">Are the percentages right?</h2>
+          <p data-copy="writing.beyond-auroc.body" data-review>Calibration asks whether predicted risks match what happens. Of 100 patients given a 20 percent risk, about 20 should have the outcome. A model built where the outcome is common may overestimate risk where it is rarer.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-7">7</a><span class="visually-hidden">]</span></sup> The AUROC cannot reveal this: halve every predicted risk and it is unchanged.</p>
+
+          <h2 data-copy="writing.beyond-auroc.body">What to ask a vendor or author for</h2>
+          <p data-copy="writing.beyond-auroc.body" data-review>Read cutoff results (item 3), calibration (item 6) and net benefit (item 7) together. Which matters most may depend on your use of the model.</p>
+          <ol data-copy="writing.beyond-auroc.body" data-review>
+            <li><strong>AUROC:</strong> the value and its 95 percent confidence interval (the margin of uncertainty), in patients not used to train or tune the model.</li>
+            <li><strong>Patients:</strong> ages, outcome definition and outcome rate.</li>
+            <li><strong>Cutoff:</strong> sensitivity, specificity, PPV and negative predictive value (the share of unflagged patients without the outcome) at the alert score, measured on our own patients before alerts go live. Until then, a rough estimate: PPV recalculated for our prevalence.</li>
+            <li><strong>Timing:</strong> hours of warning before clinicians acted, and whether results count visits or alerts.</li>
+            <li><strong>Workload:</strong> alerts per day per 100 patients.</li>
+            <li><strong>Calibration:</strong> a plot of predicted against observed risk, in patients like ours.</li>
+            <li><strong>Net benefit:</strong> a decision curve, comparing the model with acting on every patient, or none, across cutoffs we would consider.</li>
+            <li><strong>AUPRC, if shown:</strong> the prevalence, the number of cases, a 95 percent confidence interval and the full curve.</li>
+          </ol>
+          <p data-copy="writing.beyond-auroc.body">This article is general information, not medical advice. The views are my own.</p>
+
+          <h2 id="sources">Sources</h2>
+          <p data-copy="writing.beyond-auroc.sources">Sources last checked December 27, 2026.</p>
+          <ol class="sources" data-copy="writing.beyond-auroc.sources">
+            <li id="src-1">Wong A, Currey D, Schwinne M, et al. Multicenter Prospective Validation of an Updated Proprietary Sepsis Prediction Model. JAMA Network Open; 2026;9(2):e260181. PMID 41758510. <a href="https://doi.org/10.1001/jamanetworkopen.2026.0181">doi.org</a></li>
+            <li id="src-2">Romero-Brufau S, Huddleston JM, Escobar GJ, Liebow M. Why the <span class="nw">C-statistic</span> is not informative to evaluate early warning scores and what metrics to use. Critical Care; 2015;19(1):285. PMID 26268570. <a href="https://doi.org/10.1186/s13054-015-0999-1">doi.org</a></li>
+            <li id="src-3">Saito T, Rehmsmeier M. The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets. PLOS One; 2015;10(3):e0118432. PMID 25738806. <a href="https://doi.org/10.1371/journal.pone.0118432">doi.org</a></li>
+            <li id="src-4">Martin B, Bennett TD, DeWitt PE, Russell S, Sanchez-Pinto LN. Use of the Area Under the Precision-Recall Curve to Evaluate Prediction Models of Rare Critical Illness Events. Pediatric Critical Care Medicine; 2025;26(6):<span class="nw">e855-e859</span>. PMID 40304543. <a href="https://doi.org/10.1097/PCC.0000000000003752">doi.org</a></li>
+            <li id="src-5">Van Calster B, Collins GS, Vickers AJ, et al. Evaluation of performance measures in predictive artificial intelligence models to support medical decisions: overview and guidance. The Lancet Digital Health; 2025;7(12):100916. PMID 41391983. <a href="https://doi.org/10.1016/j.landig.2025.100916">doi.org</a></li>
+            <li id="src-6">McDermott MBA, Zhang H, Hansen LH, Angelotti G, Gallifant J. A Closer Look at AUROC and AUPRC under Class Imbalance. Advances in Neural Information Processing Systems 37 (NeurIPS 2024). DOI 10.52202/079017-1400. <a href="https://proceedings.neurips.cc/paper_files/paper/2024/hash/4df3510ad02a86d69dc32388d91606f8-Abstract-Conference.html">proceedings.neurips.cc</a></li>
+            <li id="src-7">Van Calster B, McLernon DJ, van Smeden M, Wynants L, Steyerberg EW. Calibration: the Achilles heel of predictive analytics. BMC Medicine; 2019;17(1):230. PMID 31842878. <a href="https://doi.org/10.1186/s12916-019-1466-7">doi.org</a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="wrap">
+      <div class="path-row">
+        <h2 id="next-h">Work on AI performance questions</h2>
+        <div class="path-body">
+          <p>I am open to advising children’s hospital leaders and <span class="nw">health-AI</span> companies on how to judge a model’s results. The <a href="/advisory/">advisory page</a> explains the topics I cover.</p>
+          <a class="go" href="/contact/">Send an inquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot" data-chrome>
+  <div class="wrap">
+    <p class="foot-id" data-copy="global.descriptor.canonical">Neel Shah, MD, MSc, pediatric intensivist, physician advisor and clinical AI researcher in St. Louis</p>
+    <div class="foot-grid">
+      <nav aria-label="Site index" id="site-index">
+        <ul class="foot-links" data-copy="global.nav">
+          <li><a href="/" data-nav="/">Home</a></li>
+          <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
+          <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+          <li><a href="/research/" data-nav="/research/">Research</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+          <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+          <li><a href="/writing/" data-nav="/writing/" aria-current="page">Writing</a></li>
+          <li><a href="/about/" data-nav="/about/">About</a></li>
+          <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="foot-links" data-copy="global.sameAs" aria-label="Profiles">
+        <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+        <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+        <li><a href="https://www.doximity.com/pub/neel-shah-md-8e9116a3" rel="me">Doximity</a></li>
+        <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+        <li><a href="https://x.com/ShahNeel" rel="me">X</a></li>
+        <li><a href="https://www.wikidata.org/wiki/Q98723788" rel="me">Wikidata</a></li>
+      </ul>
+      <div class="foot-end">
+      <p class="foot-notes"><span data-copy="global.footer.disclosure">The opinions and work on this site are my own, not those of my employers. Washington University in St. Louis and St. Louis Children’s Hospital do not sponsor or endorse this site or the advisory, speaking and <span class="nw">AI-validation</span> work offered on it.</span> <span data-copy="global.footer.tools">The teaching tools are for education only and are not medical devices.</span> <span data-copy="global.footer.no-phi">Do not send patient information through this site.</span></p>
+      <ul class="foot-links foot-legal" aria-label="Policies">
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+      </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

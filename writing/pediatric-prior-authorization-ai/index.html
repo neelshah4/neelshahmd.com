@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en" data-palette="olive" data-photo="studio">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Testing Prior Authorization AI for Children | Neel Shah, MD</title>
+  <meta name="description" content="Children are a blind spot in prior-authorization AI. What oversight and research miss, and five tests to run before a hospital trusts a tool.">
+  <link rel="canonical" href="https://neelshahmd.com/writing/pediatric-prior-authorization-ai/">
+  <link rel="alternate" type="text/markdown" href="https://neelshahmd.com/writing/pediatric-prior-authorization-ai/index.md">
+  <link rel="alternate" type="application/atom+xml" title="Writing by Neel Shah, MD, MSc" href="https://neelshahmd.com/feed.xml">
+  <meta name="author" content="Neel Shah, MD, MSc">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Testing Prior Authorization AI for Children | Neel Shah, MD">
+  <meta property="og:description" content="Children are a blind spot in prior-authorization AI. What oversight and research miss, and five tests to run before a hospital trusts a tool.">
+  <meta property="og:url" content="https://neelshahmd.com/writing/pediatric-prior-authorization-ai/">
+  <meta property="og:image" content="https://neelshahmd.com/assets/og/og-olive-studio.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Neel Shah, MD, MSc: name card with headshot.">
+  <meta property="og:site_name" content="Neel Shah, MD, MSc">
+  <meta property="og:locale" content="en_US">
+  <meta property="article:published_time" content="2026-12-29">
+  <meta property="article:modified_time" content="2026-12-29">
+  <meta property="article:author" content="https://neelshahmd.com/about/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+  <style>
+    @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+      .rv, .seq-steps .step > *, .seq-steps .step::before, .seq-steps .step::after, .scale-dot { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "@id": "https://neelshahmd.com/writing/pediatric-prior-authorization-ai/#article",
+  "headline": "Prior-authorization AI for children: five tests before you trust it",
+  "description": "Children are a blind spot in prior-authorization AI. What oversight and research miss, and five tests to run before a hospital trusts a tool.",
+  "url": "https://neelshahmd.com/writing/pediatric-prior-authorization-ai/",
+  "mainEntityOfPage": "https://neelshahmd.com/writing/pediatric-prior-authorization-ai/",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "inLanguage": "en-US",
+  "author": {
+    "@type": "Person",
+    "@id": "https://neelshahmd.com/#person",
+    "name": "Neel Shah",
+    "honorificSuffix": "MD, MSc",
+    "url": "https://neelshahmd.com/about/"
+  },
+  "publisher": {
+    "@id": "https://neelshahmd.com/#person"
+  },
+  "isPartOf": {
+    "@id": "https://neelshahmd.com/#website"
+  },
+  "citation": [
+    "https://hai.stanford.edu/assets/files/hai-policy-brief-toward-responsible-ai-in-health-insurance.pdf",
+    "https://doi.org/10.18553/jmcp.2026.32.9.1135",
+    "https://arxiv.org/abs/2603.14631",
+    "https://doi.org/10.64898/2026.06.16.26355782",
+    "https://raw.githubusercontent.com/stormliucong/wes-wgs-pa-app/main/scripts/1_data_generation/groundtruth.py",
+    "https://files.gao.gov/reports/GAO-24-106532/index.html",
+    "https://www.medicaid.gov/federal-policy-guidance/downloads/cib03112026.pdf",
+    "https://doi.org/10.1542/hpeds.2026-009216",
+    "https://doi.org/10.1016/S0140-6736(10)62226-X",
+    "https://www.macpac.gov/wp-content/uploads/2026/07/Chapter-2-Automation-in-Medicaid-Prior-Authorization.pdf",
+    "https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/InterQual_Criteria._Download.pdf",
+    "https://www.medicaid.gov/medicaid/benefits/downloads/epsdt-coverage-guide.pdf",
+    "https://www.ecfr.gov/current/title-42/section-438.210",
+    "https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/xml/CFR-2024-title42-vol4-sec438-404.xml",
+    "https://doi.org/10.1377/hlthaff.2025.00897"
+  ],
+  "alternativeHeadline": "Testing Prior Authorization AI for Children",
+  "image": "https://neelshahmd.com/assets/og/og-olive-studio.png",
+  "wordCount": 1199,
+  "keywords": [
+    "prior authorization",
+    "artificial intelligence",
+    "pediatrics",
+    "Medicaid",
+    "children’s hospitals"
+  ],
+  "isAccessibleForFree": true,
+  "usageInfo": "https://neelshahmd.com/terms/",
+  "breadcrumb": {
+    "@id": "https://neelshahmd.com/writing/pediatric-prior-authorization-ai/#breadcrumbs"
+  },
+  "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "text/markdown",
+    "contentUrl": "https://neelshahmd.com/writing/pediatric-prior-authorization-ai/index.md"
+  }
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "@id": "https://neelshahmd.com/writing/pediatric-prior-authorization-ai/#breadcrumbs",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://neelshahmd.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Writing",
+      "item": "https://neelshahmd.com/writing/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Prior-authorization AI for children: five tests before you trust it",
+      "item": "https://neelshahmd.com/writing/pediatric-prior-authorization-ai/"
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://neelshahmd.com/#website",
+      "url": "https://neelshahmd.com/",
+      "name": "Neel Shah, MD, MSc",
+      "inLanguage": "en-US",
+      "publisher": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://neelshahmd.com/#person",
+      "name": "Neel Shah",
+      "honorificSuffix": "MD, MSc",
+      "url": "https://neelshahmd.com/about/",
+      "sameAs": [
+        "https://orcid.org/0000-0001-8873-6482",
+        "https://www.linkedin.com/in/drneelshah",
+        "https://github.com/neelshah4",
+        "https://www.doximity.com/pub/neel-shah-md-8e9116a3",
+        "https://www.researchgate.net/profile/Neel-Shah-40",
+        "https://x.com/ShahNeel",
+        "https://www.wikidata.org/wiki/Q98723788",
+        "https://profiles.wustl.edu/en/persons/neel-shah/"
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head" data-chrome>
+  <div class="head-row">
+    <a class="wordmark" href="/" data-nav="/">Neel Shah<span class="wm-suffix">, MD, MSc</span></a>
+    <nav class="keynav" aria-label="Primary">
+      <ul data-copy="global.nav">
+        <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+        <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
+        <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+        <li><a href="/research/" data-nav="/research/">Research</a></li>
+        <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+      </ul>
+    </nav>
+    <div class="head-actions">
+      <a class="pill pill--contact" href="/contact/" data-nav="/contact/" data-copy="global.nav">Contact</a>
+      <div class="morph" data-morph>
+        <a class="pill pill--menu morph-fallback" href="#site-index"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></a>
+        <button class="pill pill--menu morph-toggle" type="button" aria-expanded="false" aria-controls="morph-panel"><span class="pill-icon" aria-hidden="true"><span></span><span></span></span><span class="pill-label">Menu</span></button>
+        <div class="morph-panel" id="morph-panel" hidden>
+          <span class="morph-bg" aria-hidden="true"></span>
+          <div class="morph-body">
+            <nav aria-label="All pages">
+              <ul class="morph-pages" data-copy="global.nav">
+                <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+                <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
+                <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+                <li><a href="/research/" data-nav="/research/">Research</a></li>
+                <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+                <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+                <li><a href="/writing/" data-nav="/writing/" aria-current="page">Writing</a></li>
+                <li><a href="/about/" data-nav="/about/">About</a></li>
+                <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+              </ul>
+            </nav>
+            <p class="morph-label" id="morph-profiles">Profiles</p>
+            <ul class="morph-profiles" aria-labelledby="morph-profiles" data-copy="global.sameAs">
+              <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+              <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+              <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+              <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="morph-scrim" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+  <article aria-labelledby="art-h">
+    <header class="page-hero">
+      <div class="wrap">
+        <h1 class="page-title" id="art-h" data-copy="writing.pediatric-prior-authorization-ai.h1"><span class="nw">Prior-authorization</span> AI for children: five tests before you trust it</h1>
+        <p class="intro" data-copy="writing.pediatric-prior-authorization-ai.dek">For children’s hospital leaders and the companies that build these tools.</p>
+        <p class="byline">
+          <span>By <a href="/about/" rel="author">Neel Shah, MD, MSc</a></span>
+          <span>Published <time datetime="2026-12-29">December 29, 2026</time></span>
+          
+        </p>
+        <p class="own-opinion" data-copy="writing.pediatric-prior-authorization-ai.disclaimer">The opinions here are my own, not those of my employers.</p>
+      </div>
+    </header>
+
+    <div class="section panel">
+      <div class="wrap">
+        <div class="prose">
+          <h2 style="margin-top:0" data-copy="writing.pediatric-prior-authorization-ai.body">Why are children a blind spot?</h2>
+          <p data-copy="writing.pediatric-prior-authorization-ai.answer" data-review>Some insurers now use AI to help review requests for care.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> I found no published test that reports how well it judges real requests for children. Prior authorization is an insurer’s approval before care. The main question is medical necessity: whether a patient needs the care a doctor requested. Insurers also review care under way,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> such as hospital stays, and the same tests apply.</p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>A 2026 review of 16 studies of AI in prior authorization found that most reported little by patient subgroup; it describes no results for children.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup> In a 2026 preprint (not peer reviewed), a company testing its own tool left patients 21 and younger out of its age comparison because there were too few.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup> Another preprint tested whether AI could submit <span class="nw">genetic-test</span> requests and stop when a record was flawed or did not support the test.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup> Its patients were computer-generated children, about 3 to 15 years old in the study’s published code.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-5">5</a><span class="visually-hidden">]</span></sup> I may have missed studies.</p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>In 2024 the federal Government Accountability Office examined Medicaid prior authorization in five states. None reviewed children’s data separately from adults’.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-6">6</a><span class="visually-hidden">]</span></sup> In 2026 the Centers for Medicare &amp; Medicaid Services (CMS) suggested states consider doing so.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-7">7</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body">In an invented example, a tool is wrong on 4 percent of 900 adult requests and 20 percent of 100 children’s. Its overall error rate, 5.6 percent, hides that it is wrong on one in five requests for children.</p>
+
+          <h2 data-copy="writing.pediatric-prior-authorization-ai.body">Which five tests should you run?</h2>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body">Keep real cases in a system approved for patient data, and repeat the tests when the software or criteria change. Tests 1 to 4 fit both the tools hospitals use to prepare requests and the tools insurers use to review them. Ask insurers to run them and share results. Run test 5 regardless.</p>
+          <h3 data-copy="writing.pediatric-prior-authorization-ai.body">1. Check the summary against the chart</h3>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>AI can write the summary an insurer’s reviewer reads,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> so a fact it drops may never be seen. At one children’s hospital in 2025, 50 clinicians checked 129 <span class="nw">AI-written</span> summaries of their own patients’ stays. They found omissions in 24 percent, inaccuracies in 41 percent and invented content in 21 percent, but rated the likely harm as low.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-8">8</a><span class="visually-hidden">]</span></sup> The study did not cover insurance decisions.</p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>Pull 30 decided requests for children at random. Have a clinician who has not seen the AI output list the facts each decision depends on. Count what the tool dropped, got wrong or invented. If any error would change a decision, do not use the tool until the vendor fixes the cause and it passes on 30 new cases. Even with no errors in 30, the true rate could still be as high as 1 in 10 (95 percent confidence).</p>
+          <h3 data-copy="writing.pediatric-prior-authorization-ai.body">2. Change one fact and run the case again</h3>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body">Take an invented child in the hospital with pneumonia, on two liters of oxygen. One chart says she uses that much at home, another that she has never needed oxygen, and a third does not say. The tool should treat the first two differently and ask about the third.</p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>Then keep a heart rate of 145 and change the birth date and weight. In healthy children the median is about 145 at one month and 113 by two years,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-9">9</a><span class="visually-hidden">]</span></sup> so the tool should read 145 as fast at two years but not at one month.</p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>Count how often the tool carries on despite a missing or conflicting fact, and how often it stops when nothing is wrong. In the genetic-testing preprint, researchers planted several kinds of problem. In one setup, the best model stopped for the right reason in at most 37 percent of flawed cases. In another, with different access and instructions, one model caught 91 percent of the problems but also stopped on every clean record.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup> So test the setup you will use, clean cases included.</p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>People miss problems too, so have a colleague do your test cases without AI, and compare.</p>
+          <h3 data-copy="writing.pediatric-prior-authorization-ai.body">3. Split the results by age and complexity</h3>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body">Ask the vendor for error rates by age group and in children with several chronic conditions, alongside adult rates and case counts. If it has only one overall figure, treat the tool as untested in children.</p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>MACPAC, the commission that advises Congress on Medicaid, heard from states and plans that their tools do not deny requests on medical grounds.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-10">10</a><span class="visually-hidden">]</span></sup> Such a tool can still approve wrongly or cause delay, so ask how often it wrongly approves, wrongly denies or sends a case to a human reviewer without need.</p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>Then ask who decided the right answer. A plan’s past decisions can include mistakes the tool has copied; a pediatric reviewer who has not seen the tool’s answer is a better yardstick. Many tools apply written criteria,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-10">10</a><span class="visually-hidden">]</span></sup> and at least one published set has separate adult and pediatric versions.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-11">11</a><span class="visually-hidden">]</span></sup> Ask which set and version the tool used for each child, and have the reviewer judge whether it fit the child and was applied correctly.</p>
+          <h3 data-copy="writing.pediatric-prior-authorization-ai.body">4. See whether it applies the children’s rule</h3>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>Medicaid covers more for patients under 21 than for adults, through Early and Periodic Screening, Diagnostic, and Treatment (EPSDT). The standard is whether care is needed to “correct or ameliorate” the child’s condition, which includes keeping it from getting worse. CMS says each case must be decided individually: a set number of therapy visits may trigger a review but not act as a cap. States should ensure software follows this rule.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-12">12</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body">Try two Medicaid cases: one whose chart explains why a child needs more therapy visits than usual, and one where therapy maintains function without improving it. A hospital’s tool should state the reason in the request; an insurer’s tool fails if it recommends denial for visit count or lack of improvement. If it passes the case to a human reviewer, it should show the chart’s reason and the children’s standard.</p>
+          <h3 data-copy="writing.pediatric-prior-authorization-ai.body">5. Trace each denial to a person</h3>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>Pick ten denials of children’s requests based on medical necessity, not missing paperwork. Ask the plan who decided each one, with what expertise, what they read and whether AI took part. The private plans that run much of Medicaid must already have denials made by someone with appropriate expertise.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-13">13</a><span class="visually-hidden">]</span></sup> If a plan cannot name that person, tell the state Medicaid agency, and appeal any denial you think is wrong before the deadline. The family can request the records and criteria behind such a denial for free.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-14">14</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>In June 2026 MACPAC recommended that CMS clarify that automation alone may not deny care, and that states require plans to disclose its use. The recommendations are not yet binding. Some states already require human review of commercial plans’ denials, but details vary.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-10">10</a><span class="visually-hidden">]</span></sup> Check your state’s law, then ask that your <span class="nw">health-plan</span> contracts require disclosure of automation and human review of every medical-necessity denial.</p>
+
+          <h2 data-copy="writing.pediatric-prior-authorization-ai.body">What do we still not know?</h2>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body" data-review>I found no study showing AI raises denial rates. A 2026 paper reported that none had compared rates with and without AI,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-15">15</a><span class="visually-hidden">]</span></sup> and MACPAC found no Medicaid data.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-10">10</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body">To help close that gap, record each child’s age, plan, decision, appeal result and any disclosed AI use.</p>
+          <p data-copy="writing.pediatric-prior-authorization-ai.body">This article is general information, not legal, billing or medical advice. The views are my own.</p>
+
+          <h2 id="sources">Sources</h2>
+          <p data-copy="writing.pediatric-prior-authorization-ai.sources">Sources last checked December 27, 2026.</p>
+          <ol class="sources" data-copy="writing.pediatric-prior-authorization-ai.sources">
+            <li id="src-1">Mello MM, Trotsyuk A, Djiberou Mahamadou AJ, Char D. Toward Responsible AI in Health Insurance Decision-Making (policy brief). Stanford Institute for Human-Centered AI; February 2026. <a href="https://hai.stanford.edu/assets/files/hai-policy-brief-toward-responsible-ai-in-health-insurance.pdf">hai.stanford.edu</a></li>
+            <li id="src-2">Mousavi T, Tohme Shaya F, Cooke CE. Artificial intelligence in prior authorization and coverage decisions: A systematic review of methods, evidence gaps, and future implications for patient access. Journal of Managed Care &amp; Specialty Pharmacy; 2026;32(9):<span class="nw">1135-1153</span>. PMID 42640127. <a href="https://doi.org/10.18553/jmcp.2026.32.9.1135">doi.org</a></li>
+            <li id="src-3">Selvaraj SP, Mahmoud K, Iravane A. Anterior’s Approach to Fairness Evaluation of Automated Prior Authorization System. arXiv (preprint, written by the vendor), 2603.14631; March 15, 2026. <a href="https://arxiv.org/abs/2603.14631">arxiv.org</a></li>
+            <li id="src-4">Nie M, Chung W, Waxler J, et al. Hard to Halt: Automation Bias in <span class="nw">Agent-Driven</span> Sequencing Prior Authorization Workflows. medRxiv (preprint), version 3; December 2, 2026 (first posted June 18, 2026). PMID 42369474. <a href="https://doi.org/10.64898/2026.06.16.26355782">doi.org</a></li>
+            <li id="src-5">Source code for the study in source 4: synthetic patient generator (groundtruth.py). GitHub; read December 27, 2026. <a href="https://raw.githubusercontent.com/stormliucong/wes-wgs-pa-app/main/scripts/1_data_generation/groundtruth.py">github.com</a></li>
+            <li id="src-6">Medicaid: Managed Care Plans’ Prior Authorization Decisions for Children Need Additional Oversight (<span class="nw">GAO-24-106532</span>). U.S. Government Accountability Office; April 2024. <a href="https://files.gao.gov/reports/GAO-24-106532/index.html">gao.gov</a></li>
+            <li id="src-7">Medicaid and CHIP Managed Care Monitoring and Oversight (CMCS Informational Bulletin). Centers for Medicare &amp; Medicaid Services; March 12, 2026. <a href="https://www.medicaid.gov/federal-policy-guidance/downloads/cib03112026.pdf">medicaid.gov</a></li>
+            <li id="src-8">Kim JE, Hron JD, Kats DJ, et al. A <span class="nw">Real-World</span> Evaluation of Large Language Model-Generated Hospital Courses in Pediatrics. Hospital Pediatrics; 2026;16(12):<span class="nw">1050-1057</span>. PMID 42686199. <a href="https://doi.org/10.1542/hpeds.2026-009216">doi.org</a></li>
+            <li id="src-9">Fleming S, Thompson M, Stevens R, et al. Normal ranges of heart rate and respiratory rate in children from birth to 18 years of age: a systematic review of observational studies. Lancet; 2011;377(9770):<span class="nw">1011-1018</span>. PMID 21411136. <a href="https://doi.org/10.1016/S0140-6736(10)62226-X">doi.org</a></li>
+            <li id="src-10">Automation in Medicaid Prior Authorization, chapter 2 of the June 2026 report to Congress. Medicaid and CHIP Payment and Access Commission; 2026. <a href="https://www.macpac.gov/wp-content/uploads/2026/07/Chapter-2-Automation-in-Medicaid-Prior-Authorization.pdf">macpac.gov</a></li>
+            <li id="src-11">InterQual Criteria (publisher’s product brochure). Change Healthcare; 2021. <a href="https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/InterQual_Criteria._Download.pdf">optum.com</a></li>
+            <li id="src-12">Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) Guide for States: Coverage in the Medicaid Benefit for Children, sections III and V, and the appendix. Centers for Medicare &amp; Medicaid Services; May 2026. <a href="https://www.medicaid.gov/medicaid/benefits/downloads/epsdt-coverage-guide.pdf">medicaid.gov</a></li>
+            <li id="src-13">42 CFR § 438.210, Coverage and authorization of services, paragraph (b)(3). Electronic Code of Federal Regulations. <a href="https://www.ecfr.gov/current/title-42/section-438.210">ecfr.gov</a></li>
+            <li id="src-14">42 CFR § 438.404, Timely and adequate notice of adverse benefit determination, paragraph (b)(2). Code of Federal Regulations, 2024 edition. <a href="https://www.govinfo.gov/content/pkg/CFR-2024-title42-vol4/xml/CFR-2024-title42-vol4-sec438-404.xml">govinfo.gov</a></li>
+            <li id="src-15">Mello MM, Trotsyuk AA, Mahamadou AJD, Char D. The AI Arms Race In Health Insurance Utilization Review: Promises Of Efficiency And Risks Of Supercharged Flaws. Health Affairs; 2026;45(1):<span class="nw">6-13</span>. PMID 41494115. <a href="https://doi.org/10.1377/hlthaff.2025.00897">doi.org</a></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <section class="section" id="next" aria-labelledby="next-h">
+    <div class="wrap">
+      <div class="path-row">
+        <h2 id="next-h">Test a <span class="nw">prior-authorization</span> tool</h2>
+        <div class="path-body">
+          <p>I am open to advising children’s hospital leaders on denials and the AI tools used for them. The <a href="/advisory/">advisory page</a> explains the topics I cover. When a denial goes to a call with the health plan, <a href="/um-tools/peer-to-peer-dashboard/">see how to count the result</a>.</p>
+          <a class="go" href="/contact/">Send an inquiry</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot" data-chrome>
+  <div class="wrap">
+    <p class="foot-id" data-copy="global.descriptor.canonical">Neel Shah, MD, MSc, pediatric intensivist, physician advisor and clinical AI researcher in St. Louis</p>
+    <div class="foot-grid">
+      <nav aria-label="Site index" id="site-index">
+        <ul class="foot-links" data-copy="global.nav">
+          <li><a href="/" data-nav="/">Home</a></li>
+          <li><a href="/advisory/" data-nav="/advisory/">Advisory</a></li>
+          <li><a href="/um-tools/" data-nav="/um-tools/">UM tools</a></li>
+          <li><a href="/ai/" data-nav="/ai/">Clinical AI</a></li>
+          <li><a href="/research/" data-nav="/research/">Research</a></li>
+          <li><a href="/tools/" data-nav="/tools/">Teaching tools</a></li>
+          <li><a href="/speaking/" data-nav="/speaking/">Speaking</a></li>
+          <li><a href="/writing/" data-nav="/writing/" aria-current="page">Writing</a></li>
+          <li><a href="/about/" data-nav="/about/">About</a></li>
+          <li><a href="/contact/" data-nav="/contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="foot-links" data-copy="global.sameAs" aria-label="Profiles">
+        <li><a href="https://orcid.org/0000-0001-8873-6482" rel="me">ORCID</a></li>
+        <li><a href="https://www.linkedin.com/in/drneelshah" rel="me">LinkedIn</a></li>
+        <li><a href="https://github.com/neelshah4" rel="me">GitHub</a></li>
+        <li><a href="https://www.doximity.com/pub/neel-shah-md-8e9116a3" rel="me">Doximity</a></li>
+        <li><a href="https://www.researchgate.net/profile/Neel-Shah-40" rel="me">ResearchGate</a></li>
+        <li><a href="https://x.com/ShahNeel" rel="me">X</a></li>
+        <li><a href="https://www.wikidata.org/wiki/Q98723788" rel="me">Wikidata</a></li>
+      </ul>
+      <div class="foot-end">
+      <p class="foot-notes"><span data-copy="global.footer.disclosure">The opinions and work on this site are my own, not those of my employers. Washington University in St. Louis and St. Louis Children’s Hospital do not sponsor or endorse this site or the advisory, speaking and <span class="nw">AI-validation</span> work offered on it.</span> <span data-copy="global.footer.tools">The teaching tools are for education only and are not medical devices.</span> <span data-copy="global.footer.no-phi">Do not send patient information through this site.</span></p>
+      <ul class="foot-links foot-legal" aria-label="Policies">
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="/terms/">Terms of use</a></li>
+      </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

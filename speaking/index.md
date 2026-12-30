@@ -3,7 +3,7 @@ title: "Speaking on Clinical AI and ECMO | Neel Shah, MD, MSc"
 description: "Talks, courses, an SCCM microlearning module and fellowship teaching by Neel Shah, MD, MSc, on clinical AI, ECMO and mechanical ventilation."
 canonical: "https://neelshahmd.com/speaking/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-22T23:14:55-06:00"
+date_modified: "2026-12-27T17:56:32-06:00"
 ---
 
 # Speaking and teaching
@@ -93,15 +93,17 @@ First author.
 4. **“Extubation Readiness Tests: Evaluating CPAP Versus CPAP With Pressure Support in Pediatric Patients”**
    *Critical Care Medicine* 48(1), 2020.
 
-## Abstract and program reviewer
+## Reviewer
 
-1. **Machine Learning for Healthcare**
+1. **Manuscripts for 16 journals**
+   Artificial Organs, ASAIO Journal, BMC Medical Informatics and Decision Making, BMC Pediatrics, BMJ Digital Health & AI, CHEST, Critical Care, European Journal of Pediatrics, Journal of Clinical Monitoring and Computing, Journal of Critical Care, Journal of Evidence-Based Medicine, Neurocritical Care, Pediatric Critical Care Medicine, Pediatric Pulmonology, Pediatric Research and Respiratory Care
+2. **Machine Learning for Healthcare**
    2022 to 2024
-2. **ELSO Annual Conference**
+3. **ELSO Annual Conference**
    Since 2023
-3. **AMIA Clinical Informatics Conference**
+4. **AMIA Clinical Informatics Conference**
    Since 2025
-4. **Society of Critical Care Medicine Annual Congress**
+5. **Society of Critical Care Medicine Annual Congress**
    Since 2025
 
 ## Invite me to speak

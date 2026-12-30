@@ -292,6 +292,7 @@ html.menu-open { overflow: hidden; }
 .prose p, .prose li, .article-list li { text-wrap: pretty; }
 .byline { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 28px; font-size: var(--fs-small); color: var(--meta); }
 .byline a { color: var(--ink); font-weight: 600; }
+.own-opinion { margin-top: 10px; font-size: var(--fs-small); color: var(--meta); }
 .byline a, .page-hero .intro a { display: inline-block; padding-block: 12px; }
 .sources { margin-bottom: 0; padding-left: 1.4em; display: grid; gap: 10px; font-size: var(--fs-small); max-width: 37em; }
 .sources a { overflow-wrap: anywhere; }
@@ -348,6 +349,7 @@ sup.cite a { text-decoration: none; font-weight: 600; }
 .foot-links { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; align-content: start; }
 .foot-links a { display: inline-block; min-width: 44px; line-height: 28px; color: var(--ink); }
 .foot-links a[aria-current="page"] { text-decoration-thickness: 2.5px; }
+.foot-links.foot-legal { grid-auto-flow: column; justify-content: start; column-gap: 28px; margin-top: 20px; }
 .foot-notes { line-height: 26px; color: var(--meta); max-width: 36em; }
 @media (max-width: 1023px) {
   .keynav { display: none; }
@@ -369,7 +371,7 @@ sup.cite a { text-decoration: none; font-weight: 600; }
   .foot-grid { grid-template-columns: 1fr 1fr; row-gap: 32px; }
   .foot-links { gap: 0; }
   .foot-links a { padding-block: 8px; }
-  .foot-notes { grid-column: 1 / -1; }
+  .foot-end { grid-column: 1 / -1; }
   .seq-steps { grid-template-columns: 1fr; margin-top: 40px; }
   .step { padding: 0 0 36px 44px; }
   .seq-steps { position: relative; }
@@ -392,6 +394,12 @@ sup.cite a { text-decoration: none; font-weight: 600; }
   .table .t-years { font-size: var(--fs-small); }
   .table--4 tr { grid-template-columns: 1fr; }
   .table--4 .t-years { grid-column: 1; grid-row: auto; margin-top: 2px; color: var(--panel-muted); }
+  .table--compare thead { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+  .table--compare tr { display: table-row; }
+  .table--compare td { display: table-cell; padding: 12px 12px 12px 0; border-bottom: 1px solid var(--panel-rule); }
+  .table--compare th { padding: 0 12px 10px 0; vertical-align: bottom; }
+  .table--compare td:last-child, .table--compare th:last-child { padding-right: 0; }
+  .table--pair .t-sub + .t-sub { margin-top: 20px; border-top: 1px solid var(--panel-rule); }
   .page-hero-grid { grid-template-columns: minmax(0, 1fr) 160px; column-gap: 24px; }
   .page-hero-grid .portrait { width: 160px; }
 }
@@ -410,7 +418,7 @@ sup.cite a { text-decoration: none; font-weight: 600; }
   .descriptor { max-width: none; }
   .page-hero-grid { display: block; position: relative; }
   .page-hero-grid .portrait { position: absolute; right: 0; top: 0; width: 104px; margin: 0; }
-  .page-hero-grid .page-title { padding-right: 116px; }
+  .page-hero-grid .page-title { padding-right: 116px; min-height: 104px; }
   .link-grid { grid-template-columns: 1fr; }
   .scale li, .scale-axis { grid-template-columns: 1fr; }
   .scale li { padding-top: 6px; }

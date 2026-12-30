@@ -255,7 +255,7 @@
   .hero--home .hero-grid { display: block; }
   .hero--home .hero-grid { --photo: clamp(84px, 27vw, 132px); }
   .hero--home .portrait { width: var(--photo); margin: 0; top: 4px; }
-  .hero--home .name { font-size: min((100vw - 2 * var(--gutter) - var(--photo) - 14px) / 4.4, 88px); }
+  .hero--home .name { font-size: min((100vw - 2 * var(--gutter) - var(--photo) - 14px) / 4.4, 88px); min-height: calc(var(--photo) * 28 / 23 + 4px); }
   .hero--home .descriptor { font-size: 25px; margin-top: 18px; }
   .hero-offer { margin-top: 12px; }
   .hero--home .positioning { font-size: var(--fs-body); line-height: 1.5; }

@@ -179,17 +179,67 @@
     window.addEventListener('focus', function () { cap.classList.remove('is-focused'); });
     document.addEventListener('focusin', function () { cap.classList.remove('is-focused'); });
   }
-  if (form) form.addEventListener('submit', function (e) {
-    var field = form.querySelector('textarea[name="h-captcha-response"]');
-    var msg = document.getElementById('f-captcha-msg');
-    if (field && !field.value) {
+  if (form) {
+    var asked = 0, blocked = false, sending = false;
+    var msg = document.getElementById('f-captcha-msg'), send = form.querySelector('button[type="submit"]');
+    var need = form.querySelector('textarea[name="need"]');
+    var loadCaptcha = function () {
+      if (asked) return;
+      asked = Date.now();
+      var s = document.createElement('script');
+      s.src = 'https://web3forms.com/client/script.js';
+      s.async = true;
+      s.onerror = function () { blocked = true; };
+      document.body.appendChild(s);
+    };
+    var say = function (text, link) {
+      msg.textContent = text;
+      if (link) {
+        var a = document.createElement('a');
+        a.href = link.href;
+        a.textContent = 'message me on LinkedIn';
+        msg.append(' You can also ', a, '.');
+      }
+    };
+    var blank = function () { need.setCustomValidity(need.value && !need.value.trim() ? 'Say what you need.' : ''); };
+    form.addEventListener('focusin', loadCaptcha);
+    need.addEventListener('input', blank);
+    form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (cap) cap.classList.add('is-ready');
-      if (msg) msg.textContent = 'Complete the captcha check, then send.';
-      var frame = form.querySelector('.h-captcha iframe');
-      if (frame) frame.focus();
-    } else if (msg) {
-      msg.textContent = '';
-    }
-  });
+      if (sending) return;
+      loadCaptcha();
+      var field = form.querySelector('textarea[name="h-captcha-response"]');
+      if (field ? !field.value : !blocked && Date.now() - asked < 8000) {
+        cap.classList.add('is-ready');
+        say(field ? 'Complete the captcha check, then send.' : 'The captcha check is loading. Wait a moment, then send.');
+        var frame = cap.querySelector('iframe');
+        if (frame) frame.focus();
+        return;
+      }
+      var data = Object.fromEntries(new FormData(form)), thanks = new URL(data.redirect).pathname;
+      delete data.redirect;
+      var stop = new AbortController(), timer = setTimeout(function () { stop.abort(); }, 20000);
+      sending = true;
+      send.disabled = true;
+      say('Sending.');
+      fetch(form.action, {
+        method: 'POST', body: JSON.stringify(data), signal: stop.signal,
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' }
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (j) {
+          if (!r.ok || j.success === false) throw new Error('refused');
+          location.assign(thanks);
+        });
+      }).catch(function (err) {
+        say(err.name === 'AbortError'
+          ? 'No answer came back, so your inquiry may not have been sent. Your text is still here.'
+          : 'Your inquiry was not sent. Your text is still here, so you can try again.',
+          document.querySelector('.site-foot a[href*="linkedin.com"], footer a[href*="linkedin.com"]'));
+        if (window.hcaptcha && field) { try { window.hcaptcha.reset(); } catch (x) {  } }
+        sending = false;
+        send.disabled = false;
+      }).then(function () { clearTimeout(timer); });
+    });
+    window.addEventListener('pageshow', function () { sending = false; send.disabled = false; say(''); });
+  }
 })();
