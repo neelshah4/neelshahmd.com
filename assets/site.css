@@ -296,7 +296,7 @@ html.menu-open { overflow: hidden; }
 .byline { margin-top: 28px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 28px; font-size: var(--fs-small); color: var(--meta); }
 .byline a { color: var(--ink); font-weight: 600; }
 .own-opinion { margin-top: 10px; font-size: var(--fs-small); color: var(--meta); }
-.byline a, .page-hero .intro a { display: inline-block; padding-block: 12px; }
+.byline a, .page-hero .intro--link a { display: inline-block; padding-block: 12px; }
 .sources { margin-bottom: 0; padding-left: 1.4em; display: grid; gap: 10px; font-size: var(--fs-small); max-width: 37em; }
 .sources a { overflow-wrap: anywhere; }
 .sources li { line-height: 1.5; text-wrap: pretty; }

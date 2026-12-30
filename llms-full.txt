@@ -1001,7 +1001,7 @@ Source: https://neelshahmd.com/speaking/
 
 # Speaking and teaching
 
-I speak on clinical AI in children’s care, on ECMO and mechanical ventilation, and on how to judge a prediction model. Recent talks include Grand Rounds at Washington University and sessions at the ELSO, CHEST and Keystone Symposia meetings. I am also open to talks on AI in utilization review and documentation.
+I speak on clinical AI in children’s care, on ECMO and mechanical ventilation, and on how to judge a prediction model. Recent talks include Grand Rounds at Washington University and sessions at the ELSO, CHEST and Keystone Symposia meetings. I am also open to talks on AI in utilization review and documentation, and on [preparing for peer-to-peer calls](https://neelshahmd.com/advisory/status-and-appeals/#call) with health plans.
 
 [Ask about a talk](https://neelshahmd.com/contact/)
 

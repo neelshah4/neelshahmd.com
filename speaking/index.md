@@ -3,12 +3,12 @@ title: "Speaking on Clinical AI and ECMO | Neel Shah, MD, MSc"
 description: "Talks, courses, an SCCM microlearning module and fellowship teaching by Neel Shah, MD, MSc, on clinical AI, ECMO and mechanical ventilation."
 canonical: "https://neelshahmd.com/speaking/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-27T17:56:32-06:00"
+date_modified: "2026-12-29T23:32:32-06:00"
 ---
 
 # Speaking and teaching
 
-I speak on clinical AI in children’s care, on ECMO and mechanical ventilation, and on how to judge a prediction model. Recent talks include Grand Rounds at Washington University and sessions at the ELSO, CHEST and Keystone Symposia meetings. I am also open to talks on AI in utilization review and documentation.
+I speak on clinical AI in children’s care, on ECMO and mechanical ventilation, and on how to judge a prediction model. Recent talks include Grand Rounds at Washington University and sessions at the ELSO, CHEST and Keystone Symposia meetings. I am also open to talks on AI in utilization review and documentation, and on [preparing for peer-to-peer calls](https://neelshahmd.com/advisory/status-and-appeals/#call) with health plans.
 
 [Ask about a talk](https://neelshahmd.com/contact/)
 
