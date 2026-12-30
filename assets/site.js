@@ -241,5 +241,26 @@
       }).then(function () { clearTimeout(timer); });
     });
     window.addEventListener('pageshow', function () { sending = false; send.disabled = false; say(''); });
+    var PREFILL = { run: 'f-run', need: 'f-need', timeline: 'f-time' };
+    var prefill = function () {
+      var asks = new URLSearchParams(location.hash.slice(1));
+      var keys = Object.keys(PREFILL).filter(function (k) { return asks.has(k); });
+      if (!keys.length) return;
+      var filled = 0;
+      keys.forEach(function (k) {
+        var el = document.getElementById(PREFILL[k]);
+        if (!el || el.value) return;
+        var v = asks.get(k).replace(/\r\n?/g, '\n').trim().slice(0, el.maxLength).replace(/[\uD800-\uDBFF]$/, '');
+        if (!v) return;
+        el.value = v;
+        filled += 1;
+      });
+      history.replaceState(history.state, '', location.pathname + location.search);
+      if (filled) setTimeout(function () {
+        document.getElementById('f-prefill-msg').textContent = 'A link filled in some of the fields below. Check them before you send.';
+      }, 100);
+    };
+    window.addEventListener('hashchange', prefill);
+    prefill();
   }
 })();

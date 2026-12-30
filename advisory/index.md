@@ -3,7 +3,7 @@ title: "Pediatric Physician Advisor: Status, Denials | Neel Shah"
 description: "Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome."
 canonical: "https://neelshahmd.com/advisory/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-29T22:18:00-06:00"
+date_modified: "2026-12-29T22:47:20-06:00"
 ---
 
 # What can a pediatric physician advisor do for a children’s hospital?
@@ -18,6 +18,8 @@ I can review how a children’s hospital assigns status, prepares peer-to-peer c
 
 This advisory work is my own and independent of Washington University in St. Louis and St. Louis Children’s Hospital.
 
+I hold no outside roles and no equity in health-AI or utilization-management companies.
+
 ## Five problems I can help with
 
 All five belong to utilization management, which asks whether each hospital stay, and each day of it, is medically necessary at its level of care.[1,2] [See the steps in one decision](https://neelshahmd.com/#sequence)
@@ -30,7 +32,7 @@ Medicaid covers nearly 4 in 10 US children.[6]
 
 Status decides whether a child’s stay is paid as outpatient observation or as an inpatient admission.[5] The rule depends on who pays, so ask that first. Medicare’s two-midnight rule covers payment under Medicare Part A.[7]
 
-[Which status rule applies to a child](https://neelshahmd.com/writing/observation-status-ai-children/) [Compare a daily rate with one payment per stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)
+[What the admission note should show](https://neelshahmd.com/advisory/status-and-appeals/#note) [Which status rule applies to a child](https://neelshahmd.com/writing/observation-status-ai-children/) [Compare a daily rate with one payment per stay](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)
 
 What I would review
 
@@ -42,7 +44,7 @@ What I would review
 
 When a health plan disputes medical necessity, it often offers a peer-to-peer: a call between a hospital physician and the plan’s medical director.[1] A pediatric physician-advisor program writing in 2024 called the call arguably the highest-value step in the denials and appeals process.[1]
 
-[How to count an overturn rate](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/) [Two peer-to-peer win rates to ask for](https://neelshahmd.com/writing/peer-to-peer-win-rate/)
+[How to prepare a call about a child](https://neelshahmd.com/advisory/status-and-appeals/#call) [How to count an overturn rate](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/) [Two peer-to-peer win rates to ask for](https://neelshahmd.com/writing/peer-to-peer-win-rate/)
 
 What I would review
 

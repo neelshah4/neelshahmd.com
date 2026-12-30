@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-palette="olive" data-photo="studio">
+<html lang="en" data-palette="olive" data-photo="studio" data-strip>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -45,7 +45,7 @@
       "name": "Observation status and appeals at children’s hospitals",
       "description": "Observation stays at children’s hospitals: what to check, which data to pull, whether the two-midnight rule applies, and how a denial is contested.",
       "inLanguage": "en-US",
-      "dateModified": "2026-12-29T22:20:10-06:00",
+      "dateModified": "2026-12-29T22:53:46-06:00",
       "isPartOf": {
         "@id": "https://neelshahmd.com/#website"
       },
@@ -176,9 +176,12 @@
     </div>
   </section>
 
+  <nav class="topic-strip" data-topic-strip aria-label="On this page"><ol><li><a href="#rise">Rising rates</a></li><li><a href="#data">Data to pull</a></li><li><a href="#midnight"><span class="nw">Two-midnight</span> rule</a></li><li><a href="#appeal">Calls and appeals</a></li><li><a href="#call">Preparing a call</a></li><li><a href="#note">Admission note</a></li><li><a href="#screening">Criteria not met</a></li></ol></nav>
+
   <div class="section panel">
     <div class="wrap">
       <div class="prose">
+        <div class="prose" id="rise">
         <h2 style="margin-top:0" data-copy="status-appeals.rise">Why can observation stays rise when patients are no sicker?</h2>
         <p data-copy="status-appeals.rise">A study of US children’s hospitals shows that observation stays rose, not why. At children’s hospitals they went from 23.6% of the stays studied in 2010 to 34.3% in 2019, with diabetes and surgical procedures showing the highest growth among common conditions.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> In 2019 the risk-adjusted share, which allows for differences in patients, ranged from 0% to 67% across hospitals.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> The study did not test the cause.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
         <p data-copy="status-appeals.rise">Before you put a local rise down to clinical care, check these. None is a proven cause.</p>
@@ -189,7 +192,11 @@
           <li><strong>Downgrades:</strong> stays changed from inpatient to observation after a payer’s review.</li>
           <li><strong>Counting:</strong> which stays the rate counts, out of which total, and whether that changed.</li>
         </ul>
+        <p data-copy="status-appeals.rise" data-review>To see where the rise sits, count both periods the same way and compare them one payer at a time. If each payer’s rate held steady while the total rose, look at payer mix. If the rise sits with one payer, look at its rule and its downgrades. If it runs across payers, look at order timing and at how the hospital admits, comparing children with the same diagnosis and severity.</p>
 
+        </div>
+
+        <div class="prose" id="data">
         <h2 data-copy="status-appeals.data">What data should you pull first?</h2>
         <p data-copy="status-appeals.data">Start with one row for each stay, so that every status change can be traced to a payer, a time and a person. Include:</p>
         <ul class="bullets" data-copy="status-appeals.data">
@@ -199,14 +206,25 @@
           <li>Every status change and who made it</li>
           <li>Denial reason</li>
           <li><span class="nw">Peer-to-peer</span> call and appeal result</li>
+          <li data-review>The child’s age, diagnosis and severity, for example the <span class="nw">APR-DRG</span> (a diagnosis group with a severity level)</li>
+          <li data-review>Where the child was admitted from, and the unit</li>
+          <li data-review>What was paid, and what the contract would have paid for an inpatient stay</li>
         </ul>
-        <p data-copy="status-appeals.data">The label matters financially. In 15 hospitals in 2017, observation stays were more likely than clinically similar inpatient stays to lose money (57.0% against 35.7%).<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup></p>
+        <p data-copy="status-appeals.data" data-review>The label matters financially. In a study of pediatric stays at 15 hospitals in 2017, observation stays were more likely than clinically similar inpatient stays to lose money (57.0% against 35.7%).<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup> A later study covered short stays from 2016 to 2021 at 10 children’s hospitals, only in children with medical complexity. When a government program paid, the median payment was 0.6 times the estimated cost for observation and 1.2 times for inpatient. For other payers it was 1.6 times for both.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-18">18</a><span class="visually-hidden">]</span></sup></p>
+        <h3 data-copy="status-appeals.data" data-review>How do you put a dollar figure on downgrades?</h3>
+        <p data-copy="status-appeals.data" data-review>For each stay a payer changed from inpatient to observation, take what the contract would have paid for an inpatient stay and subtract what was finally paid, after any appeal. Add the differences by payer over a full year. Then have a physician read a sample of the charts. Where observation was the right status, the difference is not lost revenue, so report those stays on their own line.</p>
 
+        </div>
+
+        <div class="prose" id="midnight">
         <h2 data-copy="status-appeals.midnight">Does the <span class="nw">two-midnight</span> rule apply to children?</h2>
         <p data-copy="status-appeals.midnight">Not by itself. It is a Medicare rule, and it does not alone set status for a child in Medicaid managed care, where a health plan runs the Medicaid benefit.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup> For that child, look to the state’s policy, the plan’s contract and the provider manual. In <span class="nw">fee-for-service</span> Medicaid, look to the state’s policy; with commercial insurance, start with the contract and the plan’s own policies.</p>
         <p data-copy="status-appeals.midnight">Under Medicare Part A (hospital insurance), an inpatient admission is generally appropriate for payment when the admitting physician expects hospital care that crosses two midnights. A shorter stay can also qualify on the physician’s documented judgment.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup> Medicare Advantage plans (private Medicare plans) must follow the same admission criteria,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup> though not Medicare’s audit presumption for stays that cross two midnights.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-11">11</a><span class="visually-hidden">]</span></sup></p>
-        <p data-copy="status-appeals.midnight">Some state Medicaid programs use a similar test. New York Medicaid generally follows the <span class="nw">two-midnight</span> rule, with exceptions.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-5">5</a><span class="visually-hidden">]</span></sup></p>
+        <p data-copy="status-appeals.midnight" data-review>State Medicaid programs set their own limits. A national review published in December 2026 found that Medicaid expects observation to end within 24 hours in 16 states, within 48 hours in 22 states and Washington, DC, and within 72 hours in three.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-17">17</a><span class="visually-hidden">]</span></sup> California and Hawaii have no observation policy, and the other seven vary or do not state an expected maximum.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-17">17</a><span class="visually-hidden">]</span></sup> A health plan in the same state may use a different rule. Some state programs use a test like Medicare’s: New York Medicaid generally follows the <span class="nw">two-midnight</span> rule, with exceptions.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-5">5</a><span class="visually-hidden">]</span></sup> <a href="/writing/observation-status-ai-children/">How to find the rule for one child</a></p>
 
+        </div>
+
+        <div class="prose" id="appeal">
         <h2 data-copy="status-appeals.appeal"><span class="nw">Peer-to-peer</span>, reconsideration or appeal: what is the difference?</h2>
         <p data-copy="status-appeals.appeal">A <span class="nw">peer-to-peer</span> is a call between a hospital physician and the plan’s medical director; an appeal is a formal request to reverse a denial; reconsideration has no single meaning.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-6">6</a>,<a href="#src-7">7</a>,<a href="#src-8">8</a><span class="visually-hidden">]</span></sup> In Medicare Advantage it is a formal review of a denial.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-12">12</a><span class="visually-hidden">]</span></sup> In New York’s 2015 guidance for Medicaid managed care, reconsideration means a <span class="nw">peer-to-peer</span> consultation with the plan’s clinical reviewer; it is not an appeal and does not prevent one.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-8">8</a><span class="visually-hidden">]</span></sup></p>
         <table class="table" data-copy="status-appeals.table">
@@ -222,6 +240,25 @@
         <p data-copy="status-appeals.appeal">A Medicaid <span class="nw">managed-care</span> plan may have only one level of appeal for enrollees.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-7">7</a><span class="visually-hidden">]</span></sup> The state sets how long the plan has to decide: at most 30 calendar days for a standard appeal and at most 72 hours for an expedited (urgent) one. Either can be extended by up to 14 calendar days in set circumstances.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-9">9</a><span class="visually-hidden">]</span></sup> If the plan upholds its denial, the enrollee can request a State fair hearing, a review by the state; the window is 90 to 120 calendar days, depending on the state.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-9">9</a><span class="visually-hidden">]</span></sup> The denial notice must say that the enrollee can ask for the records and information relevant to the decision, including the medical necessity criteria, and get them free.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-10">10</a><span class="visually-hidden">]</span></sup></p>
         <p data-copy="status-appeals.appeal">These rules cover appeals for enrollees. Hospital payment disputes follow state law, the contract and the provider manual. In New York’s 2015 guidance, providers have their own right to an internal appeal when a plan denies medical necessity after the stay or denies payment for a claim.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-8">8</a><span class="visually-hidden">]</span></sup></p>
 
+        </div>
+
+        <div class="prose" id="call">
+        <h2 data-copy="status-appeals.call" data-review>How do you prepare a <span class="nw">peer-to-peer</span> call about a child?</h2>
+        <p data-copy="status-appeals.call" data-review>Start with the reason for the denial and answer it with facts from the chart. Have these in front of you:</p>
+        <ul class="bullets" data-copy="status-appeals.call" data-review>
+          <li>The denial reason, and the criteria the plan used</li>
+          <li>What was known when the status order was written, with times</li>
+          <li>How sick the child was, what the child needed, and what happened when the team tried to do less</li>
+          <li>Other conditions that raised the risk</li>
+          <li>The payer’s own rule for status</li>
+        </ul>
+        <p data-copy="status-appeals.call" data-review>Ask the reviewer’s specialty. If the reviewer does not treat children, explain what is normal for the child’s age and ask whether a pediatric reviewer is available. In Medicaid managed care, a decision to deny a service authorization request, or to authorize less than was requested, must be made by someone with appropriate expertise in the enrollee’s needs.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-14">14</a><span class="visually-hidden">]</span></sup> That rule does not say the person must be a pediatrician. Afterward, write down who the reviewer was, what was asked and what was decided.</p>
+        <h3 data-copy="status-appeals.call" data-review>Should you call or appeal first?</h3>
+        <p data-copy="status-appeals.call" data-review>Calling first usually makes sense if the plan offers a call and the time to ask for it is still open. A pediatric physician-advisor program writing in 2024 described the call as arguably the step that takes the least time and is worth the most.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-6">6</a><span class="visually-hidden">]</span></sup> Put the appeal deadline on the calendar the same day, because the call may not extend it.</p>
+        <p data-copy="status-appeals.call" data-review>An enrollee appeal in Medicaid managed care gets a new decision-maker, who cannot have taken part in the earlier decision. If the denial was for medical necessity, that person must have clinical expertise in treating the child’s condition, as the state defines it. The plan must also consider records the enrollee or their representative submits, even if it did not have them the first time.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-15">15</a><span class="visually-hidden">]</span></sup> This appeal also covers a service the plan denied before it was given.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-16">16</a><span class="visually-hidden">]</span></sup> It is separate from the hospital’s own payment dispute.</p>
+        </div>
+
+        <div class="prose" id="note">
         <h2 data-copy="status-appeals.note">What should the admission note show?</h2>
         <p data-copy="status-appeals.note">It should show why the physician expects the child to need this level of hospital care, and for how long. Medicare’s rule is not a pediatric payment rule, but it offers a useful structure. It bases the <span class="nw">two-midnight</span> expectation on factors such as these, as documented in the medical record:<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup></p>
         <ul class="bullets" data-copy="status-appeals.note">
@@ -230,6 +267,20 @@
           <li>Current medical needs</li>
           <li>The risk of an adverse event</li>
         </ul>
+        </div>
+
+        <div class="prose" id="screening">
+        <h2 data-copy="status-appeals.screening" data-review>What if the screening criteria are not met but the physician wants inpatient?</h2>
+        <p data-copy="status-appeals.screening" data-review>Send the stay to the hospital’s physician reviewer before anyone changes the status. Screening criteria sort stays for review, and the treating physician may know something the criteria do not capture.</p>
+        <p data-copy="status-appeals.screening" data-review>Federal rules set part of this process for Medicare and Medicaid patients. Before a hospital’s utilization review committee decides that an admission is not medically necessary, it must consult the treating practitioner and give that person a chance to present their views. If the practitioner does not agree, at least two committee members must make the decision.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-13">13</a><span class="visually-hidden">]</span></sup> There are exceptions, so follow your hospital’s utilization review plan.</p>
+        <p data-copy="status-appeals.screening" data-review>The case manager can record:</p>
+        <ul class="bullets" data-copy="status-appeals.screening" data-review>
+          <li>Which criteria set and version was used, and which points were not met</li>
+          <li>Where in the chart the physician gives the reasons for inpatient care</li>
+          <li>Who was called, when, and what was decided</li>
+        </ul>
+        <p data-copy="status-appeals.screening" data-review>If no physician reviewer is on duty overnight, the utilization review plan should say what happens until one is. If it does not, raise that gap with the committee.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -268,6 +319,12 @@
         <li id="src-10">42 CFR 438.404, paragraph (b)(2). Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/438.404">law.cornell.edu</a></li>
         <li id="src-11">HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (<span class="nw">CMS-4201-F</span>), question 8. Centers for Medicare &amp; Medicaid Services; February 6, 2024. <a href="https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf">cms.gov</a></li>
         <li id="src-12">42 CFR 422.580, Reconsideration defined. Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/422.580">law.cornell.edu</a></li>
+        <li id="src-13">42 CFR 482.30, Condition of participation: Utilization review, paragraph (d). Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/482.30">law.cornell.edu</a></li>
+        <li id="src-14">42 CFR 438.210, Coverage and authorization of services, paragraph (b)(3). Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/438.210">law.cornell.edu</a></li>
+        <li id="src-15">42 CFR 438.406, paragraph (b)(2). Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/438.406">law.cornell.edu</a></li>
+        <li id="src-16">42 CFR 438.400, paragraph (b), definition of adverse benefit determination. Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/438.400">law.cornell.edu</a></li>
+        <li id="src-17">Yoon AS, Allard BC, Jurgens V, et al. Observation Status Under Medicaid: Wide State Variation Carries Consequences For Pediatric Care. <cite>Health Affairs Forefront</cite>; December 22, 2026. <a href="https://doi.org/10.1377/forefront.20261218.507547">doi.org</a></li>
+        <li id="src-18">Arar S, Hall M, Johnson K, et al. Hospital costs and reimbursement for <span class="nw">short-stay</span> inpatient versus observation status hospitalizations for children with medical complexity. <cite>Journal of Hospital Medicine</cite>; 2024;19(11):<span class="nw">1010-1018</span>. <a href="https://doi.org/10.1002/jhm.13423">doi.org</a></li>
       </ol>
     </div>
   </section>

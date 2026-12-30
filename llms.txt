@@ -31,6 +31,22 @@ Each page link below goes to a Markdown copy of that page. The page to cite is t
 ## Contact
 - [Contact](https://neelshahmd.com/contact/index.md): Send an inquiry about pediatric utilization advisory work, clinical AI validation, advisory boards or a talk. Do not send patient information. The inquiry form works on the web page, https://neelshahmd.com/contact/.
 
+The form has these fields:
+
+- Name and organization (required)
+- Email (required)
+- What you run (required)
+- What you need checked or advised (required)
+- Timeline (optional)
+
+A link can fill in three of them in advance: `run` (What you run), `need` (What you need checked or advised) and `timeline` (Timeline). They go after the `#` in the address, percent-encoded. An invented example:
+
+`https://neelshahmd.com/contact/#run=A%20pediatric%20ICU%20utilization%20program&need=A%20second%20look%20at%20our%20observation%20and%20inpatient%20criteria&timeline=Next%20quarter`
+
+The link does not fill in a name or an email, and opening it sends nothing. The person sending the inquiry adds their own name and email, completes the captcha check and presses Send inquiry. The reply comes by email, the scope is settled in a first conversation, and any work starts only after a written agreement.
+
+Do not put patient information or anyone's personal details in the link.
+
 ## Profiles elsewhere
 - [ORCID](https://orcid.org/0000-0001-8873-6482)
 - [LinkedIn](https://www.linkedin.com/in/drneelshah)

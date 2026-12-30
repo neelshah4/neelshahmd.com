@@ -256,6 +256,9 @@ html.menu-open { overflow: hidden; }
 .h-captcha iframe:focus, .h-captcha:focus-within iframe, .h-captcha.is-focused iframe { outline: 3px solid var(--ink); outline-offset: 3px; }
 .form-msg { font-weight: 700; color: var(--ink); }
 .form-msg:empty { display: none; }
+.form-need { padding-top: 14px; }
+.form-prefill:empty { display: block; }
+.form-prefill:not(:empty) { padding-top: 14px; }
 .botcheck { display: none; }
 .contact-grid { margin-top: clamp(32px, 4vw, 56px); }
 .contact-grid .intro { margin-top: 0; }
