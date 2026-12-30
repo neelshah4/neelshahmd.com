@@ -3,7 +3,7 @@ title: "Pediatric Observation Status and Appeals | Neel Shah"
 description: "Observation stays at children’s hospitals: what to check, which data to pull, whether the two-midnight rule applies, and how a denial is contested."
 canonical: "https://neelshahmd.com/advisory/status-and-appeals/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-29T22:53:46-06:00"
+date_modified: "2026-12-29T23:11:20-06:00"
 ---
 
 # Observation status and appeals at children’s hospitals
@@ -50,7 +50,7 @@ Not by itself. It is a Medicare rule, and it does not alone set status for a chi
 
 Under Medicare Part A (hospital insurance), an inpatient admission is generally appropriate for payment when the admitting physician expects hospital care that crosses two midnights. A shorter stay can also qualify on the physician’s documented judgment.[3] Medicare Advantage plans (private Medicare plans) must follow the same admission criteria,[4] though not Medicare’s audit presumption for stays that cross two midnights.[11]
 
-State Medicaid programs set their own limits. A national review published in December 2026 found that Medicaid expects observation to end within 24 hours in 16 states, within 48 hours in 22 states and Washington, DC, and within 72 hours in three.[17] California and Hawaii have no observation policy, and the other seven vary or do not state an expected maximum.[17] A health plan in the same state may use a different rule. Some state programs use a test like Medicare’s: New York Medicaid generally follows the two-midnight rule, with exceptions.[5] [How to find the rule for one child](https://neelshahmd.com/writing/observation-status-ai-children/)
+State Medicaid programs set their own limits. A national review published in December 2026 found that Medicaid expects observation to end within 24 hours in 16 states, within 48 hours in 22 states and Washington, DC, and within 72 hours in three.[17] California and Hawaii have no observation policy, five states do not specify an expected length, and in Kansas and Illinois it varies.[17] A health plan in the same state may use a different rule. Some state programs use a test like Medicare’s: New York Medicaid generally follows the two-midnight rule, with exceptions.[5] [How to find the rule for one child](https://neelshahmd.com/writing/observation-status-ai-children/)
 
 ## Peer-to-peer, reconsideration or appeal: what is the difference?
 

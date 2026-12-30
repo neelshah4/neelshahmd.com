@@ -3,7 +3,7 @@ title: "Same child, new state: observation status and AI"
 description: "The same three-day stay can be inpatient in one state and observation in another. Ask an AI vendor whose Medicaid rule its tool applies."
 canonical: "https://neelshahmd.com/writing/observation-status-ai-children/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-29T22:16:21-06:00"
+date_modified: "2026-12-29T23:11:20-06:00"
 date_published: "2026-12-29"
 topics: "observation status, inpatient status, Medicaid, utilization review, artificial intelligence, pediatrics"
 terms: "https://neelshahmd.com/terms/"
@@ -21,7 +21,7 @@ The opinions here are my own, not those of my employers.
 
 A child on Medicaid is admitted with respiratory failure, needs high-flow oxygen and goes home three days later. The hospital usually has to bill the stay either as inpatient or as observation, an outpatient label for a patient still in a hospital bed. Judged on time alone, the stay qualifies as inpatient where Medicaid expects observation to end within 24 hours, and can be classified as observation where the limit is 72 hours.[1] The child, the illness and the treatment are the same; only the state differs.
 
-The example comes from a national review of state Medicaid policies published in December 2026. The review found that Medicaid expects observation to end within 24 hours in 16 states, within 48 hours in 22 states and Washington, DC, and within 72 hours in three. California and Hawaii have no observation policy, and the other seven vary or set no upper limit.[1] Time is only part of the answer: a payer can also test how sick the child was.
+The example comes from a national review of state Medicaid policies published in December 2026. The review found that Medicaid expects observation to end within 24 hours in 16 states, within 48 hours in 22 states and Washington, DC, and within 72 hours in three. California and Hawaii have no observation policy, five states do not specify an expected length, and in Kansas and Illinois it varies.[1] Time is only part of the answer: a payer can also test how sick the child was.
 
 **Figure: The same stay can be inpatient in one state, observation in another**
 
