@@ -3,7 +3,7 @@ title: "When an AI-suggested diagnosis becomes a leading question"
 description: "Software that names a diagnosis for a doctor is asking a question. A pediatric sepsis example shows how to tell a leading prompt from a neutral one."
 canonical: "https://neelshahmd.com/writing/ai-suggested-diagnoses/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-29T21:39:08-06:00"
+date_modified: "2026-12-29T22:01:22-06:00"
 date_published: "2026-12-29"
 topics: "clinical documentation integrity, physician queries, ambient AI scribes, pediatric sepsis, claim denials"
 terms: "https://neelshahmd.com/terms/"
@@ -26,6 +26,10 @@ That offer is a query: a question sent to a doctor to clarify the chart so the s
 The guidance is professional advice, not law. It says it is not a basis for denying claims, and that one technical slip alone does not make a query improper. It covers documentation software used during a visit and generative AI that drafts or delivers queries, but does not mention AI scribes, which listen to a visit and draft the note.[1] Applying it to them is my inference. Writing down the “pneumonia” a doctor said is a record. If the scribe adds “severe sepsis” because the numbers suggest it, I would apply the query rules.
 
 ## The same child, asked two ways
+
+**Figure: An invented child: one prompt pushes an answer, the other shows the findings and asks**
+
+Some answers shortened. ACDIS/AHIMA 2026 guidance is advice, not law. Treat any prompt as leading if it leaves out a finding that could change the doctor’s answer.[1]
 
 **Leading (invented)**
 

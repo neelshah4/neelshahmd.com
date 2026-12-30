@@ -28,6 +28,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article-figures.css">
   <script src="/assets/site.js" defer></script>
   <style>
     @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
@@ -231,6 +232,26 @@
           <p data-copy="writing.beyond-auroc.body" data-review>The share of flagged patients who have the outcome, 13 to 26 percent here, is the positive predictive value, or PPV. It holds only at the measured cutoff. To compare the systems, the researchers set each cutoff to catch 60 percent of the sepsis visits analyzed, missing 40 percent; a hospital may alert at a different score.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
           <p data-copy="writing.beyond-auroc.body" data-review>At those PPVs, staff must check about four to eight patients per true case (1 divided by the PPV), counting each visit once. But the model rescored patients every 15 minutes. When scores above the cutoff were counted separately, one in 21 to 35 was followed by sepsis within 12 hours.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
           <p data-copy="writing.beyond-auroc.body" data-review>A higher AUROC did not guarantee a higher PPV. The system with an AUROC of 0.92 had a PPV of 20 percent; one with 0.85 had 26 percent. Sepsis was rarer at the first: 1.8 percent of visits, against 6.4.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+          <figure data-copy="writing.beyond-auroc.figure" class="art-fig art-fig--beyond-auroc" id="fig-1">
+          <p class="art-fig-title">A model can rank patients well and still raise mostly false alarms</p>
+          <div class="au-band">
+            <p class="au-big">0.82 <small>to</small> 0.92</p>
+            <p class="au-say"><b>AUROC of one sepsis model in adults</b> at four US health systems. 1.0 is a perfect ranking.</p>
+          </div>
+          <p class="au-ask">Flagged visits to check for each true case of sepsis, at the cutoffs studied</p>
+          <p class="au-key" aria-hidden="true"><span><i class="yes"></i>Sepsis, by study definition</span><span><i></i>False alarm</span></p>
+          <div class="au-row">
+            <p class="au-big n"><small>About </small>4</p>
+            <p class="au-say"><b>26% of flagged visits had sepsis:</b> highest positive predictive value (PPV) of the four systems, though not the highest AUROC (0.85)</p>
+            <div class="au-dots"><svg class="four" viewBox="0 0 400 100" role="img" aria-label="Four circles, one filled: of about four flagged visits, one had sepsis and the rest were false alarms."><circle cx="47" cy="50" r="46" fill="#CD3E29"/><g fill="none" stroke="#4E5850" stroke-width="6"><circle cx="147" cy="50" r="43"/><circle cx="247" cy="50" r="43"/><circle cx="347" cy="50" r="43"/></g></svg></div>
+          </div>
+          <div class="au-row">
+            <p class="au-big n"><small>About </small>8</p>
+            <p class="au-say"><b>13% of flagged visits had sepsis:</b> lowest PPV of the four systems</p>
+            <div class="au-dots"><svg viewBox="0 0 800 100" role="img" aria-label="Eight circles, one filled: of about eight flagged visits, one had sepsis and the rest were false alarms."><circle cx="47" cy="50" r="46" fill="#CD3E29"/><g fill="none" stroke="#4E5850" stroke-width="6"><circle cx="147" cy="50" r="43"/><circle cx="247" cy="50" r="43"/><circle cx="347" cy="50" r="43"/><circle cx="447" cy="50" r="43"/><circle cx="547" cy="50" r="43"/><circle cx="647" cy="50" r="43"/><circle cx="747" cy="50" r="43"/></g></svg></div>
+          </div>
+          <figcaption>In a 2026 study in JAMA Network Open, cutoffs were set to catch 60 percent of the sepsis visits analyzed, missing 40 percent. Each system had tuned the model on its own past patients. Each visit is counted once.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></figcaption>
+          </figure>
           <p data-copy="writing.beyond-auroc.body" data-review>The model beat its earlier version at every system. But each system had tuned it on its own past patients, so an untuned copy may perform differently. The analysis also left out 10 to 30 percent of sepsis visits, because sepsis came before the first usable score.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
 
           <h2 data-copy="writing.beyond-auroc.body">Why does a rare outcome mean more false alarms?</h2>

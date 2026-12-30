@@ -956,6 +956,10 @@ The guidance is professional advice, not law. It says it is not a basis for deny
 
 ## The same child, asked two ways
 
+**Figure: An invented child: one prompt pushes an answer, the other shows the findings and asks**
+
+Some answers shortened. ACDIS/AHIMA 2026 guidance is advice, not law. Treat any prompt as leading if it leaves out a finding that could change the doctor’s answer.[1]
+
 **Leading (invented)**
 
 Sepsis alert: diagnosis missing
@@ -1065,6 +1069,10 @@ At those PPVs, staff must check about four to eight patients per true case (1 di
 
 A higher AUROC did not guarantee a higher PPV. The system with an AUROC of 0.92 had a PPV of 20 percent; one with 0.85 had 26 percent. Sepsis was rarer at the first: 1.8 percent of visits, against 6.4.[1]
 
+**Figure: A model can rank patients well and still raise mostly false alarms**
+
+In a 2026 study in JAMA Network Open, cutoffs were set to catch 60 percent of the sepsis visits analyzed, missing 40 percent. Each system had tuned the model on its own past patients. Each visit is counted once.[1]
+
 The model beat its earlier version at every system. But each system had tuned it on its own past patients, so an untuned copy may perform differently. The analysis also left out 10 to 30 percent of sepsis visits, because sepsis came before the first usable score.[1]
 
 ## Why does a rare outcome mean more false alarms?
@@ -1171,6 +1179,10 @@ One study of 44 children’s hospitals in 2013 and 2014 looked only at children 
 
 In this invented example, a child stays 60 days, the payer approves every day, and care costs $400,000. The daily rate is $4,000 and the DRG payment is $120,000. The outlier threshold is the DRG payment plus $75,000, and the rule pays 80 percent of any cost above it.
 
+**Figure: In this invented stay, the outlier rule moves the DRG from the lowest payment to the highest**
+
+This invented rule pays 80 percent of the $205,000 above the $195,000 threshold (the DRG payment plus $75,000), and add-on payments are left out. **Other rates could change the order,** so test the real rule on your longest stays.
+
 | Payment method | Payment |
 | --- | --- |
 | Daily rate | Invented stay: 60 days × $4,000 = $240,000 ($160,000 below cost). |
@@ -1255,6 +1267,10 @@ The opinions here are my own, not those of my employers.
 A child on Medicaid is admitted with respiratory failure, needs high-flow oxygen and goes home three days later. The hospital usually has to bill the stay either as inpatient or as observation, an outpatient label for a patient still in a hospital bed. Judged on time alone, the stay qualifies as inpatient where Medicaid expects observation to end within 24 hours, and can be classified as observation where the limit is 72 hours.[1] The child, the illness and the treatment are the same; only the state differs.
 
 The example comes from a national review of state Medicaid policies published in December 2026. The review found that Medicaid expects observation to end within 24 hours in 16 states, within 48 hours in 22 states and Washington, DC, and within 72 hours in three. California and Hawaii have no observation policy, and the other seven vary or set no upper limit.[1] Time is only part of the answer: a payer can also test how sick the child was.
+
+**Figure: The same stay can be inpatient in one state, observation in another**
+
+In 22 states and Washington, DC, the expected limit is 48 hours; a payer can also test how sick the child was, and a health plan may use different rules. The example and state counts are from a December 2026 national review.[1]
 
 The label affects how the hospital is paid. Observation is also common: among children’s hospital stays for common short-stay conditions in six states, 37 percent were observation from 2012 to 2019.[2]
 
@@ -1347,6 +1363,10 @@ In 2024 the federal Government Accountability Office examined Medicaid prior aut
 
 In an invented example, a tool is wrong on 4 percent of 900 adult requests and 20 percent of 100 children’s. Its overall error rate, 5.6 percent, hides that it is wrong on one in five requests for children.
 
+**Figure: One overall error rate can hide how often a tool is wrong on requests for children**
+
+Width shows the number of requests; height shows the share wrong. If a vendor has only one overall figure, treat the tool as untested in children.
+
 ## Which five tests should you run?
 
 Keep real cases in a system approved for patient data, and repeat the tests when the software or criteria change. Tests 1 to 4 fit both the tools hospitals use to prepare requests and the tools insurers use to review them. Ask insurers to run them and share results. Run test 5 regardless.
@@ -1438,6 +1458,10 @@ The opinions here are my own, not those of my employers.
 Suppose a hospital receives 100 denials that it could dispute by phone. It challenges 50 and gets 45 reversed, so it wins 90 percent of its calls and 45 percent of its denials.[1] If your report shows only the 90 percent, you cannot see the 50 denials nobody challenged.
 
 The calls are known as peer-to-peers: a hospital doctor asks an insurer’s doctor to reverse a denial, which is a refusal to pay for care. Medicaid plans may also offer the call earlier, when they intend to deny.[2] The example is hypothetical and comes from a company that hospitals pay to make these calls. In it, a second hospital challenges 95 of its 100 denials and wins 71.[1]
+
+**Figure: At a hypothetical hospital, the same 45 wins are 90% of calls and 45% of denials**
+
+The hypothetical example comes from a company that hospitals pay to make these calls.[1] Ask for both rates, with counts, but do not aim for 100 percent: some denials are correct.
 
 | The company’s example[1] | Wins per call made | Wins per denial received |
 | --- | --- | --- |

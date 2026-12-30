@@ -3,7 +3,7 @@ title: "When a 90% peer-to-peer win rate is also 45%"
 description: "A 90% peer-to-peer win rate can mean 45% of denials reversed, and a high rate can be a warning. Two rates a children’s hospital should ask for."
 canonical: "https://neelshahmd.com/writing/peer-to-peer-win-rate/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-29T21:39:08-06:00"
+date_modified: "2026-12-29T22:01:22-06:00"
 date_published: "2026-12-29"
 topics: "peer-to-peer review, overturn rate, utilization management, claim denials, children’s hospitals"
 terms: "https://neelshahmd.com/terms/"
@@ -22,6 +22,10 @@ The opinions here are my own, not those of my employers.
 Suppose a hospital receives 100 denials that it could dispute by phone. It challenges 50 and gets 45 reversed, so it wins 90 percent of its calls and 45 percent of its denials.[1] If your report shows only the 90 percent, you cannot see the 50 denials nobody challenged.
 
 The calls are known as peer-to-peers: a hospital doctor asks an insurer’s doctor to reverse a denial, which is a refusal to pay for care. Medicaid plans may also offer the call earlier, when they intend to deny.[2] The example is hypothetical and comes from a company that hospitals pay to make these calls. In it, a second hospital challenges 95 of its 100 denials and wins 71.[1]
+
+**Figure: At a hypothetical hospital, the same 45 wins are 90% of calls and 45% of denials**
+
+The hypothetical example comes from a company that hospitals pay to make these calls.[1] Ask for both rates, with counts, but do not aim for 100 percent: some denials are correct.
 
 | The company’s example[1] | Wins per call made | Wins per denial received |
 | --- | --- | --- |

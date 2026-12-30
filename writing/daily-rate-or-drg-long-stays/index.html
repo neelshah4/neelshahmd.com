@@ -28,6 +28,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article-figures.css">
   <script src="/assets/site.js" defer></script>
   <style>
     @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
@@ -234,6 +235,17 @@
 
           <h2 data-copy="writing.daily-rate-or-drg-long-stays.body">One long stay, paid three ways</h2>
           <p data-copy="writing.daily-rate-or-drg-long-stays.body">In this invented example, a child stays 60 days, the payer approves every day, and care costs $400,000. The daily rate is $4,000 and the DRG payment is $120,000. The outlier threshold is the DRG payment plus $75,000, and the rule pays 80 percent of any cost above it.</p>
+          <figure data-copy="writing.daily-rate-or-drg-long-stays.figure" class="art-fig art-fig--daily-rate-or-drg-long-stays" id="fig-1">
+          <p class="art-fig-title">In this invented stay, the outlier rule moves the DRG from the lowest payment to the highest</p>
+          <p class="set">60 days, every day approved. Each full bar is the $400,000 cost of care.</p>
+          <div class="row"><span>DRG, no outlier rule</span><span class="n"><small>pays</small> $120,000</span></div>
+          <div class="pay" role="img" aria-label="Without an outlier rule, the DRG pays $120,000 of the $400,000 cost, which is $280,000 below cost."><div class="drg">DRG</div><div class="gap">$280,000 below cost</div></div>
+          <div class="row"><span>Daily rate</span><span class="n"><small>pays</small> $240,000</span></div>
+          <div class="pay" role="img" aria-label="The daily rate pays 60 days at $4,000 a day, or $240,000 of the $400,000 cost, which is $160,000 below cost."><div class="day">60 days at $4,000 a day</div><div class="gap">$160,000 below cost</div></div>
+          <div class="row"><span>DRG with the outlier rule</span><span class="n"><small>pays</small> $284,000</span></div>
+          <div class="pay" role="img" aria-label="With the outlier rule, the DRG pays $120,000 and the rule adds $164,000, for a total of $284,000 of the $400,000 cost, which is $116,000 below cost."><div class="drg"><span class="n">$120,000</span>DRG</div><div class="rule"><span class="n">+$164,000</span>outlier rule</div><div class="gap">$116,000 below cost</div></div>
+          <figcaption>This invented rule pays 80 percent of the $205,000 above the $195,000 threshold (the DRG payment plus $75,000), and <span class="nw">add-on</span> payments are left out. <b>Other rates could change the order,</b> so test the real rule on your longest stays.</figcaption>
+          </figure>
           <table class="table" data-copy="writing.daily-rate-or-drg-long-stays.table">
             <thead><tr><th scope="col" style="width:32%">Payment method</th><th scope="col">Payment</th></tr></thead>
             <tbody>

@@ -28,6 +28,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article-figures.css">
   <script src="/assets/site.js" defer></script>
   <style>
     @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
@@ -226,6 +227,29 @@
           <p data-copy="writing.ai-suggested-diagnoses.body" data-review>The guidance is professional advice, not law. It says it is not a basis for denying claims, and that one technical slip alone does not make a query improper. It covers documentation software used during a visit and generative AI that drafts or delivers queries, but does not mention AI scribes, which listen to a visit and draft the note.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> Applying it to them is my inference. Writing down the “pneumonia” a doctor said is a record. If the scribe adds “severe sepsis” because the numbers suggest it, I would apply the query rules.</p>
 
           <h2 data-copy="writing.ai-suggested-diagnoses.body">The same child, asked two ways</h2>
+          <figure data-copy="writing.ai-suggested-diagnoses.figure" class="art-fig art-fig--ai-suggested-diagnoses" id="fig-1">
+          <p class="art-fig-title">An invented child: one prompt pushes an answer, the other shows the findings and asks</p>
+          <p class="af-say af-lead"><b>The leading prompt</b> leaves out blood pressure, lactate and alertness, then offers</p>
+          <div class="af-row af-one">
+          <p class="af-n"><b>1</b> <span>answer</span></p>
+          <svg viewBox="0 0 100 98" preserveAspectRatio="none" aria-hidden="true"><path d="M0 34C78 34 68 0 100 0V98C68 98 78 62 0 62Z" fill="#BF3A26"/></svg>
+          <div class="af-big">Add “severe sepsis with acute respiratory failure due to pneumonia” to the assessment?<div class="af-btn" role="img" aria-label="The prompt offers two buttons: Accept and Dismiss."><span>Accept</span> <span>Dismiss</span></div></div>
+          </div>
+          <p class="af-say"><b>The neutral prompt</b> cites findings, such as “heart rate 152” (nursing flowsheet, 14:10), then offers</p>
+          <div class="af-row af-six">
+          <p class="af-n"><b>6</b> <span>answers</span></p>
+          <svg viewBox="0 0 100 182" preserveAspectRatio="none" aria-hidden="true"><g fill="none" stroke="#1E231F" stroke-width="3"><path vector-effect="non-scaling-stroke" d="M0 91C60 91 45 13.5 100 13.5"/><path vector-effect="non-scaling-stroke" d="M0 91C60 91 45 44.5 100 44.5"/><path vector-effect="non-scaling-stroke" d="M0 91C60 91 45 75.5 100 75.5"/><path vector-effect="non-scaling-stroke" d="M0 91C60 91 45 106.5 100 106.5"/><path vector-effect="non-scaling-stroke" d="M0 91C60 91 45 137.5 100 137.5"/><path vector-effect="non-scaling-stroke" d="M0 91C60 91 45 168.5 100 168.5"/></g></svg>
+          <ul role="list">
+          <li>Pneumonia, without acute respiratory failure or sepsis</li>
+          <li>Pneumonia with acute respiratory failure, without sepsis</li>
+          <li>Sepsis due to pneumonia, organ dysfunction related to the sepsis</li>
+          <li>Pneumonia, organ dysfunction from another cause, no sepsis</li>
+          <li>Other (please specify)</li>
+          <li>Unable to determine</li>
+          </ul>
+          </div>
+          <figcaption>Some answers shortened. ACDIS/AHIMA 2026 guidance is advice, not law. Treat any prompt as leading if it leaves out a finding that could change the doctor’s answer.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></figcaption>
+          </figure>
           <table class="table table--pair" data-copy="writing.ai-suggested-diagnoses.table" data-review>
             <colgroup><col style="width:46%"><col></colgroup>
             <tbody>

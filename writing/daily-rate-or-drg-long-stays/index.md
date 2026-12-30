@@ -3,7 +3,7 @@ title: "Daily rate or DRG? Start with your longest stays"
 description: "Moving from a daily rate to a DRG? Read the outlier rule first, then price your children’s hospital’s longest stays under both methods."
 canonical: "https://neelshahmd.com/writing/daily-rate-or-drg-long-stays/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-29T21:39:08-06:00"
+date_modified: "2026-12-29T22:01:22-06:00"
 date_published: "2026-12-29"
 topics: "DRG payment, APR-DRG, per diem payment, Medicaid, outlier payment, long hospital stays, children’s hospitals"
 terms: "https://neelshahmd.com/terms/"
@@ -28,6 +28,10 @@ One study of 44 children’s hospitals in 2013 and 2014 looked only at children 
 ## One long stay, paid three ways
 
 In this invented example, a child stays 60 days, the payer approves every day, and care costs $400,000. The daily rate is $4,000 and the DRG payment is $120,000. The outlier threshold is the DRG payment plus $75,000, and the rule pays 80 percent of any cost above it.
+
+**Figure: In this invented stay, the outlier rule moves the DRG from the lowest payment to the highest**
+
+This invented rule pays 80 percent of the $205,000 above the $195,000 threshold (the DRG payment plus $75,000), and add-on payments are left out. **Other rates could change the order,** so test the real rule on your longest stays.
 
 | Payment method | Payment |
 | --- | --- |

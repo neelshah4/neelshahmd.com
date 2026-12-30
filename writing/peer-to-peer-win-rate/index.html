@@ -28,6 +28,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/assets/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/article-figures.css">
   <script src="/assets/site.js" defer></script>
   <style>
     @media (prefers-reduced-motion: no-preference) { @view-transition { navigation: auto; } }
@@ -225,6 +226,19 @@
           <h2 style="margin-top:0" data-copy="writing.peer-to-peer-win-rate.body">The same 45 wins make two different rates</h2>
           <p data-copy="writing.peer-to-peer-win-rate.answer" data-review>Suppose a hospital receives 100 denials that it could dispute by phone. It challenges 50 and gets 45 reversed, so it wins 90 percent of its calls and 45 percent of its denials.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> If your report shows only the 90 percent, you cannot see the 50 denials nobody challenged.</p>
           <p data-copy="writing.peer-to-peer-win-rate.body" data-review>The calls are known as <span class="nw">peer-to-peers</span>: a hospital doctor asks an insurer’s doctor to reverse a denial, which is a refusal to pay for care. Medicaid plans may also offer the call earlier, when they intend to deny.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup> The example is hypothetical and comes from a company that hospitals pay to make these calls. In it, a second hospital challenges 95 of its 100 denials and wins 71.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+          <figure data-copy="writing.peer-to-peer-win-rate.figure" class="art-fig art-fig--peer-to-peer-win-rate" id="fig-1">
+          <p class="art-fig-title">At a hypothetical hospital, the same 45&nbsp;wins are 90% of calls and 45% of denials</p>
+          <p class="p2p-kind">Each square is one of the hospital’s 100 denials open to a phone call.</p>
+          <div class="p2p-draw">
+          <p class="p2p-t p2p-calls"><b class="p2p-big">90%</b> 45 of 50 calls won <span class="p2p-x" aria-hidden="true"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2l10 10M12 2L2 12" stroke="#1E231F" stroke-width="3"/></svg>calls lost</span></p>
+          <i class="p2p-b p2p-b-calls" aria-hidden="true"></i>
+          <svg class="p2p-field" viewBox="0 0 230 230" role="img" aria-label="One hundred squares, one for each denial. The hospital challenged the top 50. A solid red block marks the 45 it got reversed, and crosses mark the calls that did not reverse a denial. The bottom 50 squares are empty: nobody challenged them."><path d="M1 1h227v91h-113v21h-114z" fill="#CD3E29"/><path d="M1 23h227M1 46h227M1 69h227M1 92h114M23 1v112M46 1v112M69 1v112M92 1v112M115 1v91M138 1v91M161 1v91M184 1v91M207 1v91" stroke="#8F2616" stroke-width="1.2"/><text x="18" y="68" font-size="62" letter-spacing="-1">45</text><text x="86" y="68" font-size="24">reversed</text><path d="M117 94h18v18h-18zM140 94h18v18h-18zM163 94h18v18h-18zM186 94h18v18h-18zM209 94h18v18h-18z" fill="none" stroke="#5F6A5D" stroke-width="1.6"/><path d="M120 97l12 12M132 97l-12 12M143 97l12 12M155 97l-12 12M166 97l12 12M178 97l-12 12M189 97l12 12M201 97l-12 12M212 97l12 12M224 97l-12 12" stroke="#1E231F" stroke-width="3.2"/><path d="M2 117h18v18h-18zM25 117h18v18h-18zM48 117h18v18h-18zM71 117h18v18h-18zM94 117h18v18h-18zM117 117h18v18h-18zM140 117h18v18h-18zM163 117h18v18h-18zM186 117h18v18h-18zM209 117h18v18h-18zM2 140h18v18h-18zM25 140h18v18h-18zM48 140h18v18h-18zM71 140h18v18h-18zM94 140h18v18h-18zM117 140h18v18h-18zM140 140h18v18h-18zM163 140h18v18h-18zM186 140h18v18h-18zM209 140h18v18h-18zM2 163h18v18h-18zM25 163h18v18h-18zM48 163h18v18h-18zM71 163h18v18h-18zM94 163h18v18h-18zM117 163h18v18h-18zM140 163h18v18h-18zM163 163h18v18h-18zM186 163h18v18h-18zM209 163h18v18h-18zM2 186h18v18h-18zM25 186h18v18h-18zM48 186h18v18h-18zM71 186h18v18h-18zM94 186h18v18h-18zM117 186h18v18h-18zM140 186h18v18h-18zM163 186h18v18h-18zM186 186h18v18h-18zM209 186h18v18h-18zM2 209h18v18h-18zM25 209h18v18h-18zM48 209h18v18h-18zM71 209h18v18h-18zM94 209h18v18h-18zM117 209h18v18h-18zM140 209h18v18h-18zM163 209h18v18h-18zM186 209h18v18h-18zM209 209h18v18h-18z" fill="none" stroke="#5F6A5D" stroke-width="1.6"/></svg>
+          <i class="p2p-b p2p-b-none" aria-hidden="true"></i><i class="p2p-b p2p-b-all" aria-hidden="true"></i>
+          <p class="p2p-t p2p-none">50 denials nobody challenged</p>
+          <p class="p2p-t p2p-all"><b class="p2p-big">45%</b> <span>45 of 100 denials reversed</span></p>
+          </div>
+          <figcaption>The hypothetical example comes from a company that hospitals pay to make these calls.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> Ask for both rates, with counts, but do not aim for 100 percent: some denials are correct.</figcaption>
+          </figure>
           <table class="table table--compare" data-copy="writing.peer-to-peer-win-rate.table" data-review>
             <thead><tr><th scope="col" style="width:32%">The company’s example<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></th><th scope="col">Wins per call made</th><th scope="col">Wins per denial received</th></tr></thead>
             <tbody>
