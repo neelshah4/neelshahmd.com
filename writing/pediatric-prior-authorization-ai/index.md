@@ -3,7 +3,7 @@ title: "Prior-authorization AI for children: five tests before you trust it"
 description: "Children are a blind spot in prior-authorization AI. What oversight and research miss, and five tests to run before a hospital trusts a tool."
 canonical: "https://neelshahmd.com/writing/pediatric-prior-authorization-ai/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-29T22:01:22-06:00"
+date_modified: "2026-12-29T22:16:21-06:00"
 date_published: "2026-12-29"
 topics: "prior authorization, artificial intelligence, pediatrics, Medicaid, children’s hospitals"
 terms: "https://neelshahmd.com/terms/"
@@ -29,7 +29,7 @@ In an invented example, a tool is wrong on 4 percent of 900 adult requests and 2
 
 **Figure: One overall error rate can hide how often a tool is wrong on requests for children**
 
-Width shows the number of requests; height shows the share wrong. If a vendor has only one overall figure, treat the tool as untested in children.
+Width shows the number of requests; height shows the share wrong.
 
 ## Which five tests should you run?
 

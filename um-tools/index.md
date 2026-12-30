@@ -3,16 +3,16 @@ title: "Utilization Management Tools I Built | Neel Shah, MD, MSc"
 description: "Three utilization management tools by a physician advisor: peer-to-peer outcomes, case rate versus daily rate, and call scheduling. All demo data is invented."
 canonical: "https://neelshahmd.com/um-tools/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-22T23:15:48-06:00"
+date_modified: "2026-12-29T22:18:00-06:00"
 ---
 
 # Three tools I built for utilization management
 
-Utilization management (UM) checks whether each hospital stay is medically necessary at its level of care. A physician advisor needs to know which denials were reversed, what each stay was paid, and who takes the next call with a health plan. I built one tool for each question. Every result shown in the demos is invented.
+Utilization management (UM) checks whether each hospital stay is medically necessary at its level of care. A physician advisor needs to know which denials were reversed, what each stay was paid, and who takes the next peer-to-peer call, in which a hospital physician and the health plan’s physician discuss a denial. I built one tool for each question. Every result shown in the demos is invented.
 
 1. **[Peer-to-peer dashboard](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)**
    Which denials did a call with the health plan reverse?
-   Helps decide which payer patterns to raise, where documentation needs work and which cases to appeal.
+   Helps decide which payer patterns to raise, where documentation needs work and which cases to appeal. The dashboard counts results and does not coach the call.
    Excel
 2. **[Medicaid payment dashboard](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)**
    What would the same Medicaid stay be paid each way?

@@ -54,6 +54,10 @@
     {
       "@type": "Audience",
       "audienceType": "Health-AI companies"
+    },
+    {
+      "@type": "Audience",
+      "audienceType": "Children's hospitals"
     }
   ],
   "url": "https://neelshahmd.com/ai/"
@@ -63,6 +67,21 @@
 {
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://neelshahmd.com/ai/#page",
+      "url": "https://neelshahmd.com/ai/",
+      "name": "Clinical validation of health AI for children’s care",
+      "description": "A pediatric intensivist and clinical informaticist who checks health AI against pediatric data and bedside practice. Validation and advisory inquiries.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-29T22:18:14-06:00",
+      "isPartOf": {
+        "@id": "https://neelshahmd.com/#website"
+      },
+      "about": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
     {
       "@type": "WebSite",
       "@id": "https://neelshahmd.com/#website",
@@ -150,7 +169,7 @@
       <h1 class="page-title" id="ai-h" data-copy="ai.h1">Clinical validation of health AI for children’s care</h1>
       <div class="hero-split">
         <div>
-          <p class="intro" data-copy="ai.intro">I check whether an AI product works in children: against pediatric data, and against what happens at the bedside. Companies can ask me for a product review, a validation plan or an advisory-board seat.</p>
+          <p class="intro" data-copy="ai.intro">I check whether an AI product works in children: against pediatric data, and against what happens at the bedside. Companies, children’s hospitals and their AI committees can ask me for a product review, a validation plan or an advisory-board seat.</p>
           <a class="go" href="/contact/" data-copy="ai.cta">Send an inquiry</a>
         </div>
         <ul class="roles-strip" data-copy="ai.intro">
@@ -186,7 +205,7 @@
     <div class="wrap">
       <div class="section-head">
         <h2 class="big-h" id="method-h" data-copy="ai.method.heading">How I evaluate a tool</h2>
-        <p class="lede" data-copy="ai.method.lede">Five checks, drawn from papers I wrote or <span class="nw">co-wrote</span>. Many of them study children on ECMO, the machine that takes over for failing lungs or heart.</p>
+        <p class="lede" data-copy="ai.method.lede">Five checks, drawn from papers I wrote or <span class="nw">co-wrote</span>. Many of them study children on ECMO, the machine that takes over for failing lungs or heart. My published prediction-model papers cover only ECMO, <span class="nw">COVID-19</span> and kidney injury.</p>
       </div>
       <div class="check-first" data-copy="ai.method.step-1">
         <span class="check-n" aria-hidden="true">1</span>
@@ -227,6 +246,7 @@
           <h3 class="row-lead">Keep a physician at the decision.</h3>
           <div>
             <p class="row-text">My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside (<a href="https://pubmed.ncbi.nlm.nih.gov/36376506/">PMID 36376506</a>).</p>
+            <p class="row-text">Before alerts go live, I also ask how many will fire each day, how many patients staff must check for each true case, and who responds. Read the answers beside net benefit (true alerts, minus a penalty for each false one). <a href="/writing/beyond-auroc/">What to ask for besides the AUROC</a></p>
           </div>
         </li>
       </ol>
@@ -257,6 +277,7 @@
         <li id="documentation">
           <h3 data-copy="ai.block.documentation.heading">Documentation and AI scribes</h3>
           <p data-copy="ai.block.documentation.body">The clinical note feeds coding and medical-necessity review, so an error in an AI draft can reach a claim. I can review drafted notes for accuracy and for what a coder and a health plan need to see.</p>
+          <p class="inline-links"><a class="more" href="/writing/ai-suggested-diagnoses/">When an <span class="nw">AI-suggested</span> diagnosis becomes a leading question</a></p>
         </li>
         <li id="utilization">
           <h3 data-copy="ai.block.um.heading">Utilization review and prior authorization</h3>
@@ -344,11 +365,19 @@
         </div>
         <div class="faq-item">
           <h3 data-copy="ai.faq.2">Why can an AI model that works in adults fail in children?</h3>
-          <p data-copy="ai.faq.2" data-review>Children of different ages differ from one another as well as from adults. Even a kidney-injury model tested in critically ill children ranked risk poorly on data from other hospitals (AUROC 0.65 to 0.78) until new features were added (0.80 to 0.88; <a href="https://pubmed.ncbi.nlm.nih.gov/42183744/">PMID 42183744</a>). The AAP says most generative AI tools are trained on data where children are underrepresented.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
+          <p data-copy="ai.faq.2" data-review>Children of different ages differ from one another as well as from adults. A kidney-injury model tested in critically ill children ranked risk poorly on multicenter data, even after recalibration (AUROC 0.65 to 0.78), until new features were added (0.80 to 0.88; <a href="https://pubmed.ncbi.nlm.nih.gov/42183744/">PMID 42183744</a>). I <span class="nw">co-authored</span> that study. Early kidney injury occurred in 2.2% to 2.7% of its 186,540 ICU admissions. With the new features, AUPRC (roughly, how often flags are right across cutoffs) was 0.13 to 0.22.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-12">12</a><span class="visually-hidden">]</span></sup> The AAP says most generative AI tools are trained on data where children are underrepresented.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
         </div>
         <div class="faq-item">
           <h3 data-copy="ai.faq.3">How would you validate AI for pediatric utilization review?</h3>
           <p data-copy="ai.faq.3" data-review>I would have at least two physicians review the same stays without seeing the tool’s answer, and report how often they agree. Their shared answer is the standard. I would read the stays the tool passed as well as the ones it flagged, because a missed case raises no alert. I would report results by age, from newborns to teenagers. And I would name in advance the decisions a person must make, starting with any denial or change of status.</p>
+        </div>
+        <div class="faq-item">
+          <h3 data-copy="ai.faq.5">What should a hospital ask before buying a pediatric deterioration model?</h3>
+          <p data-copy="ai.faq.5" data-review>Ask how many flagged patients staff must check for each true case, compared with the score you use now. In one study of children, a machine-learning model tested on a later period beat the hospital’s early warning score on AUROC (0.785 against 0.708). But at the score’s alert threshold, where each caught only 9% of events, 6% of the model’s flags were true, against 29% for the score. That is 17 evaluations per true event, against 3.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-6">6</a><span class="visually-hidden">]</span></sup> Ask about outcomes too. In a <span class="nw">21-hospital</span> randomized trial, a bedside early warning score (not AI) did not significantly lower deaths.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-7">7</a><span class="visually-hidden">]</span></sup></p>
+        </div>
+        <div class="faq-item">
+          <h3 data-copy="ai.faq.6">Why can a <span class="nw">prior-authorization</span> tool built on adults fail children?</h3>
+          <p data-copy="ai.faq.6" data-review>Children are judged by different rules, and results for them may go unreported. At least one published criteria set separates adult and pediatric hospital stays.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-8">8</a><span class="visually-hidden">]</span></sup> A 2026 review of 16 studies of AI in prior authorization described no results for children.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-9">9</a><span class="visually-hidden">]</span></sup> Medicaid’s standard under 21 is broader than for adults: care to “correct or ameliorate” a condition.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-10">10</a><span class="visually-hidden">]</span></sup> Medicaid <span class="nw">managed-care</span> plans must post the previous year’s approval and denial percentages by March 31, so look for your plans’ numbers on their websites. The figures exclude drugs, and the rule does not ask for a split by age.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-11">11</a><span class="visually-hidden">]</span></sup> <a href="/writing/pediatric-prior-authorization-ai/">Five tests to run on such a tool</a></p>
         </div>
       </div>
     </div>
@@ -373,6 +402,13 @@
         <li id="src-3">InterQual Acute Pediatric Criteria (product sheet). Optum. <a href="https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf">optum.com</a></li>
         <li id="src-4">Fundamentals of the MCG Care Guidelines Pediatric Inpatient &amp; Surgical Care (course page; course provider MCG). The Commission. <a href="https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0">yourcommission.org</a></li>
         <li id="src-5">AAP publishes guidance for AI use in pediatrics. Healio; October 5, 2026. <a href="https://www.healio.com/news/pediatrics/20261005/aap-publishes-guidance-for-ai-use-in-pediatrics">healio.com</a></li>
+        <li id="src-6">Foote HP, Shaikh Z, Witt D, et al. Development and Temporal Validation of a Machine Learning Model to Predict Clinical Deterioration. Hospital Pediatrics; 2024;14(1):<span class="nw">11-20</span>. <a href="https://doi.org/10.1542/hpeds.2023-007308">doi.org</a></li>
+        <li id="src-7">Parshuram CS, Dryden-Palmer K, Farrell C, et al. Effect of a Pediatric Early Warning System on <span class="nw">All-Cause</span> Mortality in Hospitalized Pediatric Patients: The EPOCH Randomized Clinical Trial. JAMA; 2018;319(10):<span class="nw">1002-1012</span>. <a href="https://doi.org/10.1001/jama.2018.0948">doi.org</a></li>
+        <li id="src-8">InterQual Criteria (publisher’s product brochure). Change Healthcare; 2021. <a href="https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/InterQual_Criteria._Download.pdf">optum.com</a></li>
+        <li id="src-9">Mousavi T, Tohme Shaya F, Cooke CE. Artificial intelligence in prior authorization and coverage decisions: A systematic review of methods, evidence gaps, and future implications for patient access. Journal of Managed Care &amp; Specialty Pharmacy; 2026;32(9):<span class="nw">1135-1153</span>. PMID 42640127. <a href="https://doi.org/10.18553/jmcp.2026.32.9.1135">doi.org</a></li>
+        <li id="src-10">Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) Guide for States: Coverage in the Medicaid Benefit for Children, sections III and V, and the appendix. Centers for Medicare &amp; Medicaid Services; May 2026. <a href="https://www.medicaid.gov/medicaid/benefits/downloads/epsdt-coverage-guide.pdf">medicaid.gov</a></li>
+        <li id="src-11">42 CFR § 438.210, Coverage and authorization of services, paragraph (f). Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/438.210">law.cornell.edu</a></li>
+        <li id="src-12">Dziorny AC, Drury S, Clark A, et al. External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data. <cite>Critical Care Explorations</cite>; 2026;8(6):e1425. <a href="https://doi.org/10.1097/CCE.0000000000001425">doi.org</a></li>
       </ol>
     </div>
   </section>

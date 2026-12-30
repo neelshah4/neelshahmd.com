@@ -3,7 +3,7 @@ title: "What to ask for besides the AUROC"
 description: "A model can rank patients well and still raise mostly false alarms. What AUPRC, calibration and positive predictive value add to one AUROC."
 canonical: "https://neelshahmd.com/writing/beyond-auroc/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-29T22:01:22-06:00"
+date_modified: "2026-12-29T22:16:21-06:00"
 date_published: "2026-12-29"
 topics: "AUROC, AUPRC, calibration, positive predictive value, clinical prediction models, class imbalance"
 terms: "https://neelshahmd.com/terms/"
@@ -33,7 +33,7 @@ A higher AUROC did not guarantee a higher PPV. The system with an AUROC of 0.92 
 
 **Figure: A model can rank patients well and still raise mostly false alarms**
 
-In a 2026 study in JAMA Network Open, cutoffs were set to catch 60 percent of the sepsis visits analyzed, missing 40 percent. Each system had tuned the model on its own past patients. Each visit is counted once.[1]
+In a 2026 study in JAMA Network Open, cutoffs were set to catch 60 percent of the sepsis visits analyzed, missing 40 percent. Each system had tuned the model on its own past patients. The rows count each visit once. When every score above the cutoff was counted separately, one in 21 to 35 was followed by sepsis within 12 hours.[1]
 
 The model beat its earlier version at every system. But each system had tuned it on its own past patients, so an untuned copy may perform differently. The analysis also left out 10 to 30 percent of sepsis visits, because sepsis came before the first usable score.[1]
 

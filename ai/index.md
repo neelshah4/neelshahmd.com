@@ -3,12 +3,12 @@ title: "Pediatric Clinical AI Advisor | Neel Shah, MD, MSc"
 description: "A pediatric intensivist and clinical informaticist who checks health AI against pediatric data and bedside practice. Validation and advisory inquiries."
 canonical: "https://neelshahmd.com/ai/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-23T00:48:19-06:00"
+date_modified: "2026-12-29T22:18:14-06:00"
 ---
 
 # Clinical validation of health AI for children’s care
 
-I check whether an AI product works in children: against pediatric data, and against what happens at the bedside. Companies can ask me for a product review, a validation plan or an advisory-board seat.
+I check whether an AI product works in children: against pediatric data, and against what happens at the bedside. Companies, children’s hospitals and their AI committees can ask me for a product review, a validation plan or an advisory-board seat.
 
 [Send an inquiry](https://neelshahmd.com/contact/)
 
@@ -33,7 +33,7 @@ I am open to single reviews, longer validation work and board seats. I will list
 
 ## How I evaluate a tool
 
-Five checks, drawn from papers I wrote or co-wrote. Many of them study children on ECMO, the machine that takes over for failing lungs or heart.
+Five checks, drawn from papers I wrote or co-wrote. Many of them study children on ECMO, the machine that takes over for failing lungs or heart. My published prediction-model papers cover only ECMO, COVID-19 and kidney injury.
 
 ### Check the labels against the bedside.
 
@@ -57,6 +57,7 @@ EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Im
    Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author. [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/) [DOI 10.3390/jcm9092718](https://doi.org/10.3390/jcm9092718)
 4. **Keep a physician at the decision.**
    My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside ([PMID 36376506](https://pubmed.ncbi.nlm.nih.gov/36376506/)).
+   Before alerts go live, I also ask how many will fire each day, how many patients staff must check for each true case, and who responds. Read the answers beside net benefit (true alerts, minus a penalty for each false one). [What to ask for besides the AUROC](https://neelshahmd.com/writing/beyond-auroc/)
 
 **How well the models in three of my papers ranked risk.** AUROC runs from 0.5 (a coin flip) to 1.0 (perfect). Each bar spans the reported values. The studies differ in patients and outcomes, so the bars are not a contest.
 
@@ -73,6 +74,7 @@ EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Im
   A model that works in adults, or at one hospital, can fail in children or at the next hospital. I check who was in the training data and how the model performs in a new pediatric population.
 - **Documentation and AI scribes**
   The clinical note feeds coding and medical-necessity review, so an error in an AI draft can reach a claim. I can review drafted notes for accuracy and for what a coder and a health plan need to see.
+  [When an AI-suggested diagnosis becomes a leading question](https://neelshahmd.com/writing/ai-suggested-diagnoses/)
 - **Utilization review and prior authorization**
   For Medicare Advantage plans, CMS says software may assist but cannot alone deny an admission.[2] Products for children also need pediatric criteria, which include levels such as neonatal intensive care.[3,4]
   [Hospital advisory](https://neelshahmd.com/advisory/) [A tool I built](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)
@@ -120,11 +122,19 @@ Ask whose data it learned from, what counted as the right answer, and how it did
 
 ### Why can an AI model that works in adults fail in children?
 
-Children of different ages differ from one another as well as from adults. Even a kidney-injury model tested in critically ill children ranked risk poorly on data from other hospitals (AUROC 0.65 to 0.78) until new features were added (0.80 to 0.88; [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/)). The AAP says most generative AI tools are trained on data where children are underrepresented.[1]
+Children of different ages differ from one another as well as from adults. A kidney-injury model tested in critically ill children ranked risk poorly on multicenter data, even after recalibration (AUROC 0.65 to 0.78), until new features were added (0.80 to 0.88; [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/)). I co-authored that study. Early kidney injury occurred in 2.2% to 2.7% of its 186,540 ICU admissions. With the new features, AUPRC (roughly, how often flags are right across cutoffs) was 0.13 to 0.22.[12] The AAP says most generative AI tools are trained on data where children are underrepresented.[1]
 
 ### How would you validate AI for pediatric utilization review?
 
 I would have at least two physicians review the same stays without seeing the tool’s answer, and report how often they agree. Their shared answer is the standard. I would read the stays the tool passed as well as the ones it flagged, because a missed case raises no alert. I would report results by age, from newborns to teenagers. And I would name in advance the decisions a person must make, starting with any denial or change of status.
+
+### What should a hospital ask before buying a pediatric deterioration model?
+
+Ask how many flagged patients staff must check for each true case, compared with the score you use now. In one study of children, a machine-learning model tested on a later period beat the hospital’s early warning score on AUROC (0.785 against 0.708). But at the score’s alert threshold, where each caught only 9% of events, 6% of the model’s flags were true, against 29% for the score. That is 17 evaluations per true event, against 3.[6] Ask about outcomes too. In a 21-hospital randomized trial, a bedside early warning score (not AI) did not significantly lower deaths.[7]
+
+### Why can a prior-authorization tool built on adults fail children?
+
+Children are judged by different rules, and results for them may go unreported. At least one published criteria set separates adult and pediatric hospital stays.[8] A 2026 review of 16 studies of AI in prior authorization described no results for children.[9] Medicaid’s standard under 21 is broader than for adults: care to “correct or ameliorate” a condition.[10] Medicaid managed-care plans must post the previous year’s approval and denial percentages by March 31, so look for your plans’ numbers on their websites. The figures exclude drugs, and the rule does not ask for a split by age.[11] [Five tests to run on such a tool](https://neelshahmd.com/writing/pediatric-prior-authorization-ai/)
 
 ## Tell me what your product does
 
@@ -139,3 +149,10 @@ If you are building or buying AI that will reach a child’s care, say what it d
 3. InterQual Acute Pediatric Criteria (product sheet). Optum. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf)
 4. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
 5. AAP publishes guidance for AI use in pediatrics. Healio; October 5, 2026. [healio.com](https://www.healio.com/news/pediatrics/20261005/aap-publishes-guidance-for-ai-use-in-pediatrics)
+6. Foote HP, Shaikh Z, Witt D, et al. Development and Temporal Validation of a Machine Learning Model to Predict Clinical Deterioration. Hospital Pediatrics; 2024;14(1):11-20. [doi.org](https://doi.org/10.1542/hpeds.2023-007308)
+7. Parshuram CS, Dryden-Palmer K, Farrell C, et al. Effect of a Pediatric Early Warning System on All-Cause Mortality in Hospitalized Pediatric Patients: The EPOCH Randomized Clinical Trial. JAMA; 2018;319(10):1002-1012. [doi.org](https://doi.org/10.1001/jama.2018.0948)
+8. InterQual Criteria (publisher’s product brochure). Change Healthcare; 2021. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/InterQual_Criteria._Download.pdf)
+9. Mousavi T, Tohme Shaya F, Cooke CE. Artificial intelligence in prior authorization and coverage decisions: A systematic review of methods, evidence gaps, and future implications for patient access. Journal of Managed Care & Specialty Pharmacy; 2026;32(9):1135-1153. PMID 42640127. [doi.org](https://doi.org/10.18553/jmcp.2026.32.9.1135)
+10. Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) Guide for States: Coverage in the Medicaid Benefit for Children, sections III and V, and the appendix. Centers for Medicare & Medicaid Services; May 2026. [medicaid.gov](https://www.medicaid.gov/medicaid/benefits/downloads/epsdt-coverage-guide.pdf)
+11. 42 CFR § 438.210, Coverage and authorization of services, paragraph (f). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/438.210)
+12. Dziorny AC, Drury S, Clark A, et al. External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data. *Critical Care Explorations*; 2026;8(6):e1425. [doi.org](https://doi.org/10.1097/CCE.0000000000001425)

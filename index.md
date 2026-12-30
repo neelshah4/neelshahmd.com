@@ -3,7 +3,7 @@ title: "Neel Shah, MD, MSc | Pediatric ICU, Physician Advisor, AI"
 description: "Neel Shah, MD, MSc, is a pediatric intensivist at Washington University in St. Louis, a physician advisor and a board-certified clinical informaticist."
 canonical: "https://neelshahmd.com/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-27T17:29:07-06:00"
+date_modified: "2026-12-29T22:12:52-06:00"
 ---
 
 # Neel Shah, MD, MSc
@@ -39,6 +39,10 @@ My published work tests prediction models in critically ill children and adults 
 - An advisory-board seat
 
 [How I evaluate a tool](https://neelshahmd.com/ai/)
+
+- Hospitals choosing an AI product can start with [how I evaluate a tool](https://neelshahmd.com/ai/).
+- Case managers and new physician advisors can read [how patient status and appeals work](https://neelshahmd.com/advisory/status-and-appeals/).
+- Readers who want the methods can go to [my writing](https://neelshahmd.com/writing/) or [my research](https://neelshahmd.com/research/).
 
 ## How AI fits a utilization decision
 

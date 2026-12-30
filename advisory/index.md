@@ -3,7 +3,7 @@ title: "Pediatric Physician Advisor: Status, Denials | Neel Shah"
 description: "Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome."
 canonical: "https://neelshahmd.com/advisory/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-23T00:42:05-06:00"
+date_modified: "2026-12-29T22:18:00-06:00"
 ---
 
 # What can a pediatric physician advisor do for a children’s hospital?
@@ -42,7 +42,7 @@ What I would review
 
 When a health plan disputes medical necessity, it often offers a peer-to-peer: a call between a hospital physician and the plan’s medical director.[1] A pediatric physician-advisor program writing in 2024 called the call arguably the highest-value step in the denials and appeals process.[1]
 
-[How to count an overturn rate](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)
+[How to count an overturn rate](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/) [Two peer-to-peer win rates to ask for](https://neelshahmd.com/writing/peer-to-peer-win-rate/)
 
 What I would review
 
@@ -54,6 +54,8 @@ What I would review
 
 Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.[1] If AI drafts the appeal letter, check each clinical fact and number in it against the record.
 
+[How peer-to-peer, reconsideration and appeal differ](https://neelshahmd.com/advisory/status-and-appeals/)
+
 What I would review
 
 - Denials by payer, reason and service
@@ -64,6 +66,8 @@ What I would review
 
 Clinical documentation integrity (CDI) checks that the chart shows how sick the child is, in terms that coders and health plans can use. When an ambient AI scribe, software that listens to the visit, drafts part of the note, the same check applies to text no clinician typed.
 
+[When an AI-suggested diagnosis becomes a leading question](https://neelshahmd.com/writing/ai-suggested-diagnoses/)
+
 What I would review
 
 - Whether the note supports the diagnoses that are coded
@@ -72,9 +76,9 @@ What I would review
 
 ### AI products sold for utilization review
 
-Software can check a record against criteria sets such as InterQual and MCG.[2,3,4] For Medicare Advantage plans, CMS said in 2024 that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.[4] I hold AI for children’s hospitals to the same standard.
+Software can check a record against criteria sets such as InterQual and MCG.[2,3,4] For Medicare Advantage plans, CMS said in 2024 that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.[4] I hold AI for children’s hospitals to the same standard. Prior authorization, a plan’s approval before care, is part of utilization review, so I would test AI used for it the same way.
 
-[How I evaluate an AI tool](https://neelshahmd.com/ai/) [Three utilization tools I built](https://neelshahmd.com/um-tools/)
+[How I evaluate an AI tool](https://neelshahmd.com/ai/) [Three utilization tools I built](https://neelshahmd.com/um-tools/) [How to test prior-authorization AI for children](https://neelshahmd.com/writing/pediatric-prior-authorization-ai/)
 
 What I would review
 
@@ -92,9 +96,21 @@ A physician advisor works between the hospital, its physicians and the health pl
 
 Start with the child’s payer, because the payer’s rules set what will be paid. The admitting physician then decides, and the medical record has to support that decision. Under Medicare Part A, an inpatient admission is generally payable when the admitting physician expects hospital care that crosses two midnights.[5,7]
 
+### Does the two-midnight rule apply to children on Medicaid?
+
+Not by itself. It is a Medicare rule: an inpatient admission is generally appropriate for payment when the admitting physician expects hospital care across two midnights,[7] and Medicare Advantage plans must follow that admission standard,[8] though not Medicare’s audit presumption for stays that cross two midnights.[4] In Medicaid managed care, where a health plan runs the benefit, inpatient payment depends on the state’s policy, the plan’s contract and the provider manual; in fee-for-service Medicaid, on the state’s policy. New York Medicaid generally follows the two-midnight rule, with exceptions.[9] [How status and appeals work](https://neelshahmd.com/advisory/status-and-appeals/)
+
 ### How does pediatric utilization management differ from adult work?
 
 The criteria, the payers and the available expertise differ. InterQual’s pediatric criteria span nine levels of care, including newborn nursery and neonatal intensive care,[2] and MCG publishes pediatric inpatient guidelines.[3] A pediatric program writing in *The Hospitalist* in 2024 reported a significant gap in pediatric-specific expertise among outside utilization vendors.[1]
+
+## How this work starts
+
+- You send a short note.
+- The reply comes by email.
+- A first conversation sets the scope.
+- Any work starts only after a written agreement.
+- Do not send patient information through this site.
 
 ## Tell me which of these problems you have
 
@@ -107,7 +123,9 @@ If you lead utilization, CDI or revenue-cycle work at a children’s hospital, s
 1. Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. *The Hospitalist*; April 1, 2024. [the-hospitalist.org](https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/)
 2. InterQual Acute Pediatric Criteria (product sheet). Optum. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf)
 3. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
-4. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), question 2. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
+4. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), questions 2 and 8. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
 5. Fact Sheet: Two-Midnight Rule (updated March 12, 2026). Centers for Medicare & Medicaid Services; 2026. [cms.gov](https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf)
 6. Medicaid and Children’s Health: 5 Issues to Watch Amid Recent Federal Changes. KFF; October 15, 2025. [kff.org](https://www.kff.org/medicaid/medicaid-and-childrens-health-5-issues-to-watch-amid-recent-federal-changes/)
 7. 42 CFR 412.3, Admissions, paragraph (d)(1). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/412.3)
+8. 42 CFR 422.101, Requirements relating to basic benefits, paragraph (b)(2). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/422.101)
+9. Inpatient Policy Guidelines, version 2026-1. New York State Medicaid Program; April 30, 2026. [emedny.org](https://www.emedny.org/ProviderManuals/Inpatient/PDFS/Inpatient_Policy_Guidelines.pdf)

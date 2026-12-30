@@ -3,7 +3,7 @@ title: "Pediatric Critical Care and AI Research | Neel Shah, MD"
 description: "Research on brain and lung injury in children on ECMO and on testing clinical prediction models, with plain findings, PMIDs and DOIs."
 canonical: "https://neelshahmd.com/research/"
 author: "Neel Shah, MD, MSc"
-date_modified: "2026-12-28T00:00:45-06:00"
+date_modified: "2026-12-29T22:12:52-06:00"
 ---
 
 # Research and publications
@@ -108,7 +108,7 @@ How many patients each study included. Each step on the scale is ten times the l
 | --- | --- | --- |
 | ELSO research grant on machine learning to predict pediatric neurologic injury on ECMO | Principal Investigator | 2021 to 2023 |
 | ELSO Registry Data Requests #3060 and #3081 | Principal Investigator |  |
-| Children’s Health Service Package Grant | Principal Investigator | 2019 to 2020 |
+| Children’s Health Service Package Grant, to study extubation failure after changes in extubation readiness testing | Principal Investigator | 2019 to 2020 |
 | Washington University Big Ideas: COVID-19 | Co-Principal Investigator | 2020 to 2022 |
 | TITRE (NCT05405426), a 22-site randomized trial of red-cell transfusion in children on ECMO: 56 pre-ECMO, 100 randomization and 79 post-decannulation organ-dysfunction (pSOFA) adjudications | Endpoint adjudicator | 2026 |
 

@@ -65,6 +65,21 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "WebPage",
+      "@id": "https://neelshahmd.com/advisory/#page",
+      "url": "https://neelshahmd.com/advisory/",
+      "name": "What can a pediatric physician advisor do for a children’s hospital?",
+      "description": "Pediatric utilization management, observation versus inpatient status, peer-to-peer reviews, denials and CDI, with AI in view. Advisory inquiries welcome.",
+      "inLanguage": "en-US",
+      "dateModified": "2026-12-29T22:18:00-06:00",
+      "isPartOf": {
+        "@id": "https://neelshahmd.com/#website"
+      },
+      "about": {
+        "@id": "https://neelshahmd.com/#person"
+      }
+    },
+    {
       "@type": "WebSite",
       "@id": "https://neelshahmd.com/#website",
       "url": "https://neelshahmd.com/",
@@ -201,6 +216,7 @@
             <h3 data-copy="advisory.topic.p2p.heading"><span class="nw">Peer-to-peer</span> calls that go in unprepared</h3>
             <p class="topic-text" data-copy="advisory.topic.p2p.body">When a health plan disputes medical necessity, it often offers a <span class="nw">peer-to-peer</span>: a call between a hospital physician and the plan’s medical director.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> A pediatric physician-advisor program writing in 2024 called the call arguably the highest-value step in the denials and appeals process.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
             <a class="more" href="/um-tools/peer-to-peer-dashboard/">How to count an overturn rate</a>
+            <a class="more" href="/writing/peer-to-peer-win-rate/">Two <span class="nw">peer-to-peer</span> win rates to ask for</a>
           </div>
           <div class="review">
             <p class="review-h">What I would review</p>
@@ -215,6 +231,7 @@
           <div>
             <h3 data-copy="advisory.topic.denials.heading">Denials that no one can explain</h3>
             <p class="topic-text" data-copy="advisory.topic.denials.body">Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup> If AI drafts the appeal letter, check each clinical fact and number in it against the record.</p>
+            <a class="more" href="/advisory/status-and-appeals/">How <span class="nw">peer-to-peer</span>, reconsideration and appeal differ</a>
           </div>
           <div class="review">
             <p class="review-h">What I would review</p>
@@ -229,6 +246,7 @@
           <div>
             <h3 data-copy="advisory.topic.cdi.heading">Charts that understate how sick the child is</h3>
             <p class="topic-text" data-copy="advisory.topic.cdi.body">Clinical documentation integrity (CDI) checks that the chart shows how sick the child is, in terms that coders and health plans can use. When an ambient AI scribe, software that listens to the visit, drafts part of the note, the same check applies to text no clinician typed.</p>
+            <a class="more" href="/writing/ai-suggested-diagnoses/">When an <span class="nw">AI-suggested</span> diagnosis becomes a leading question</a>
           </div>
           <div class="review">
             <p class="review-h">What I would review</p>
@@ -242,9 +260,10 @@
         <article class="path-row topic" id="utilization-management">
           <div>
             <h3 data-copy="advisory.topic.um.heading">AI products sold for utilization review</h3>
-            <p class="topic-text" data-copy="advisory.topic.um.body">Software can check a record against criteria sets such as InterQual and MCG.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a>,<a href="#src-3">3</a>,<a href="#src-4">4</a><span class="visually-hidden">]</span></sup> For Medicare Advantage plans, CMS said in 2024 that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup> I hold AI for children’s hospitals to the same standard.</p>
+            <p class="topic-text" data-copy="advisory.topic.um.body">Software can check a record against criteria sets such as InterQual and MCG.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a>,<a href="#src-3">3</a>,<a href="#src-4">4</a><span class="visually-hidden">]</span></sup> For Medicare Advantage plans, CMS said in 2024 that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup> I hold AI for children’s hospitals to the same standard. Prior authorization, a plan’s approval before care, is part of utilization review, so I would test AI used for it the same way.</p>
             <a class="more" href="/ai/">How I evaluate an AI tool</a>
             <a class="more" href="/um-tools/">Three utilization tools I built</a>
+            <a class="more" href="/writing/pediatric-prior-authorization-ai/">How to test prior-authorization AI for children</a>
           </div>
           <div class="review">
             <p class="review-h">What I would review</p>
@@ -274,10 +293,27 @@
           <p data-copy="advisory.faq.2" data-review>Start with the child’s payer, because the payer’s rules set what will be paid. The admitting physician then decides, and the medical record has to support that decision. Under Medicare Part A, an inpatient admission is generally payable when the admitting physician expects hospital care that crosses two midnights.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-5">5</a>,<a href="#src-7">7</a><span class="visually-hidden">]</span></sup></p>
         </div>
         <div class="faq-item">
+          <h3 data-copy="advisory.faq.3">Does the <span class="nw">two-midnight</span> rule apply to children on Medicaid?</h3>
+          <p data-copy="advisory.faq.3" data-review>Not by itself. It is a Medicare rule: an inpatient admission is generally appropriate for payment when the admitting physician expects hospital care across two midnights,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-7">7</a><span class="visually-hidden">]</span></sup> and Medicare Advantage plans must follow that admission standard,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-8">8</a><span class="visually-hidden">]</span></sup> though not Medicare’s audit presumption for stays that cross two midnights.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-4">4</a><span class="visually-hidden">]</span></sup> In Medicaid managed care, where a health plan runs the benefit, inpatient payment depends on the state’s policy, the plan’s contract and the provider manual; in <span class="nw">fee-for-service</span> Medicaid, on the state’s policy. New York Medicaid generally follows the <span class="nw">two-midnight</span> rule, with exceptions.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-9">9</a><span class="visually-hidden">]</span></sup> <a href="/advisory/status-and-appeals/">How status and appeals work</a></p>
+        </div>
+        <div class="faq-item">
           <h3 data-copy="advisory.faq.4">How does pediatric utilization management differ from adult work?</h3>
           <p data-copy="advisory.faq.4" data-review>The criteria, the payers and the available expertise differ. InterQual’s pediatric criteria span nine levels of care, including newborn nursery and neonatal intensive care,<sup class="cite"><span class="visually-hidden">[</span><a href="#src-2">2</a><span class="visually-hidden">]</span></sup> and MCG publishes pediatric inpatient guidelines.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-3">3</a><span class="visually-hidden">]</span></sup> A pediatric program writing in <cite>The Hospitalist</cite> in 2024 reported a significant gap in pediatric-specific expertise among outside utilization vendors.<sup class="cite"><span class="visually-hidden">[</span><a href="#src-1">1</a><span class="visually-hidden">]</span></sup></p>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="section panel" id="start" aria-labelledby="start-h">
+    <div class="wrap split">
+      <h2 id="start-h" data-copy="advisory.start.heading">How this work starts</h2>
+      <ul class="bullets" data-copy="advisory.start.list">
+        <li>You send a short note.</li>
+        <li>The reply comes by email.</li>
+        <li>A first conversation sets the scope.</li>
+        <li>Any work starts only after a written agreement.</li>
+        <li>Do not send patient information through this site.</li>
+      </ul>
     </div>
   </section>
 
@@ -298,10 +334,12 @@
         <li id="src-1">Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. <cite>The Hospitalist</cite>; April 1, 2024. <a href="https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/"><span class="nw">the-hospitalist</span>.org</a></li>
         <li id="src-2">InterQual Acute Pediatric Criteria (product sheet). Optum. <a href="https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf">optum.com</a></li>
         <li id="src-3">Fundamentals of the MCG Care Guidelines Pediatric Inpatient &amp; Surgical Care (course page; course provider MCG). The Commission. <a href="https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0">yourcommission.org</a></li>
-        <li id="src-4">HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (<span class="nw">CMS-4201-F</span>), question 2. Centers for Medicare &amp; Medicaid Services; February 6, 2024. <a href="https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf">cms.gov</a></li>
+        <li id="src-4">HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (<span class="nw">CMS-4201-F</span>), questions 2 and 8. Centers for Medicare &amp; Medicaid Services; February 6, 2024. <a href="https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf">cms.gov</a></li>
         <li id="src-5">Fact Sheet: <span class="nw">Two-Midnight</span> Rule (updated March 12, 2026). Centers for Medicare &amp; Medicaid Services; 2026. <a href="https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf">cms.gov</a></li>
         <li id="src-6">Medicaid and Children’s Health: 5 Issues to Watch Amid Recent Federal Changes. KFF; October 15, 2025. <a href="https://www.kff.org/medicaid/medicaid-and-childrens-health-5-issues-to-watch-amid-recent-federal-changes/">kff.org</a></li>
         <li id="src-7">42 CFR 412.3, Admissions, paragraph (d)(1). Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/412.3">law.cornell.edu</a></li>
+        <li id="src-8">42 CFR 422.101, Requirements relating to basic benefits, paragraph (b)(2). Legal Information Institute, Cornell Law School. <a href="https://www.law.cornell.edu/cfr/text/42/422.101">law.cornell.edu</a></li>
+        <li id="src-9">Inpatient Policy Guidelines, version <span class="nw">2026-1</span>. New York State Medicaid Program; April 30, 2026. <a href="https://www.emedny.org/ProviderManuals/Inpatient/PDFS/Inpatient_Policy_Guidelines.pdf">emedny.org</a></li>
       </ol>
     </div>
   </section>

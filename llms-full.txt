@@ -42,6 +42,10 @@ My published work tests prediction models in critically ill children and adults 
 
 [How I evaluate a tool](https://neelshahmd.com/ai/)
 
+- Hospitals choosing an AI product can start with [how I evaluate a tool](https://neelshahmd.com/ai/).
+- Case managers and new physician advisors can read [how patient status and appeals work](https://neelshahmd.com/advisory/status-and-appeals/).
+- Readers who want the methods can go to [my writing](https://neelshahmd.com/writing/) or [my research](https://neelshahmd.com/research/).
+
 ## How AI fits a utilization decision
 
 Utilization review asks whether a hospital stay is medically necessary at its level of care. These are the usual steps for one stay, not the rules of any one hospital or health plan.
@@ -157,7 +161,7 @@ What I would review
 
 When a health plan disputes medical necessity, it often offers a peer-to-peer: a call between a hospital physician and the plan’s medical director.[1] A pediatric physician-advisor program writing in 2024 called the call arguably the highest-value step in the denials and appeals process.[1]
 
-[How to count an overturn rate](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)
+[How to count an overturn rate](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/) [Two peer-to-peer win rates to ask for](https://neelshahmd.com/writing/peer-to-peer-win-rate/)
 
 What I would review
 
@@ -169,6 +173,8 @@ What I would review
 
 Physician advisors review the record, work with the treating team and help write the appeal when a plan denies care as not medically necessary.[1] If AI drafts the appeal letter, check each clinical fact and number in it against the record.
 
+[How peer-to-peer, reconsideration and appeal differ](https://neelshahmd.com/advisory/status-and-appeals/)
+
 What I would review
 
 - Denials by payer, reason and service
@@ -179,6 +185,8 @@ What I would review
 
 Clinical documentation integrity (CDI) checks that the chart shows how sick the child is, in terms that coders and health plans can use. When an ambient AI scribe, software that listens to the visit, drafts part of the note, the same check applies to text no clinician typed.
 
+[When an AI-suggested diagnosis becomes a leading question](https://neelshahmd.com/writing/ai-suggested-diagnoses/)
+
 What I would review
 
 - Whether the note supports the diagnoses that are coded
@@ -187,9 +195,9 @@ What I would review
 
 ### AI products sold for utilization review
 
-Software can check a record against criteria sets such as InterQual and MCG.[2,3,4] For Medicare Advantage plans, CMS said in 2024 that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.[4] I hold AI for children’s hospitals to the same standard.
+Software can check a record against criteria sets such as InterQual and MCG.[2,3,4] For Medicare Advantage plans, CMS said in 2024 that algorithms or AI alone cannot be the basis to deny an admission or downgrade it to observation.[4] I hold AI for children’s hospitals to the same standard. Prior authorization, a plan’s approval before care, is part of utilization review, so I would test AI used for it the same way.
 
-[How I evaluate an AI tool](https://neelshahmd.com/ai/) [Three utilization tools I built](https://neelshahmd.com/um-tools/)
+[How I evaluate an AI tool](https://neelshahmd.com/ai/) [Three utilization tools I built](https://neelshahmd.com/um-tools/) [How to test prior-authorization AI for children](https://neelshahmd.com/writing/pediatric-prior-authorization-ai/)
 
 What I would review
 
@@ -207,9 +215,21 @@ A physician advisor works between the hospital, its physicians and the health pl
 
 Start with the child’s payer, because the payer’s rules set what will be paid. The admitting physician then decides, and the medical record has to support that decision. Under Medicare Part A, an inpatient admission is generally payable when the admitting physician expects hospital care that crosses two midnights.[5,7]
 
+### Does the two-midnight rule apply to children on Medicaid?
+
+Not by itself. It is a Medicare rule: an inpatient admission is generally appropriate for payment when the admitting physician expects hospital care across two midnights,[7] and Medicare Advantage plans must follow that admission standard,[8] though not Medicare’s audit presumption for stays that cross two midnights.[4] In Medicaid managed care, where a health plan runs the benefit, inpatient payment depends on the state’s policy, the plan’s contract and the provider manual; in fee-for-service Medicaid, on the state’s policy. New York Medicaid generally follows the two-midnight rule, with exceptions.[9] [How status and appeals work](https://neelshahmd.com/advisory/status-and-appeals/)
+
 ### How does pediatric utilization management differ from adult work?
 
 The criteria, the payers and the available expertise differ. InterQual’s pediatric criteria span nine levels of care, including newborn nursery and neonatal intensive care,[2] and MCG publishes pediatric inpatient guidelines.[3] A pediatric program writing in *The Hospitalist* in 2024 reported a significant gap in pediatric-specific expertise among outside utilization vendors.[1]
+
+## How this work starts
+
+- You send a short note.
+- The reply comes by email.
+- A first conversation sets the scope.
+- Any work starts only after a written agreement.
+- Do not send patient information through this site.
 
 ## Tell me which of these problems you have
 
@@ -222,10 +242,103 @@ If you lead utilization, CDI or revenue-cycle work at a children’s hospital, s
 1. Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. *The Hospitalist*; April 1, 2024. [the-hospitalist.org](https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/)
 2. InterQual Acute Pediatric Criteria (product sheet). Optum. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf)
 3. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
-4. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), question 2. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
+4. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), questions 2 and 8. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
 5. Fact Sheet: Two-Midnight Rule (updated March 12, 2026). Centers for Medicare & Medicaid Services; 2026. [cms.gov](https://www.cms.gov/files/document/two-midnight-rule-fact-sheet.pdf)
 6. Medicaid and Children’s Health: 5 Issues to Watch Amid Recent Federal Changes. KFF; October 15, 2025. [kff.org](https://www.kff.org/medicaid/medicaid-and-childrens-health-5-issues-to-watch-amid-recent-federal-changes/)
 7. 42 CFR 412.3, Admissions, paragraph (d)(1). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/412.3)
+8. 42 CFR 422.101, Requirements relating to basic benefits, paragraph (b)(2). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/422.101)
+9. Inpatient Policy Guidelines, version 2026-1. New York State Medicaid Program; April 30, 2026. [emedny.org](https://www.emedny.org/ProviderManuals/Inpatient/PDFS/Inpatient_Policy_Guidelines.pdf)
+
+---
+
+Source: https://neelshahmd.com/advisory/status-and-appeals/
+
+# Observation status and appeals at children’s hospitals
+
+A reference for utilization leaders, case managers and new physician advisors at children’s hospitals. Observation is an outpatient label for a patient still in a hospital bed. This is general information, not legal advice.
+
+## Why can observation stays rise when patients are no sicker?
+
+A study of US children’s hospitals shows that observation stays rose, not why. At children’s hospitals they went from 23.6% of the stays studied in 2010 to 34.3% in 2019, with diabetes and surgical procedures showing the highest growth among common conditions.[1] In 2019 the risk-adjusted share, which allows for differences in patients, ranged from 0% to 67% across hospitals.[1] The study did not test the cause.[1]
+
+Before you put a local rise down to clinical care, check these. None is a proven cause.
+
+- **Payer mix:** whether more patients now belong to plans that use observation more.
+- **The payer’s rule:** whether its policy or criteria version changed. Criteria are the published screening rules a reviewer applies.
+- **Order timing:** when the physician wrote the order for observation or inpatient care (the status order).
+- **Downgrades:** stays changed from inpatient to observation after a payer’s review.
+- **Counting:** which stays the rate counts, out of which total, and whether that changed.
+
+## What data should you pull first?
+
+Start with one row for each stay, so that every status change can be traced to a payer, a time and a person. Include:
+
+- Payer and state
+- Time of each status order
+- Hours of stay
+- Every status change and who made it
+- Denial reason
+- Peer-to-peer call and appeal result
+
+The label matters financially. In 15 hospitals in 2017, observation stays were more likely than clinically similar inpatient stays to lose money (57.0% against 35.7%).[2]
+
+## Does the two-midnight rule apply to children?
+
+Not by itself. It is a Medicare rule, and it does not alone set status for a child in Medicaid managed care, where a health plan runs the Medicaid benefit.[3] For that child, look to the state’s policy, the plan’s contract and the provider manual. In fee-for-service Medicaid, look to the state’s policy; with commercial insurance, start with the contract and the plan’s own policies.
+
+Under Medicare Part A (hospital insurance), an inpatient admission is generally appropriate for payment when the admitting physician expects hospital care that crosses two midnights. A shorter stay can also qualify on the physician’s documented judgment.[3] Medicare Advantage plans (private Medicare plans) must follow the same admission criteria,[4] though not Medicare’s audit presumption for stays that cross two midnights.[11]
+
+Some state Medicaid programs use a similar test. New York Medicaid generally follows the two-midnight rule, with exceptions.[5]
+
+## Peer-to-peer, reconsideration or appeal: what is the difference?
+
+A peer-to-peer is a call between a hospital physician and the plan’s medical director; an appeal is a formal request to reverse a denial; reconsideration has no single meaning.[6,7,8] In Medicare Advantage it is a formal review of a denial.[12] In New York’s 2015 guidance for Medicaid managed care, reconsideration means a peer-to-peer consultation with the plan’s clinical reviewer; it is not an appeal and does not prevent one.[8]
+
+| Step | Who asks | Time limit |
+| --- | --- | --- |
+| Peer-to-peer | A hospital physician speaks with the plan’s medical director[6] | See the contract and provider manual, and check whether the call changes any appeal deadline |
+| Reconsideration (New York, 2015) | The provider, when the plan denied without first discussing the request[8] | Confirm the time limit, and what the word means, in current state and plan documents |
+| Enrollee appeal (Medicaid managed care) | The enrollee (the plan member). A provider may ask for the enrollee, with written consent and if state law permits[7] | 60 calendar days from the date on the denial notice[7] |
+
+A Medicaid managed-care plan may have only one level of appeal for enrollees.[7] The state sets how long the plan has to decide: at most 30 calendar days for a standard appeal and at most 72 hours for an expedited (urgent) one. Either can be extended by up to 14 calendar days in set circumstances.[9] If the plan upholds its denial, the enrollee can request a State fair hearing, a review by the state; the window is 90 to 120 calendar days, depending on the state.[9] The denial notice must say that the enrollee can ask for the records and information relevant to the decision, including the medical necessity criteria, and get them free.[10]
+
+These rules cover appeals for enrollees. Hospital payment disputes follow state law, the contract and the provider manual. In New York’s 2015 guidance, providers have their own right to an internal appeal when a plan denies medical necessity after the stay or denies payment for a claim.[8]
+
+## What should the admission note show?
+
+It should show why the physician expects the child to need this level of hospital care, and for how long. Medicare’s rule is not a pediatric payment rule, but it offers a useful structure. It bases the two-midnight expectation on factors such as these, as documented in the medical record:[3]
+
+- Patient history and comorbidities (other conditions the patient has)
+- The severity of signs and symptoms
+- Current medical needs
+- The risk of an adverse event
+
+## Related reading
+
+- [Which status rule applies to a child](https://neelshahmd.com/writing/observation-status-ai-children/)
+- [How to read a peer-to-peer win rate](https://neelshahmd.com/writing/peer-to-peer-win-rate/)
+- [Advisory work on status, denials and documentation](https://neelshahmd.com/advisory/)
+
+Say what you are working on and what you need. Do not send patient information.
+
+[Send an inquiry](https://neelshahmd.com/contact/)
+
+## Sources
+
+Sources last checked December 29, 2026.
+
+1. Tian Y, Hall M, Ingram MCE, et al. Trends and Variation in the Use of Observation Stays at Children’s Hospitals. *Journal of Hospital Medicine*; 2021;16(11):645-651. [doi.org](https://doi.org/10.12788/jhm.3622)
+2. Synhorst DC, Hall M, Macy ML, et al. Financial Implications of Short Stay Pediatric Hospitalizations. *Pediatrics*; 2022;149(4):e2021052907. [doi.org](https://doi.org/10.1542/peds.2021-052907)
+3. 42 CFR 412.3, Admissions, paragraphs (d)(1) and (d)(3). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/412.3)
+4. 42 CFR 422.101, paragraph (b)(2). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/422.101)
+5. Inpatient Policy Guidelines, version 2026-1. New York State Medicaid Program; April 30, 2026. [emedny.org](https://www.emedny.org/ProviderManuals/Inpatient/PDFS/Inpatient_Policy_Guidelines.pdf)
+6. Johnson K, Barraza B, Landon J, Mittal V. Pediatric Hospitalists as Physician Advisors Managing Utilization and Denials for Health Systems. *The Hospitalist*; April 1, 2024. [the-hospitalist.org](https://www.the-hospitalist.org/hospitalist/article/36833/pediatrics/pediatric-hospitalists-as-physician-advisors-managing-utilization-and-denials-for-health-systems/)
+7. 42 CFR 438.402. Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/438.402)
+8. Medicaid Managed Care Grievance and Appeals Guidance for Providers. New York State; October 16, 2015. [omh.ny.gov](https://omh.ny.gov/omhweb/bho/docs/grievance-and-appeals-guidance-for-providers.pdf)
+9. 42 CFR 438.408, paragraphs (b), (c) and (f). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/438.408)
+10. 42 CFR 438.404, paragraph (b)(2). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/438.404)
+11. HPMS memo: Frequently Asked Questions related to Coverage Criteria and Utilization Management Requirements in CMS Final Rule (CMS-4201-F), question 8. Centers for Medicare & Medicaid Services; February 6, 2024. [cms.gov](https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf)
+12. 42 CFR 422.580, Reconsideration defined. Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/422.580)
 
 ---
 
@@ -233,11 +346,11 @@ Source: https://neelshahmd.com/um-tools/
 
 # Three tools I built for utilization management
 
-Utilization management (UM) checks whether each hospital stay is medically necessary at its level of care. A physician advisor needs to know which denials were reversed, what each stay was paid, and who takes the next call with a health plan. I built one tool for each question. Every result shown in the demos is invented.
+Utilization management (UM) checks whether each hospital stay is medically necessary at its level of care. A physician advisor needs to know which denials were reversed, what each stay was paid, and who takes the next peer-to-peer call, in which a hospital physician and the health plan’s physician discuss a denial. I built one tool for each question. Every result shown in the demos is invented.
 
 1. **[Peer-to-peer dashboard](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)**
    Which denials did a call with the health plan reverse?
-   Helps decide which payer patterns to raise, where documentation needs work and which cases to appeal.
+   Helps decide which payer patterns to raise, where documentation needs work and which cases to appeal. The dashboard counts results and does not coach the call.
    Excel
 2. **[Medicaid payment dashboard](https://neelshahmd.com/um-tools/medicaid-drg-per-diem/)**
    What would the same Medicaid stay be paid each way?
@@ -451,7 +564,7 @@ Source: https://neelshahmd.com/ai/
 
 # Clinical validation of health AI for children’s care
 
-I check whether an AI product works in children: against pediatric data, and against what happens at the bedside. Companies can ask me for a product review, a validation plan or an advisory-board seat.
+I check whether an AI product works in children: against pediatric data, and against what happens at the bedside. Companies, children’s hospitals and their AI committees can ask me for a product review, a validation plan or an advisory-board seat.
 
 [Send an inquiry](https://neelshahmd.com/contact/)
 
@@ -476,7 +589,7 @@ I am open to single reviews, longer validation work and board seats. I will list
 
 ## How I evaluate a tool
 
-Five checks, drawn from papers I wrote or co-wrote. Many of them study children on ECMO, the machine that takes over for failing lungs or heart.
+Five checks, drawn from papers I wrote or co-wrote. Many of them study children on ECMO, the machine that takes over for failing lungs or heart. My published prediction-model papers cover only ECMO, COVID-19 and kidney injury.
 
 ### Check the labels against the bedside.
 
@@ -500,6 +613,7 @@ EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Im
    Neural Networks to Predict Radiographic Brain Injury in Pediatric Patients Treated with Extracorporeal Membrane Oxygenation. *Journal of Clinical Medicine*, 2020. First author. [PMID 32842683](https://pubmed.ncbi.nlm.nih.gov/32842683/) [DOI 10.3390/jcm9092718](https://doi.org/10.3390/jcm9092718)
 4. **Keep a physician at the decision.**
    My review of machine learning in pediatric critical care sets out the uses and limits of each method at the bedside ([PMID 36376506](https://pubmed.ncbi.nlm.nih.gov/36376506/)).
+   Before alerts go live, I also ask how many will fire each day, how many patients staff must check for each true case, and who responds. Read the answers beside net benefit (true alerts, minus a penalty for each false one). [What to ask for besides the AUROC](https://neelshahmd.com/writing/beyond-auroc/)
 
 **How well the models in three of my papers ranked risk.** AUROC runs from 0.5 (a coin flip) to 1.0 (perfect). Each bar spans the reported values. The studies differ in patients and outcomes, so the bars are not a contest.
 
@@ -516,6 +630,7 @@ EHR Sampling Interval Bias Detection and Burden of Blood Pressure Excursions: Im
   A model that works in adults, or at one hospital, can fail in children or at the next hospital. I check who was in the training data and how the model performs in a new pediatric population.
 - **Documentation and AI scribes**
   The clinical note feeds coding and medical-necessity review, so an error in an AI draft can reach a claim. I can review drafted notes for accuracy and for what a coder and a health plan need to see.
+  [When an AI-suggested diagnosis becomes a leading question](https://neelshahmd.com/writing/ai-suggested-diagnoses/)
 - **Utilization review and prior authorization**
   For Medicare Advantage plans, CMS says software may assist but cannot alone deny an admission.[2] Products for children also need pediatric criteria, which include levels such as neonatal intensive care.[3,4]
   [Hospital advisory](https://neelshahmd.com/advisory/) [A tool I built](https://neelshahmd.com/um-tools/peer-to-peer-dashboard/)
@@ -563,11 +678,19 @@ Ask whose data it learned from, what counted as the right answer, and how it did
 
 ### Why can an AI model that works in adults fail in children?
 
-Children of different ages differ from one another as well as from adults. Even a kidney-injury model tested in critically ill children ranked risk poorly on data from other hospitals (AUROC 0.65 to 0.78) until new features were added (0.80 to 0.88; [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/)). The AAP says most generative AI tools are trained on data where children are underrepresented.[1]
+Children of different ages differ from one another as well as from adults. A kidney-injury model tested in critically ill children ranked risk poorly on multicenter data, even after recalibration (AUROC 0.65 to 0.78), until new features were added (0.80 to 0.88; [PMID 42183744](https://pubmed.ncbi.nlm.nih.gov/42183744/)). I co-authored that study. Early kidney injury occurred in 2.2% to 2.7% of its 186,540 ICU admissions. With the new features, AUPRC (roughly, how often flags are right across cutoffs) was 0.13 to 0.22.[12] The AAP says most generative AI tools are trained on data where children are underrepresented.[1]
 
 ### How would you validate AI for pediatric utilization review?
 
 I would have at least two physicians review the same stays without seeing the tool’s answer, and report how often they agree. Their shared answer is the standard. I would read the stays the tool passed as well as the ones it flagged, because a missed case raises no alert. I would report results by age, from newborns to teenagers. And I would name in advance the decisions a person must make, starting with any denial or change of status.
+
+### What should a hospital ask before buying a pediatric deterioration model?
+
+Ask how many flagged patients staff must check for each true case, compared with the score you use now. In one study of children, a machine-learning model tested on a later period beat the hospital’s early warning score on AUROC (0.785 against 0.708). But at the score’s alert threshold, where each caught only 9% of events, 6% of the model’s flags were true, against 29% for the score. That is 17 evaluations per true event, against 3.[6] Ask about outcomes too. In a 21-hospital randomized trial, a bedside early warning score (not AI) did not significantly lower deaths.[7]
+
+### Why can a prior-authorization tool built on adults fail children?
+
+Children are judged by different rules, and results for them may go unreported. At least one published criteria set separates adult and pediatric hospital stays.[8] A 2026 review of 16 studies of AI in prior authorization described no results for children.[9] Medicaid’s standard under 21 is broader than for adults: care to “correct or ameliorate” a condition.[10] Medicaid managed-care plans must post the previous year’s approval and denial percentages by March 31, so look for your plans’ numbers on their websites. The figures exclude drugs, and the rule does not ask for a split by age.[11] [Five tests to run on such a tool](https://neelshahmd.com/writing/pediatric-prior-authorization-ai/)
 
 ## Tell me what your product does
 
@@ -582,6 +705,13 @@ If you are building or buying AI that will reach a child’s care, say what it d
 3. InterQual Acute Pediatric Criteria (product sheet). Optum. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/outcomes-and-insights/InterQual-Acute-Pediatric-criteria-sell-sheet.pdf)
 4. Fundamentals of the MCG Care Guidelines Pediatric Inpatient & Surgical Care (course page; course provider MCG). The Commission. [yourcommission.org](https://yourcommission.org/courses/fundamentals-mcg-care-guidelines-pediatric-inpatient-surgical-care-0)
 5. AAP publishes guidance for AI use in pediatrics. Healio; October 5, 2026. [healio.com](https://www.healio.com/news/pediatrics/20261005/aap-publishes-guidance-for-ai-use-in-pediatrics)
+6. Foote HP, Shaikh Z, Witt D, et al. Development and Temporal Validation of a Machine Learning Model to Predict Clinical Deterioration. Hospital Pediatrics; 2024;14(1):11-20. [doi.org](https://doi.org/10.1542/hpeds.2023-007308)
+7. Parshuram CS, Dryden-Palmer K, Farrell C, et al. Effect of a Pediatric Early Warning System on All-Cause Mortality in Hospitalized Pediatric Patients: The EPOCH Randomized Clinical Trial. JAMA; 2018;319(10):1002-1012. [doi.org](https://doi.org/10.1001/jama.2018.0948)
+8. InterQual Criteria (publisher’s product brochure). Change Healthcare; 2021. [optum.com](https://marketplace.optum.com/content/dam/change-healthcare/marketplace-assets/InterQual_Criteria._Download.pdf)
+9. Mousavi T, Tohme Shaya F, Cooke CE. Artificial intelligence in prior authorization and coverage decisions: A systematic review of methods, evidence gaps, and future implications for patient access. Journal of Managed Care & Specialty Pharmacy; 2026;32(9):1135-1153. PMID 42640127. [doi.org](https://doi.org/10.18553/jmcp.2026.32.9.1135)
+10. Early and Periodic Screening, Diagnostic, and Treatment (EPSDT) Guide for States: Coverage in the Medicaid Benefit for Children, sections III and V, and the appendix. Centers for Medicare & Medicaid Services; May 2026. [medicaid.gov](https://www.medicaid.gov/medicaid/benefits/downloads/epsdt-coverage-guide.pdf)
+11. 42 CFR § 438.210, Coverage and authorization of services, paragraph (f). Legal Information Institute, Cornell Law School. [law.cornell.edu](https://www.law.cornell.edu/cfr/text/42/438.210)
+12. Dziorny AC, Drury S, Clark A, et al. External Validation, Recalibration, and Extension of a Prediction Model of Early Acute Kidney Injury in Critically Ill Children Using Multicenter Data. *Critical Care Explorations*; 2026;8(6):e1425. [doi.org](https://doi.org/10.1097/CCE.0000000000001425)
 
 ---
 
@@ -689,7 +819,7 @@ How many patients each study included. Each step on the scale is ten times the l
 | --- | --- | --- |
 | ELSO research grant on machine learning to predict pediatric neurologic injury on ECMO | Principal Investigator | 2021 to 2023 |
 | ELSO Registry Data Requests #3060 and #3081 | Principal Investigator |  |
-| Children’s Health Service Package Grant | Principal Investigator | 2019 to 2020 |
+| Children’s Health Service Package Grant, to study extubation failure after changes in extubation readiness testing | Principal Investigator | 2019 to 2020 |
 | Washington University Big Ideas: COVID-19 | Co-Principal Investigator | 2020 to 2022 |
 | TITRE (NCT05405426), a 22-site randomized trial of red-cell transfusion in children on ECMO: 56 pre-ECMO, 100 randomization and 79 post-decannulation organ-dysfunction (pSOFA) adjudications | Endpoint adjudicator | 2026 |
 
@@ -1071,7 +1201,7 @@ A higher AUROC did not guarantee a higher PPV. The system with an AUROC of 0.92 
 
 **Figure: A model can rank patients well and still raise mostly false alarms**
 
-In a 2026 study in JAMA Network Open, cutoffs were set to catch 60 percent of the sepsis visits analyzed, missing 40 percent. Each system had tuned the model on its own past patients. Each visit is counted once.[1]
+In a 2026 study in JAMA Network Open, cutoffs were set to catch 60 percent of the sepsis visits analyzed, missing 40 percent. Each system had tuned the model on its own past patients. The rows count each visit once. When every score above the cutoff was counted separately, one in 21 to 35 was followed by sepsis within 12 hours.[1]
 
 The model beat its earlier version at every system. But each system had tuned it on its own past patients, so an untuned copy may perform differently. The analysis also left out 10 to 30 percent of sepsis visits, because sepsis came before the first usable score.[1]
 
@@ -1181,7 +1311,7 @@ In this invented example, a child stays 60 days, the payer approves every day, a
 
 **Figure: In this invented stay, the outlier rule moves the DRG from the lowest payment to the highest**
 
-This invented rule pays 80 percent of the $205,000 above the $195,000 threshold (the DRG payment plus $75,000), and add-on payments are left out. **Other rates could change the order,** so test the real rule on your longest stays.
+This invented rule pays 80 percent of the $205,000 above the $195,000 threshold (the DRG payment plus $75,000). Add-on payments are left out. **Other rates could change the order,** so test the real rule on your longest stays.
 
 | Payment method | Payment |
 | --- | --- |
@@ -1365,7 +1495,7 @@ In an invented example, a tool is wrong on 4 percent of 900 adult requests and 2
 
 **Figure: One overall error rate can hide how often a tool is wrong on requests for children**
 
-Width shows the number of requests; height shows the share wrong. If a vendor has only one overall figure, treat the tool as untested in children.
+Width shows the number of requests; height shows the share wrong.
 
 ## Which five tests should you run?
 
@@ -1620,7 +1750,7 @@ Source: https://neelshahmd.com/contact/
 
 # Advisory, speaking and AI-validation inquiries
 
-Send a short note about advisory work for a children’s hospital, clinical validation or an advisory role for a health-AI company, or a talk. The reply comes by email, and we settle the scope in a first conversation.
+Send a short note about advisory work for a children’s hospital, clinical validation or an advisory role for a health-AI company, or a talk. The reply comes by email, and we settle the scope in a first conversation. Any work starts only after a written agreement.
 
 - Lead Physician Advisor, St. Louis Children’s Hospital
 - Associate Professor of Pediatrics, Pediatric Critical Care Medicine, Washington University in St. Louis
